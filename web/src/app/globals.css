@@ -1,0 +1,25 @@
+@import "tailwindcss";
+@source "../";   /* scan all of src/ (adjust to where this file lives) */
+
+/* Defaults for pages outside the app shell (login, errors). Inside the shell, BrandedShell overrides
+   every variable below: tenant colours for tenant users, this same navy and gold for platform staff. */
+:root {
+  --brand: #1d2573;      /* primary: headings, titles */
+  --brand2: #e3a823;     /* secondary: accent bar, avatar, small highlights */
+  --side: #1d2573;       /* sidebar background (always dark enough for white text) */
+  --accent: #e3a823;     /* buttons and focus rings */
+  --on-accent: #1d2573;  /* text on top of --accent */
+  --page: #eff0f6;       /* app background */
+  --ink: #14211f;
+  --paper: #f2f4f3;
+}
+
+@layer base {
+  html, body { min-height: 100%; }
+  body { color: var(--ink); background: var(--paper); font-family: var(--font-body), system-ui, sans-serif; }
+  h1, h2, h3 { font-family: var(--font-display), system-ui, sans-serif; letter-spacing: -0.01em; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Native <dialog> modals: keep the page behind from scrolling while one is open. */
+  body:has(dialog[open]) { overflow: hidden; }
+}

@@ -1,0 +1,8 @@
+backend/.venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app.db
+backend/.env
+web/.env.local
+web/node_modules/
+web/.next/

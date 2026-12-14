@@ -1,0 +1,93 @@
+.page {
+  min-height: 100vh;
+  padding: 96px 24px;
+  background:
+    radial-gradient(ellipse at 18% 0%, #dcfce7 0, transparent 38%),
+    #f8fafc;
+}
+
+.container {
+  width: min(100%, 720px);
+  margin: 0 auto;
+}
+
+.eyebrow {
+  margin-bottom: 20px;
+  color: #15803d;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.container h1 {
+  color: #0f172a;
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  letter-spacing: -0.065em;
+  line-height: 1;
+}
+
+.description {
+  max-width: 570px;
+  margin-top: 20px;
+  color: #475569;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.statusCard {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-top: 40px;
+  padding: 22px 24px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 30px rgb(15 23 42 / 5%);
+}
+
+.statusCard h2,
+.stack h2 {
+  color: #0f172a;
+  font-size: 1rem;
+  font-weight: 650;
+}
+
+.statusCard p {
+  margin-top: 6px;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.statusDot {
+  width: 10px;
+  height: 10px;
+  flex: 0 0 auto;
+  margin-top: 5px;
+  border-radius: 50%;
+}
+
+.checking {
+  background: #f59e0b;
+}
+
+.connected {
+  background: #22c55e;
+}
+
+.unavailable {
+  background: #ef4444;
+}
+
+.stack {
+  margin-top: 44px;
+}
+
+.stack ul {
+  display: grid;
+  gap: 12px;
+  margin-top: 18px;
+  padding-left: 20px;
+  color: #475569;
+  line-height: 1.5;
+}
