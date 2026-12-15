@@ -46,7 +46,6 @@ export function canAccess(me: Who, pathname: string): boolean {
 export const NAV = [
   { section: "Workspace", label: "Dashboard", href: "/dashboard" },
   { section: "Workspace", label: "Programs", href: "/programs" },
-  { section: "Workspace", label: "Regional impact", href: "/regional-impact" },
   { section: "Funds", label: "Donors", href: "/donors" },
   { section: "Funds", label: "Contributions", href: "/contributions" },
   { section: "Funds", label: "Ledger", href: "/ledger" },

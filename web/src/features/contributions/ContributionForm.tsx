@@ -3,13 +3,21 @@ import { contributionsApi } from "@/hooks/resources";
 import { useMe } from "@/hooks/useAuth";
 import { useZodForm } from "@/hooks/useZodForm";
 import { contributionCreateSchema, type Contribution } from "@/lib/schemas";
-import { FormDialog } from "@/components/ui/Dialog";
 import { Field, inputCls } from "@/components/ui/Field";
+import { FormModal } from "@/components/ui/Modal";
 import TenantField from "@/components/ui/TenantField";
 import { lookupLabel, LookupRow, useLookup } from "../regions/hooks/useLookup";
 import { emptyToNull } from "@/app/lib/formHelpers";
 
 const CURRENCIES = ["ETB", "USD", "EUR", "GBP"];
+
+// The amount box gives a string. Turn it into a number (undefined when empty, so the
+// "Enter an amount" message only shows for a truly empty box).
+const toNumber = (v: unknown) => {
+  if (v === "" || v == null) return undefined;
+  const n = Number(v);
+  return Number.isNaN(n) ? undefined : n;
+};
 
 /** Create (no `contribution`) or edit. Mount-to-open: {open && <ContributionForm onClose={…} />} */
 export default function ContributionForm({ contribution, onClose }: { contribution?: Contribution; onClose: () => void }) {
@@ -25,7 +33,8 @@ export default function ContributionForm({ contribution, onClose }: { contributi
     tenant_id: contribution?.tenant_id ?? null,
     donor_id: contribution?.donor_id ?? "",
     fund_id: contribution?.fund_id ?? "",
-    amount: contribution?.amount ?? "",
+    // The API sends Decimal as a string; the schema expects a number.
+    amount: toNumber(contribution?.amount) as number,
     currency: contribution?.currency ?? (me?.tenant as { default_currency?: string } | null | undefined)?.default_currency ?? "ETB",
     received_on: contribution?.received_on ?? new Date().toISOString().slice(0, 10),
     reference: contribution?.reference ?? "",
@@ -46,11 +55,11 @@ export default function ContributionForm({ contribution, onClose }: { contributi
   });
 
   return (
-    <FormDialog
+    <FormModal
       onClose={onClose} onSubmit={submit} title={contribution ? "Edit contribution" : "Record contribution"}
       description="Money received from a donor into a fund"
       submitLabel={contribution ? "Save changes" : "Record contribution"}
-      submitting={mutation.isPending} error={mutation.error?.message}
+      loading={mutation.isPending} error={mutation.error?.message}
     >
       {isPlatform && !contribution && (
         <div className="md:col-span-2"><TenantField error={errors.tenant_id?.message as string | undefined} {...register("tenant_id", { setValueAs: emptyToNull })} /></div>
@@ -68,7 +77,10 @@ export default function ContributionForm({ contribution, onClose }: { contributi
         </select>
       </Field>
       <Field label="Amount" error={errors.amount?.message as string | undefined}>
-        <input type="number" step="0.01" min="0" inputMode="decimal" className={inputCls} {...register("amount")} />
+        <input
+          type="number" step="0.01" min="0" inputMode="decimal" className={inputCls}
+          {...register("amount", { setValueAs: toNumber })}
+        />
       </Field>
       <Field label="Currency" error={errors.currency?.message as string | undefined}>
         <select className={inputCls} {...register("currency")}>{CURRENCIES.map((c) => <option key={c}>{c}</option>)}</select>
@@ -77,6 +89,6 @@ export default function ContributionForm({ contribution, onClose }: { contributi
         <input type="date" className={inputCls} {...register("received_on")} />
       </Field>
       <Field label="Reference"><input className={inputCls} placeholder="Bank slip / transfer no." {...register("reference", { setValueAs: emptyToNull })} /></Field>
-    </FormDialog>
+    </FormModal>
   );
 }

@@ -7,6 +7,9 @@ export type Role = z.infer<typeof roleSchema>;
 
 const hex = z.string().regex(/^#[0-9a-fA-F]{6}$/, "Use a hex color like #1b4d3e");
 
+// The API sends Decimal amounts as strings, so accept both on read.
+const amount = z.union([z.string(), z.number()]);
+
 // ---- tenants & branding ----
 export const tenantSchema = z.object({
   id: z.string().uuid(),
@@ -152,6 +155,7 @@ export const summarySchema = z.object({
   regions: z.array(regionMetricSchema),
 });
 export type Summary = z.infer<typeof summarySchema>;
+
 // ---- donors ----
 export const DONOR_TYPES = ["individual", "organization", "government"] as const; // match the backend enum
 
@@ -205,9 +209,6 @@ export const beneficiaryCreateSchema = z.object({
 });
 
 // ---- contributions ----
-// The API sends Decimal amounts as strings, so accept both on read.
-const amount = z.union([z.string(), z.number()]);
-
 export const contributionSchema = z.object({
   id: z.string().uuid(),
   tenant_id: z.string().uuid(),
@@ -233,9 +234,46 @@ export const contributionCreateSchema = z.object({
   reference: z.string().max(120).nullish(),
 });
 
-// ---- funds (dropdown only) ----
-export const fundSchema = z.object({ id: z.string().uuid(), name: z.string() });
+// ---- funds (lookup) ----
+export const FUND_TYPES = ["unrestricted", "restricted"] as const; // match the backend FundType values
+
+export const fundSchema = z.object({
+  id: z.string().uuid(),
+  tenant_id: z.string().uuid(),
+  tenant_name: z.string(),
+  name: z.string(),
+  code: z.string(),
+  fund_type: z.string(),
+  currency: z.string(),
+  description: z.string().nullable(),
+  contribution_count: z.number(),
+  created_at: z.string().nullish(),
+});
 export type Fund = z.infer<typeof fundSchema>;
+
+export const fundDetailSchema = fundSchema.extend({
+  updated_at: z.string().nullish(),
+  allocation_count: z.number(),
+  contributions: z.array(z.object({
+    id: z.string().uuid(),
+    donor_id: z.string().uuid(),
+    donor_name: z.string(),
+    amount,
+    currency: z.string(),
+    received_on: z.string(),
+    reference: z.string().nullable(),
+  })),
+});
+export type FundDetail = z.infer<typeof fundDetailSchema>;
+
+export const fundCreateSchema = z.object({
+  tenant_id: z.string().uuid().nullish(), // platform admins pick the owning organization
+  name: z.string().min(2, "Enter the fund name").max(200),
+  code: z.string().min(2, "Enter a short code").max(30),
+  fund_type: z.string().nullish(),
+  currency: z.string().length(3, "Use a 3-letter code like ETB"),
+  description: z.string().nullish(),
+});
 
 // ---- ledger (read-only) ----
 export const LEDGER_ENTRY_TYPES = ["contribution", "allocation", "disbursement", "reversal"] as const; // match backend
@@ -252,6 +290,59 @@ export const ledgerEntrySchema = z.object({
   created_at: z.string(),
 });
 export type LedgerEntry = z.infer<typeof ledgerEntrySchema>;
+
+// ---- disbursements ----
+export const APPROVAL_STATUSES = ["draft", "pending", "approved", "rejected", "disbursed", "failed"] as const;
+export type ApprovalStatus = (typeof APPROVAL_STATUSES)[number];
+
+export const disbursementSchema = z.object({
+  id: z.string().uuid(),
+  tenant_id: z.string().uuid(),
+  tenant_name: z.string(),
+  program_id: z.string().uuid(),
+  program_name: z.string(),
+  program_code: z.string(),
+  beneficiary_id: z.string().uuid(),
+  beneficiary_name: z.string(),
+  beneficiary_ref: z.string().nullable(),
+    branch_id: z.string().uuid().nullable(),
+  branch_name: z.string().nullable(),
+  branch_code: z.string().nullable(),
+  amount,
+  currency: z.string(),
+  method: z.string().nullable(),
+  // plain string on read so an unexpected status can't make the whole list fail to parse
+  approval_status: z.string(),
+  scheduled_for: z.string().nullable(),
+  disbursed_at: z.string().nullable(),
+  payment_reference: z.string().nullable(),
+  failure_reason: z.string().nullable(),
+  created_at: z.string(),
+});
+export type Disbursement = z.infer<typeof disbursementSchema>;
+
+export const disbursementDetailSchema = disbursementSchema.extend({
+  updated_at: z.string().nullish(),
+  approved_by: z.string().uuid().nullable(),
+  approved_by_name: z.string().nullable(),
+  approved_at: z.string().nullish(),
+  beneficiary_phone: z.string().nullable(),
+  ledger_entries: z.array(ledgerEntrySchema), // adjust if ledger_items() returns a different shape
+});
+export type DisbursementDetail = z.infer<typeof disbursementDetailSchema>;
+
+export const disbursementCreateSchema = z.object({
+  tenant_id: z.string().uuid().nullish(), // platform admins pick the owning organization
+  program_id: z.string({ message: "Choose a program" }).uuid("Choose a program"),
+  beneficiary_id: z.string({ message: "Choose a beneficiary" }).uuid("Choose a beneficiary"),
+  branch_id: z.string().uuid().nullish(),
+  amount: z.number({ message: "Enter an amount" }).positive("Must be greater than 0"),
+  currency: z.string().length(3, "Use a 3-letter code like ETB"),
+  method: z.string().nullish(),
+  scheduled_for: z.string().nullish(),
+  payment_reference: z.string().max(120).nullish(),
+});
+export type DisbursementInput = z.infer<typeof disbursementCreateSchema>;
 
 // ---- users (admin view) ----
 export const managedUserSchema = z.object({
@@ -286,3 +377,85 @@ export const passwordChangeSchema = z
     confirm: z.string(),
   })
   .refine((v) => v.new_password === v.confirm, { path: ["confirm"], message: "Passwords do not match" });
+
+  export const branchSchema = z.object({
+  id: z.string().uuid(),
+  tenant_id: z.string().uuid(),
+  tenant_name: z.string(),
+  region_id: z.string().uuid(),
+  region_name: z.string(),
+  code: z.string(),
+  name: z.string(),
+  name_am: z.string().nullable(),
+  address: z.string().nullable(),
+  phone: z.string().nullable(),
+  latitude: z.number().nullable(),
+  longitude: z.number().nullable(),
+  south_lat: z.number().nullable(),
+  north_lat: z.number().nullable(),
+  west_lon: z.number().nullable(),
+  east_lon: z.number().nullable(),
+  default_zoom: z.number(),
+  area_km2: z.number().nullable(),
+  is_active: z.boolean(),
+  disbursement_count: z.number(),
+  created_at: z.string().nullish(),
+});
+export type Branch = z.infer<typeof branchSchema>;
+
+export const branchCreateSchema = z
+  .object({
+    tenant_id: z.string().uuid().nullish(),
+    region_id: z.string({ message: "Choose a region" }).uuid("Choose a region"),
+    code: z.string().min(2, "Enter a short code").max(30),
+    name: z.string().min(2, "Enter the branch name").max(200),
+    name_am: z.string().max(200).nullish(),
+    address: z.string().max(255).nullish(),
+    phone: z.string().max(40).nullish(),
+    latitude: z.number({ message: "Enter a number" }).min(-90, "−90 to 90").max(90, "−90 to 90").nullish(),
+    longitude: z.number({ message: "Enter a number" }).min(-180, "−180 to 180").max(180, "−180 to 180").nullish(),
+    south_lat: z.number().min(-90).max(90).nullish(),
+    north_lat: z.number().min(-90).max(90).nullish(),
+    west_lon: z.number().min(-180).max(180).nullish(),
+    east_lon: z.number().min(-180).max(180).nullish(),
+    default_zoom: z.number().int().min(1).max(20).default(14),
+    area_km2: z.number().min(0).nullish(),
+    is_active: z.boolean().default(true),
+    description: z.string().nullish(),
+  })
+  .refine((v) => (v.latitude == null) === (v.longitude == null), {
+    path: ["longitude"],
+    message: "Set both latitude and longitude, or leave both empty",
+  });
+
+// ---- allocations ----
+export const allocationSchema = z.object({
+  id: z.string().uuid(),
+  tenant_id: z.string().uuid(),
+  tenant_name: z.string(),
+  fund_id: z.string().uuid(),
+  fund_name: z.string(),
+  program_id: z.string().uuid(),
+  program_name: z.string(),
+  program_code: z.string(),
+  amount,
+  approval_status: z.string(),
+  approved_by: z.string().uuid().nullish(),
+  approved_at: z.string().nullish(),
+  created_at: z.string().nullish(),
+});
+export type Allocation = z.infer<typeof allocationSchema>;
+
+export const allocationDetailSchema = allocationSchema.extend({
+  updated_at: z.string().nullish(),
+  approved_by_name: z.string().nullable(),
+  ledger_entries: z.array(ledgerEntrySchema), // adjust if ledger_items() returns a different shape
+});
+export type AllocationDetail = z.infer<typeof allocationDetailSchema>;
+
+export const allocationCreateSchema = z.object({
+  tenant_id: z.string().uuid().nullish(), // platform admins pick the owning organization
+  fund_id: z.string({ message: "Choose a fund" }).uuid("Choose a fund"),
+  program_id: z.string({ message: "Choose a program" }).uuid("Choose a program"),
+  amount: z.number({ message: "Enter an amount" }).positive("Must be greater than 0"),
+});

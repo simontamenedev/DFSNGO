@@ -5,6 +5,12 @@ import { z } from "zod";
 import { api } from "@/lib/api";
 import { type ListParams, type Page, toQueryString } from "@/lib/query";
 
+/** Extra options for dropdown lookups. */
+export type AllParams = {
+  /** Only rows owned by this organization (the API also pins tenant users to their own tenant). */
+  tenant_id?: string | null;
+};
+
 export function createResource<S extends z.ZodTypeAny, C extends z.ZodTypeAny, D extends z.ZodTypeAny = S>(opts: {
   key: string;
   path: string;
@@ -13,6 +19,8 @@ export function createResource<S extends z.ZodTypeAny, C extends z.ZodTypeAny, D
   detailSchema?: D;
   /** The programs API uses PUT with the full body. Use "PATCH" for partial-update endpoints. */
   updateMethod?: "PUT" | "PATCH";
+  /** Sort field used by useAll. Defaults to "name"; beneficiaries sort by "full_name". */
+  dropdownSort?: string;
 }) {
   type Item = z.infer<S>;
   type Detail = z.infer<D>;
@@ -43,14 +51,22 @@ export function createResource<S extends z.ZodTypeAny, C extends z.ZodTypeAny, D
       });
     },
 
-    /** Everything (up to 200) as a plain array, for dropdowns and filter options. */
-    useAll(enabled = true) {
+    /** Everything (up to 200) as a plain array, for dropdowns and filter options.
+     *  Pass { tenant_id } to look rows up by organization; it is part of the query key, so changing it refetches. */
+        /** Everything (up to 200) as a plain array, for dropdowns and filter options.
+     *  Pass { tenant_id } to look rows up by organization. If the params object has a tenant_id key
+     *  but it is empty, the request is not sent at all. */
+    useAll(enabled = true, params?: AllParams) {
+      const scoped = !!params && "tenant_id" in params;   // caller wants a tenant-scoped lookup
+      const tenantId = params?.tenant_id ?? null;
       return useQuery({
-        queryKey: [opts.key, "all"],
-        enabled,
+        queryKey: [opts.key, "all", { tenant_id: tenantId }],
+        enabled: enabled && (!scoped || !!tenantId),
         staleTime: 60_000,
         queryFn: async (): Promise<Item[]> => {
-          const raw = await api<Page<Item> | Item[]>(`${opts.path}${toQueryString({ page_size: 200, sort: "name" })}`);
+          const qs = new URLSearchParams({ page_size: "200", sort: opts.dropdownSort ?? "name" });
+          if (tenantId) qs.set("tenant_id", tenantId);
+          const raw = await api<Page<Item> | Item[]>(`${opts.path}?${qs}`);
           return Array.isArray(raw) ? raw : raw.items;
         },
       });

@@ -1,0 +1,4398 @@
+[
+ {
+  "code": "PF002",
+  "name": "Sengatera Branch Post Office",
+  "name_am": "ሰንጋተራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.015421,
+  "longitude": 38.74811
+ },
+ {
+  "code": "PF003",
+  "name": "Africa Avenue Branch Post Office",
+  "name_am": "አፍሪካ ጐዳና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.003545,
+  "longitude": 38.76771
+ },
+ {
+  "code": "PF004",
+  "name": "Kazanchis Branch Post Office",
+  "name_am": "ካዛንቺስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.015333,
+  "longitude": 38.76919
+ },
+ {
+  "code": "PF005",
+  "name": "Gerji Branch Post Office",
+  "name_am": "ገርጂ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.994472,
+  "longitude": 38.81256
+ },
+ {
+  "code": "PF006",
+  "name": "Betel Branch Post Office",
+  "name_am": "ቤተል ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.004407,
+  "longitude": 38.698
+ },
+ {
+  "code": "PF007",
+  "name": "Tana Branch Post Office",
+  "name_am": "ጣና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.030109,
+  "longitude": 38.73932
+ },
+ {
+  "code": "PF008",
+  "name": "Arat kilo no 1 Branch Post Office",
+  "name_am": "አራት ኪሎ ቁጥር 1 ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.032933,
+  "longitude": 38.76358
+ },
+ {
+  "code": "PF009",
+  "name": "Gotera Branch Post Office",
+  "name_am": "ጎተራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.98625,
+  "longitude": 38.75839
+ },
+ {
+  "code": "PF010",
+  "name": "Rob Gebeya Branch Post Office",
+  "name_am": "ሮብገቢያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.059188,
+  "longitude": 38.73714
+ },
+ {
+  "code": "PF011",
+  "name": "Lamberet Branch Post Office",
+  "name_am": "ላምበረት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.025069,
+  "longitude": 38.82491
+ },
+ {
+  "code": "PF012",
+  "name": "Balderas Branch Post Office",
+  "name_am": "ባልደራስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.025472,
+  "longitude": 38.78172
+ },
+ {
+  "code": "PF013",
+  "name": "Jemo Branch Post Office",
+  "name_am": "ጀሞ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.954972,
+  "longitude": 38.71358
+ },
+ {
+  "code": "PF014",
+  "name": "Asko Branch Post Office",
+  "name_am": "አስኮ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.066251,
+  "longitude": 38.69354
+ },
+ {
+  "code": "PF015",
+  "name": "Shiromeda Branch Post Office",
+  "name_am": "ሽሮ ሜዳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.06317,
+  "longitude": 38.76215
+ },
+ {
+  "code": "PF016",
+  "name": "Addis Ababa university Branch Post Office",
+  "name_am": "አዲስ አበባ ዩኒቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.047271,
+  "longitude": 38.75877
+ },
+ {
+  "code": "PF017",
+  "name": "Ambo zone Branch Post Office",
+  "name_am": "አምቦ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.982109,
+  "longitude": 37.85943
+ },
+ {
+  "code": "PF018",
+  "name": "Mekele Branch Post Office",
+  "name_am": "መቀሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.49355,
+  "longitude": 39.46574
+ },
+ {
+  "code": "PF019",
+  "name": "Tula Branch Post Office",
+  "name_am": "ቱላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.960992,
+  "longitude": 38.48012
+ },
+ {
+  "code": "PF020",
+  "name": "Lideta Branch Post Office",
+  "name_am": "ልደታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.015757,
+  "longitude": 38.73776
+ },
+ {
+  "code": "PF021",
+  "name": "Belay Zeleke Branch Post Office",
+  "name_am": "በላይ ዘለቀ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.145,
+  "longitude": 40.48967
+ },
+ {
+  "code": "PF022",
+  "name": "Meskel Square Branch Post Office",
+  "name_am": "መስቀል አደባባይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.00965,
+  "longitude": 38.76105
+ },
+ {
+  "code": "PF023",
+  "name": "Bole Medhanealem Branch Post Office",
+  "name_am": "ቦሌ መድኃኔዓለም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.999256,
+  "longitude": 38.78533
+ },
+ {
+  "code": "PF024",
+  "name": "Ayer Tena Branch Post Office",
+  "name_am": "አየር ጤና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.984911,
+  "longitude": 38.70435
+ },
+ {
+  "code": "PF025",
+  "name": "Addis Ketema Branch Post Office",
+  "name_am": "አዲስ ከተማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.035276,
+  "longitude": 38.73757
+ },
+ {
+  "code": "PF026",
+  "name": "Debrebirhan University Branch Post Office",
+  "name_am": "ደብረብርሃን ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.656906,
+  "longitude": 39.52078
+ },
+ {
+  "code": "PF027",
+  "name": "Debrezeyit Branch Post Office",
+  "name_am": "ደብረዘይት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.7499,
+  "longitude": 38.98334
+ },
+ {
+  "code": "PF028",
+  "name": "Wolo University Branch Post Office",
+  "name_am": "ወሎ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.17835,
+  "longitude": 39.61807
+ },
+ {
+  "code": "PF029",
+  "name": "Bistima Branch Post Office",
+  "name_am": "ቢስቲማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.33836,
+  "longitude": 39.77165
+ },
+ {
+  "code": "PF030",
+  "name": "Wer-Eillu Branch Post Office",
+  "name_am": "ወረኢሉ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.58904,
+  "longitude": 39.43865
+ },
+ {
+  "code": "PF031",
+  "name": "Woliso Branch Post Office",
+  "name_am": "ወሊሶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.542316,
+  "longitude": 37.96996
+ },
+ {
+  "code": "PF032",
+  "name": "Ambo university Branch Post Office",
+  "name_am": "አምቦ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.98225,
+  "longitude": 37.84479
+ },
+ {
+  "code": "PF033",
+  "name": "Ejaji Branch Post Office",
+  "name_am": "ኢጃጂ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.99644,
+  "longitude": 37.32629
+ },
+ {
+  "code": "PF034",
+  "name": "Tulubolo Branch Post Office",
+  "name_am": "ቱሉቦሎ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.662682,
+  "longitude": 38.21436
+ },
+ {
+  "code": "PF035",
+  "name": "Wolkite Branch Post Office",
+  "name_am": "ወልቂጤ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.290055,
+  "longitude": 37.77878
+ },
+ {
+  "code": "PF036",
+  "name": "Kachise Branch Post Office",
+  "name_am": "ካቺሴ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.597645,
+  "longitude": 37.84327
+ },
+ {
+  "code": "PF037",
+  "name": "Agemsa Branch Post Office",
+  "name_am": "አገምሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.717928,
+  "longitude": 38.46399
+ },
+ {
+  "code": "PF038",
+  "name": "Guder Branch Post Office",
+  "name_am": "ጉደር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.969101,
+  "longitude": 37.75952
+ },
+ {
+  "code": "PF039",
+  "name": "Abomsa Branch Post Office",
+  "name_am": "አቦምሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.490197,
+  "longitude": 39.828
+ },
+ {
+  "code": "PF040",
+  "name": "Awash 7 kilo Branch Post Office",
+  "name_am": "አዋሽ ሰባት ኪሎ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.998067,
+  "longitude": 40.17139
+ },
+ {
+  "code": "PF041",
+  "name": "Wenji Branch Post Office",
+  "name_am": "ወንጂ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.45116,
+  "longitude": 39.22245
+ },
+ {
+  "code": "PF042",
+  "name": "Adama Science and Technology University Branch Post Office",
+  "name_am": null,
+  "latitude": 8.56359,
+  "longitude": 39.29197
+ },
+ {
+  "code": "PF043",
+  "name": "Alem Tena Branch Post Office",
+  "name_am": "ዓለም ጤና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.297363,
+  "longitude": 38.94872
+ },
+ {
+  "code": "PF044",
+  "name": "Assela Branch Post Office",
+  "name_am": "አሰላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.9533,
+  "longitude": 39.13228
+ },
+ {
+  "code": "PF045",
+  "name": "Bekoji Branch Post Office",
+  "name_am": "በቆጂ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.532917,
+  "longitude": 39.25085
+ },
+ {
+  "code": "PF046",
+  "name": "Arsi Robe Branch Post Office",
+  "name_am": "አርሲ ሮቤ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.608184,
+  "longitude": 39.13556
+ },
+ {
+  "code": "PF047",
+  "name": "Huruta Branch Post Office",
+  "name_am": "ሁሩታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.15168,
+  "longitude": 39.35797
+ },
+ {
+  "code": "PF048",
+  "name": "Addis Ababa Zuria (Arada) Zone Branch Post Office",
+  "name_am": "አዲስ አበባ ዙሪያ (አራዳ) ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.03283,
+  "longitude": 38.74999
+ },
+ {
+  "code": "PF049",
+  "name": "Sebeta Branch Post Office",
+  "name_am": "ሰበታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.913039,
+  "longitude": 38.62412
+ },
+ {
+  "code": "PF050",
+  "name": "Alemgena Branch Post Office",
+  "name_am": "ዓለምገና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.933158,
+  "longitude": 38.6637
+ },
+ {
+  "code": "PF051",
+  "name": "Holeta Branch Post Office",
+  "name_am": "ሆለታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.064904,
+  "longitude": 38.49584
+ },
+ {
+  "code": "PF052",
+  "name": "Sululeta Branch Post Office",
+  "name_am": "ሱሉልታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.183372,
+  "longitude": 38.75819
+ },
+ {
+  "code": "PF053",
+  "name": "Muketuri Branch Post Office",
+  "name_am": "ሙከጡሪ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.51866,
+  "longitude": 38.87268
+ },
+ {
+  "code": "PF054",
+  "name": "Gohatsion Branch Post Office",
+  "name_am": "ጎሃጽዮን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.00455,
+  "longitude": 38.24756
+ },
+ {
+  "code": "PF055",
+  "name": "Alemketema Branch Post Office",
+  "name_am": "አለምከተማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.05684,
+  "longitude": 38.9955
+ },
+ {
+  "code": "PF056",
+  "name": "Sendafa Branch Post Office",
+  "name_am": "ሰንዳፋ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.149353,
+  "longitude": 39.02499
+ },
+ {
+  "code": "PF057",
+  "name": "Gundomeskel Branch Post Office",
+  "name_am": "ጉንዶ መስቀል ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.24754,
+  "longitude": 38.73509
+ },
+ {
+  "code": "PF058",
+  "name": "Debrebirhan Branch Post Office",
+  "name_am": "ደብረብርሃን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.676723,
+  "longitude": 39.52896
+ },
+ {
+  "code": "PF059",
+  "name": "Ataye Branch Post Office",
+  "name_am": "አጣዬ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.34128,
+  "longitude": 39.95813
+ },
+ {
+  "code": "PF060",
+  "name": "Shewarobit Branch Post Office",
+  "name_am": "ሽዋ ሮቢት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.9923,
+  "longitude": 39.8997
+ },
+ {
+  "code": "PF061",
+  "name": "Debresina Branch Post Office",
+  "name_am": "ደብረሲና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.847414,
+  "longitude": 39.7457
+ },
+ {
+  "code": "PF062",
+  "name": "Ankober Branch Post office",
+  "name_am": "አንኮበር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.595847,
+  "longitude": 39.73428
+ },
+ {
+  "code": "PF063",
+  "name": "Sheno Branch Post Office",
+  "name_am": "ሸኖ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.330405,
+  "longitude": 39.29434
+ },
+ {
+  "code": "PF064",
+  "name": "Molale Branch Post Office",
+  "name_am": "ሞላሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.12133,
+  "longitude": 39.66472
+ },
+ {
+  "code": "PF065",
+  "name": "Seladingay Branch Post Office",
+  "name_am": "ሠላድንጋይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.949734,
+  "longitude": 39.60821
+ },
+ {
+  "code": "PF066",
+  "name": "Mendida Branch Post Office",
+  "name_am": "መንዲዳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.655267,
+  "longitude": 39.29565
+ },
+ {
+  "code": "PF067",
+  "name": "Shola Gebeya Branch Post Office",
+  "name_am": "ሾላ ገበያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.211191,
+  "longitude": 39.40302
+ },
+ {
+  "code": "PF068",
+  "name": "Enewari Branch Post Office",
+  "name_am": "እንዋሪ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.890043,
+  "longitude": 39.12991
+ },
+ {
+  "code": "PF069",
+  "name": "Hawassa Zone Branch Post Office",
+  "name_am": "ሀዋሳ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.049936,
+  "longitude": 38.47252
+ },
+ {
+  "code": "PF070",
+  "name": "Yirgalem Branch Post Office",
+  "name_am": "ይርጋለም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.748333,
+  "longitude": 38.41068
+ },
+ {
+  "code": "PF071",
+  "name": "Negele Borena Branch Post Office",
+  "name_am": "ነጌሌ ቦረና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.333619,
+  "longitude": 39.57575
+ },
+ {
+  "code": "PF072",
+  "name": "Shakiso Branch Post Office",
+  "name_am": "ሻኪሶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.763741,
+  "longitude": 38.90725
+ },
+ {
+  "code": "PF073",
+  "name": "Kibremengisit Branch Post Office",
+  "name_am": "ክብረመንግስት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.877973,
+  "longitude": 38.98747
+ },
+ {
+  "code": "PF074",
+  "name": "Wadera Branch Post Office",
+  "name_am": "ዋደራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.743572,
+  "longitude": 39.31073
+ },
+ {
+  "code": "PF075",
+  "name": "Tercha Branch Post Office",
+  "name_am": "ተርጫ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.144746,
+  "longitude": 37.17352
+ },
+ {
+  "code": "PF076",
+  "name": "Humbo Branch Post Office",
+  "name_am": "ሁምቦ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.730494,
+  "longitude": 37.76425
+ },
+ {
+  "code": "PF077",
+  "name": "Gesuba Branch Post Office",
+  "name_am": "ገሱባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.724665,
+  "longitude": 37.55826
+ },
+ {
+  "code": "PF078",
+  "name": "Boditi Branch Post Office",
+  "name_am": "ቦዲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.950001,
+  "longitude": 37.85157
+ },
+ {
+  "code": "PF079",
+  "name": "Wolayta Sodo University Branch Post Office",
+  "name_am": "ወላይታ ሶዶ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.829107,
+  "longitude": 37.75088
+ },
+ {
+  "code": "PF080",
+  "name": "Durame Branch Post Office",
+  "name_am": "ዱራሜ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.242335,
+  "longitude": 37.8971
+ },
+ {
+  "code": "PF081",
+  "name": "Shinshicho Branch Post Office",
+  "name_am": "ሺንሺቾ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.200182,
+  "longitude": 37.76787
+ },
+ {
+  "code": "PF082",
+  "name": "Doyogena Branch Post Office",
+  "name_am": "ዶዮገና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.355403,
+  "longitude": 37.78508
+ },
+ {
+  "code": "PF083",
+  "name": "Werabe Branch Post Office",
+  "name_am": "ወራቤ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.854698,
+  "longitude": 38.18815
+ },
+ {
+  "code": "PF084",
+  "name": "Butajera Branch Post Office",
+  "name_am": "ቡታጅራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.119541,
+  "longitude": 38.37799
+ },
+ {
+  "code": "PF085",
+  "name": "Bonosha Branch Post Office",
+  "name_am": "ቦኖሻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.488127,
+  "longitude": 38.11074
+ },
+ {
+  "code": "PF086",
+  "name": "Hadero Branch Post Office",
+  "name_am": "ሀዴሮ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.197302,
+  "longitude": 37.65463
+ },
+ {
+  "code": "PF087",
+  "name": "Wachamo University Branch Post Office",
+  "name_am": "ዋቻሞ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.552735,
+  "longitude": 37.88257
+ },
+ {
+  "code": "PF088",
+  "name": "Dalocha Branch Post Office",
+  "name_am": "ዳሎቻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.792884,
+  "longitude": 38.24043
+ },
+ {
+  "code": "PF089",
+  "name": "Hossana Zone Branch Post Office",
+  "name_am": "ሀሳዕና ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.551111,
+  "longitude": 37.8502
+ },
+ {
+  "code": "PF090",
+  "name": "Halaba Branch Post Office",
+  "name_am": "ሀላባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.306569,
+  "longitude": 38.09016
+ },
+ {
+  "code": "PF091",
+  "name": "Moyale Branch Post Office",
+  "name_am": "ሞያሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 3.544558,
+  "longitude": 39.04614
+ },
+ {
+  "code": "PF092",
+  "name": "Dilla Branch Post Office",
+  "name_am": "ዲላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.411095,
+  "longitude": 38.31185
+ },
+ {
+  "code": "PF093",
+  "name": "Dilla University Main Campus Branch Post Office",
+  "name_am": "ዲላ ዩኒቨርሲቲ ዋና ግቢ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.424296,
+  "longitude": 38.27683
+ },
+ {
+  "code": "PF094",
+  "name": "Gedeb Branch Post Office",
+  "name_am": "ገደብ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.913338,
+  "longitude": 38.25196
+ },
+ {
+  "code": "PF095",
+  "name": "Wenago Branch Post Office",
+  "name_am": "ወናጎ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.319883,
+  "longitude": 38.24943
+ },
+ {
+  "code": "PF096",
+  "name": "Teltele Branch Post Office",
+  "name_am": "ተልተሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.065877,
+  "longitude": 37.37882
+ },
+ {
+  "code": "PF097",
+  "name": "Yabelo Branch Post Office",
+  "name_am": "ያቤሎ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 4.891583,
+  "longitude": 38.09144
+ },
+ {
+  "code": "PF098",
+  "name": "Cheleleqitu Branch Post Office",
+  "name_am": "ጨለለቅቱ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.005219,
+  "longitude": 38.14597
+ },
+ {
+  "code": "PF099",
+  "name": "Yirgachefe Branch Post Office",
+  "name_am": "ይርጋ ጨፌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.162319,
+  "longitude": 38.20587
+ },
+ {
+  "code": "PF100",
+  "name": "Bulehora University Branch Post Office",
+  "name_am": "ቡሌ ሆራ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.633123,
+  "longitude": 38.19888
+ },
+ {
+  "code": "PF101",
+  "name": "Fincha No 1 Branch Post Office",
+  "name_am": "ፊንጫ ቁ 1 ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.572186,
+  "longitude": 37.3645
+ },
+ {
+  "code": "PF102",
+  "name": "Arba Minch Zone Branch Post Office",
+  "name_am": "አርባምንጭ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.035781,
+  "longitude": 37.55334
+ },
+ {
+  "code": "PF103",
+  "name": "Shecha Branch Post Office",
+  "name_am": "ሼቻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.009933,
+  "longitude": 37.52867
+ },
+ {
+  "code": "PF104",
+  "name": "Arba Minch University Branch Post Office",
+  "name_am": "አርባምንጭ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.066097,
+  "longitude": 37.55926
+ },
+ {
+  "code": "PF105",
+  "name": "Gidole Branch Post Office",
+  "name_am": "ጊዶሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.649749,
+  "longitude": 37.36937
+ },
+ {
+  "code": "PF106",
+  "name": "Jinka Branch Post Office",
+  "name_am": "ጂንካ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.786718,
+  "longitude": 36.56451
+ },
+ {
+  "code": "PF107",
+  "name": "Gerese Branch Post Office",
+  "name_am": "ገረሴ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.921667,
+  "longitude": 37.2918
+ },
+ {
+  "code": "PF108",
+  "name": "Chencha Branch Post Office",
+  "name_am": "ጨንቻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.279891,
+  "longitude": 37.49456
+ },
+ {
+  "code": "PF109",
+  "name": "Konso Branch Post Office",
+  "name_am": "ኮንሶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.341002,
+  "longitude": 37.43968
+ },
+ {
+  "code": "PF110",
+  "name": "Zefne Branch Post Office",
+  "name_am": "ዘፍኔ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.475063,
+  "longitude": 37.63706
+ },
+ {
+  "code": "PF111",
+  "name": "Abaya Campus Branch Post Office",
+  "name_am": "አባያ ካምባስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.010596,
+  "longitude": 37.55375
+ },
+ {
+  "code": "PF112",
+  "name": "Meki Branch Post Office",
+  "name_am": "መቂ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.168486,
+  "longitude": 38.83854
+ },
+ {
+  "code": "PF113",
+  "name": "Arsi Negele Branch Post Office",
+  "name_am": "አርሲ ነገሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.358731,
+  "longitude": 38.66913
+ },
+ {
+  "code": "PF114",
+  "name": "Bulbula Branch Post Office",
+  "name_am": "ቡልቡላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.717179,
+  "longitude": 38.65116
+ },
+ {
+  "code": "PF115",
+  "name": "Kuyera Branch Post Office",
+  "name_am": "ኩየራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.311037,
+  "longitude": 38.64898
+ },
+ {
+  "code": "PF116",
+  "name": "Kofele Branch Post Office",
+  "name_am": "ኮፈሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.080382,
+  "longitude": 38.77837
+ },
+ {
+  "code": "PF117",
+  "name": "Wendo Genet Forest College Branch Post Office",
+  "name_am": "ወንዶ ገነት ደን ኮሌጅ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.098868,
+  "longitude": 38.62928
+ },
+ {
+  "code": "PF118",
+  "name": "Bale Robe Zone Branch Post Office",
+  "name_am": "ባሌ ሮቤ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.111137,
+  "longitude": 40.00296
+ },
+ {
+  "code": "PF119",
+  "name": "Bale Goba Branch Post Office",
+  "name_am": "ባሌ ጎባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.011572,
+  "longitude": 39.9761
+ },
+ {
+  "code": "PF120",
+  "name": "Angetu Branch Post Office",
+  "name_am": "አንጌቱ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.333333,
+  "longitude": 39.48333
+ },
+ {
+  "code": "PF121",
+  "name": "Dodola Branch Post Office",
+  "name_am": "ዶዶላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.979195,
+  "longitude": 39.18037
+ },
+ {
+  "code": "PF122",
+  "name": "Adaba Branch Post Office",
+  "name_am": "አዳባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.003759,
+  "longitude": 39.39063
+ },
+ {
+  "code": "PF123",
+  "name": "Hayik Branch Post Office",
+  "name_am": "ሀይቅ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.31095,
+  "longitude": 39.6802
+ },
+ {
+  "code": "PF124",
+  "name": "Mekane Selam Branch Post Office",
+  "name_am": "መካነ ሰላም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.75124,
+  "longitude": 38.76038
+ },
+ {
+  "code": "PF125",
+  "name": "Kemisse Branch Post Office",
+  "name_am": "ኬሚሴ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.71864,
+  "longitude": 39.86432
+ },
+ {
+  "code": "PF126",
+  "name": "Bati Branch Post Office",
+  "name_am": "ባቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.20352,
+  "longitude": 40.04245
+ },
+ {
+  "code": "PF127",
+  "name": "Worgessa Branch Post Office",
+  "name_am": "ወርጌሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.54389,
+  "longitude": 39.62286
+ },
+ {
+  "code": "PF128",
+  "name": "Dawunt Branch Post Office",
+  "name_am": "ዳውንት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.47516,
+  "longitude": 38.86237
+ },
+ {
+  "code": "PF129",
+  "name": "Gashena Branch Post Office",
+  "name_am": "ጋሻና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.68626,
+  "longitude": 38.92243
+ },
+ {
+  "code": "PF130",
+  "name": "Dubti Branch Post Office",
+  "name_am": "ዱብቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.7366,
+  "longitude": 41.08192
+ },
+ {
+  "code": "PF131",
+  "name": "Logya Branch Post Office",
+  "name_am": "ሎጊያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.72917,
+  "longitude": 40.98944
+ },
+ {
+  "code": "PF132",
+  "name": "Semera University Branch Post Office",
+  "name_am": "ሠመራ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.8006,
+  "longitude": 40.99275
+ },
+ {
+  "code": "PF133",
+  "name": "Semera Zone Branch Post Office",
+  "name_am": "ሠመራ ዞን ፖስታ ቤት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.79128,
+  "longitude": 41.00958
+ },
+ {
+  "code": "PF134",
+  "name": "Bahirdar University Branch Post Office",
+  "name_am": "ባህርዳር ዩንቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.57097,
+  "longitude": 37.39872
+ },
+ {
+  "code": "PF135",
+  "name": "Bahirdar Branch Post Office",
+  "name_am": "ባህርዳር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.5944,
+  "longitude": 37.39335
+ },
+ {
+  "code": "PF136",
+  "name": "Dangila Branch Post Office",
+  "name_am": "ዳንግላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.25955,
+  "longitude": 36.84143
+ },
+ {
+  "code": "PF137",
+  "name": "Durbete Branch Post Office",
+  "name_am": "ዱርቤቴ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.3585,
+  "longitude": 36.95832
+ },
+ {
+  "code": "PF138",
+  "name": "Merawi Branch Post Office",
+  "name_am": "መራዊ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.41525,
+  "longitude": 37.15755
+ },
+ {
+  "code": "PF139",
+  "name": "Injibara Branch Post Office",
+  "name_am": "እንጅባራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.95828,
+  "longitude": 36.92992
+ },
+ {
+  "code": "PF140",
+  "name": "Gelgelbeles Branch Post Office",
+  "name_am": "ግልገል በለስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.15744,
+  "longitude": 36.34248
+ },
+ {
+  "code": "PF141",
+  "name": "Manbuk Branch Post Office",
+  "name_am": "ማንቡክ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.2968,
+  "longitude": 36.2441
+ },
+ {
+  "code": "PF142",
+  "name": "Tana Bahirdar Branch Post Office",
+  "name_am": "ጣና ባህርዳር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.59845,
+  "longitude": 37.36536
+ },
+ {
+  "code": "PF143",
+  "name": "Mankush Branch Post Office",
+  "name_am": "ማንኩሽ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.26573,
+  "longitude": 35.289
+ },
+ {
+  "code": "PF144",
+  "name": "Meshenti Branch Post Office",
+  "name_am": "መሸንቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.48034,
+  "longitude": 37.28997
+ },
+ {
+  "code": "PF145",
+  "name": "Gonder Zone Branch Post Office",
+  "name_am": "ጎንደር ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.61256,
+  "longitude": 37.46757
+ },
+ {
+  "code": "PF146",
+  "name": "Metema Yohannis Branch Post Office",
+  "name_am": "መተማ ዮሀንስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.95304,
+  "longitude": 36.15663
+ },
+ {
+  "code": "PF147",
+  "name": "Amba Georgis Branch Post Office",
+  "name_am": "አምባጌዎርጊስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.76652,
+  "longitude": 37.62177
+ },
+ {
+  "code": "PF148",
+  "name": "Dabat Branch Post Office",
+  "name_am": "ዳባት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.98354,
+  "longitude": 37.76641
+ },
+ {
+  "code": "PF149",
+  "name": "Debarq Branch Post Office",
+  "name_am": "ደባርቅ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.15332,
+  "longitude": 37.89869
+ },
+ {
+  "code": "PF150",
+  "name": "Azezo Branch Post Office",
+  "name_am": "አዘዞ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.55862,
+  "longitude": 37.43078
+ },
+ {
+  "code": "PF151",
+  "name": "Maksegnit Branch Post Office",
+  "name_am": "ማክሰኝት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.38372,
+  "longitude": 37.55213
+ },
+ {
+  "code": "PF152",
+  "name": "Janamora Branch Post Office",
+  "name_am": "ጃናሞራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.00858,
+  "longitude": 38.11013
+ },
+ {
+  "code": "PF153",
+  "name": "Chuahit Branch Post Office",
+  "name_am": "ጯሂት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.33327,
+  "longitude": 37.22477
+ },
+ {
+  "code": "PF154",
+  "name": "Debre Markos university Branch Post Office",
+  "name_am": "ደብረ ማርቆስ ዩኒበርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.32943,
+  "longitude": 37.74473
+ },
+ {
+  "code": "PF155",
+  "name": "Finote selam Branch Post Office",
+  "name_am": "ፍኖተ ሰላም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.68002,
+  "longitude": 37.25561
+ },
+ {
+  "code": "PF156",
+  "name": "Bichena Branch Post Office",
+  "name_am": "ቢቸና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.45239,
+  "longitude": 38.20111
+ },
+ {
+  "code": "PF157",
+  "name": "Dembecha Branch Post Office",
+  "name_am": "ደምበጫ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.56502,
+  "longitude": 37.49093
+ },
+ {
+  "code": "PF158",
+  "name": "Debre work Branch Post Office",
+  "name_am": "ደብረ ወርቅ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.65007,
+  "longitude": 38.16589
+ },
+ {
+  "code": "PF159",
+  "name": "Debre Elias Branch Post Office",
+  "name_am": "ደብረኤልያስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.29854,
+  "longitude": 37.46197
+ },
+ {
+  "code": "PF160",
+  "name": "Rebu Gebya Branch Post Office",
+  "name_am": "ረቡ ገበያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.54425,
+  "longitude": 37.76539
+ },
+ {
+  "code": "PF161",
+  "name": "Bibugn Branch Post Office",
+  "name_am": "ቢቡኝ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.85043,
+  "longitude": 37.7416
+ },
+ {
+  "code": "PF162",
+  "name": "Lumame Branch Post Office",
+  "name_am": "ሉማሜ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.25098,
+  "longitude": 37.94217
+ },
+ {
+  "code": "PF163",
+  "name": "Genet Abo Branch Post Office",
+  "name_am": "ገነት አቦ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.81651,
+  "longitude": 37.42472
+ },
+ {
+  "code": "PF164",
+  "name": "Jimma Zone Branch Post Office",
+  "name_am": "ጅማ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.67586,
+  "longitude": 36.83026
+ },
+ {
+  "code": "PF165",
+  "name": "Agaro Branch Post Office",
+  "name_am": "አጋሮ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.85496,
+  "longitude": 36.58667
+ },
+ {
+  "code": "PF166",
+  "name": "Bonga Branch Post Office",
+  "name_am": "ቦንጋ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.26556,
+  "longitude": 36.24527
+ },
+ {
+  "code": "PF167",
+  "name": "Mizan Teferi Branch Post Office",
+  "name_am": "ሚዛን ተፈሪ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.99655,
+  "longitude": 35.59026
+ },
+ {
+  "code": "PF168",
+  "name": "Limu Genet Branch Post Office",
+  "name_am": "ሊሙ ገነት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.08997,
+  "longitude": 36.95249
+ },
+ {
+  "code": "PF169",
+  "name": "Jimma University Branch Post Office",
+  "name_am": "ጅማ ዩኒቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.68229,
+  "longitude": 36.85592
+ },
+ {
+  "code": "PF170",
+  "name": "Asendabo Branch Post Office",
+  "name_am": "አሰንዳቦ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.7627,
+  "longitude": 37.23301
+ },
+ {
+  "code": "PF171",
+  "name": "Wushwushe Branch Post Office",
+  "name_am": "ዉሽውሽ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.29846,
+  "longitude": 36.14802
+ },
+ {
+  "code": "PF172",
+  "name": "Sekoru Branch Post Office",
+  "name_am": "ሰኮሩ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.92519,
+  "longitude": 37.42265
+ },
+ {
+  "code": "PF173",
+  "name": "Mizan Tepi University Branch Post Office Branch Post Office",
+  "name_am": "ሚዛን ዩኒቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.99383,
+  "longitude": 35.58221
+ },
+ {
+  "code": "PF174",
+  "name": "Assosa University Branch Post Office",
+  "name_am": "አሶሳ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.08945,
+  "longitude": 34.55876
+ },
+ {
+  "code": "PF175",
+  "name": "Bambasi Branch Post Office",
+  "name_am": "ባምቤሲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.75832,
+  "longitude": 34.73033
+ },
+ {
+  "code": "PF176",
+  "name": "Assosa Branch Post Office",
+  "name_am": "አሶሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.06383,
+  "longitude": 34.53841
+ },
+ {
+  "code": "PF177",
+  "name": "Kurmuk Branch Post Office",
+  "name_am": "ኩርሙክ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.57735,
+  "longitude": 34.34013
+ },
+ {
+  "code": "PF178",
+  "name": "Nekemte Zone Branch Post Office",
+  "name_am": "ነቀምት ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.0893,
+  "longitude": 36.5554
+ },
+ {
+  "code": "PF179",
+  "name": "Dembi Dollo Branch Post Office",
+  "name_am": "ደምቢ ዶሎ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.53635,
+  "longitude": 34.801
+ },
+ {
+  "code": "PF180",
+  "name": "Guliso Branch Post Office",
+  "name_am": "ጉሉሶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.16149,
+  "longitude": 35.47454
+ },
+ {
+  "code": "PF181",
+  "name": "Kiltu kara Branch Post Office",
+  "name_am": "ቅልቱ ካራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.695046,
+  "longitude": 35.25829
+ },
+ {
+  "code": "PF182",
+  "name": "Gimbi Branch Post Office",
+  "name_am": "ጊምቢ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.17885,
+  "longitude": 35.8337
+ },
+ {
+  "code": "PF183",
+  "name": "Gelila Branch Post Office",
+  "name_am": "ገሊላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.84577,
+  "longitude": 36.47457
+ },
+ {
+  "code": "PF184",
+  "name": "Haro limu Branch Post Office",
+  "name_am": "ሀሮሊሙ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.15212,
+  "longitude": 36.51684
+ },
+ {
+  "code": "PF185",
+  "name": "Gida Ayana Branch Post Office",
+  "name_am": "ጊዳ አያና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.869001,
+  "longitude": 36.62761
+ },
+ {
+  "code": "PF186",
+  "name": "Wollega University Branch Post Office",
+  "name_am": "ወለጋ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.08127,
+  "longitude": 36.58266
+ },
+ {
+  "code": "PF187",
+  "name": "Tepi University Branch Post Office",
+  "name_am": "ቲፒ ዮንቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.196693,
+  "longitude": 35.42887
+ },
+ {
+  "code": "PF188",
+  "name": "Tepi Branch Post Office",
+  "name_am": "ቲፒ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.19687,
+  "longitude": 35.4226
+ },
+ {
+  "code": "PF189",
+  "name": "Buno Bedele Branch Post Office",
+  "name_am": "ቡኖ በደሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.454096,
+  "longitude": 36.35523
+ },
+ {
+  "code": "PF190",
+  "name": "Masha Branch Post Office",
+  "name_am": "ማሻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.79379,
+  "longitude": 35.48559
+ },
+ {
+  "code": "PF191",
+  "name": "Ashewa Branch Post Office",
+  "name_am": "አሸዋ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.014851,
+  "longitude": 38.78756
+ },
+ {
+  "code": "PF192",
+  "name": "Gelemso Branch Post Office",
+  "name_am": "ገለምሶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.816874,
+  "longitude": 40.52463
+ },
+ {
+  "code": "PF193",
+  "name": "Hirna Branch Post Office",
+  "name_am": "ሂርና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.21609,
+  "longitude": 41.09969
+ },
+ {
+  "code": "PF194",
+  "name": "Bedesa Branch Post Office",
+  "name_am": "በዴሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.904038,
+  "longitude": 40.78173
+ },
+ {
+  "code": "PF195",
+  "name": "Mechara Branch Post Office",
+  "name_am": "መቻራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.601933,
+  "longitude": 40.32284
+ },
+ {
+  "code": "PF196",
+  "name": "Micheta Branch Post Office",
+  "name_am": "ሚጨታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.570457,
+  "longitude": 40.31897
+ },
+ {
+  "code": "PF197",
+  "name": "Gursum Branch Post Office",
+  "name_am": "ጉርስም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.356196,
+  "longitude": 42.39665
+ },
+ {
+  "code": "PF198",
+  "name": "Girawa Branch Post Office",
+  "name_am": "ግራዋ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.136838,
+  "longitude": 41.83675
+ },
+ {
+  "code": "PF199",
+  "name": "Deder Branch Post Office",
+  "name_am": "ደደር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.312618,
+  "longitude": 41.44227
+ },
+ {
+  "code": "PF200",
+  "name": "Haremaya Branch Post Office",
+  "name_am": "ሐረማያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.388644,
+  "longitude": 42.01546
+ },
+ {
+  "code": "PF201",
+  "name": "Babile Branch Post Office",
+  "name_am": "ባቢሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.225713,
+  "longitude": 42.33058
+ },
+ {
+  "code": "PF202",
+  "name": "Jigjiga Zone Branch Post Office",
+  "name_am": "ጅግጅጋ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.350562,
+  "longitude": 42.79808
+ },
+ {
+  "code": "PF203",
+  "name": "Qebiridehar Branch Post Office",
+  "name_am": "ቀብሪደሃር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.741653,
+  "longitude": 44.26211
+ },
+ {
+  "code": "PF204",
+  "name": "Degahabur Branch Post Office",
+  "name_am": "ደጋሃቡር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.218588,
+  "longitude": 43.55873
+ },
+ {
+  "code": "PF205",
+  "name": "Togo Wuchale Branch Post Office",
+  "name_am": "ቶጎውጫሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.51077,
+  "longitude": 39.6131
+ },
+ {
+  "code": "PF206",
+  "name": "Jigjiga University Branch Post Office",
+  "name_am": "ጅግጅጋ ዩንቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.361346,
+  "longitude": 42.83077
+ },
+ {
+  "code": "PF207",
+  "name": "Mekele University Adi Haqi Campus Branch Post Office",
+  "name_am": "መቀሌ ዩንቨርስቲ አዲ ሀቂ ካምፓስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.4936,
+  "longitude": 39.4657
+ },
+ {
+  "code": "PF208",
+  "name": "Mehoni Branch Post Office",
+  "name_am": "መሆኒ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.7992,
+  "longitude": 39.64407
+ },
+ {
+  "code": "PF209",
+  "name": "Alamata Branch Post Office",
+  "name_am": "አለማጣ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.41967,
+  "longitude": 39.55368
+ },
+ {
+  "code": "PF210",
+  "name": "Adigrat Branch Post Office",
+  "name_am": "አዲግራት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.2783,
+  "longitude": 39.46056
+ },
+ {
+  "code": "PF211",
+  "name": "Edaga Hamus Branch Post Office",
+  "name_am": "እዳጋ ሀሙስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.17989,
+  "longitude": 39.56143
+ },
+ {
+  "code": "PF212",
+  "name": "Adi Gudom Branch Post Office",
+  "name_am": "አዲ ጉደም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.24491,
+  "longitude": 39.52007
+ },
+ {
+  "code": "PF213",
+  "name": "Mekele University Endeyesus Campus Branch Post Office",
+  "name_am": "መቀሌ ዩንቨርስቲ እደየሱስ ካምፓስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.47993,
+  "longitude": 39.48494
+ },
+ {
+  "code": "PF214",
+  "name": "Maychew Branch Post Office",
+  "name_am": "ማይጨው ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.78671,
+  "longitude": 39.54334
+ },
+ {
+  "code": "PF215",
+  "name": "Mekele Branch Post Office",
+  "name_am": "መቀሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.47993,
+  "longitude": 39.48494
+ },
+ {
+  "code": "PF216",
+  "name": "Hagereselam Branch Post Office",
+  "name_am": "ሀገረሰላም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.6503,
+  "longitude": 39.17257
+ },
+ {
+  "code": "PF217",
+  "name": "Axum Branch Post Office",
+  "name_am": "አክሱም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.13403,
+  "longitude": 38.74729
+ },
+ {
+  "code": "PF218",
+  "name": "Adwa Branch Post Office",
+  "name_am": "አድዋ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.16365,
+  "longitude": 38.89372
+ },
+ {
+  "code": "PF219",
+  "name": "Sheraro Branch Post Office",
+  "name_am": "ሸራሮ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.39696,
+  "longitude": 37.77425
+ },
+ {
+  "code": "PF220",
+  "name": "Adiabun Branch Post Office",
+  "name_am": "አዲአቡን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.19061,
+  "longitude": 38.87804
+ },
+ {
+  "code": "PF221",
+  "name": "Axum univrsity Branch Post Office",
+  "name_am": "አክሱም ዩንቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.13403,
+  "longitude": 38.74729
+ },
+ {
+  "code": "PF222",
+  "name": "Wuqro Mayra Branch Post Office",
+  "name_am": "ውቅሮ ማይራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.12251,
+  "longitude": 38.59266
+ },
+ {
+  "code": "PF223",
+  "name": "Edaga Arbi Branch Post Office",
+  "name_am": "እዳጋ አርቢ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.20637,
+  "longitude": 39.24275
+ },
+ {
+  "code": "PF224",
+  "name": "Shire Endesilasie Branch Post Office",
+  "name_am": "ሽሬ እንደስላሴ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.1057,
+  "longitude": 38.2849
+ },
+ {
+  "code": "PF225",
+  "name": "Adihageri Branch Post Office",
+  "name_am": "አዲሃገሪ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.5323,
+  "longitude": 38.054
+ },
+ {
+  "code": "PF226",
+  "name": "Maytsebri Branch Post Office",
+  "name_am": "ማይፀብሪ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.57196,
+  "longitude": 38.12744
+ },
+ {
+  "code": "PF227",
+  "name": "Dessie Kombolcha Branch Post Office",
+  "name_am": "ደሴ ኮምቦልቻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.08524,
+  "longitude": 39.74008
+ },
+ {
+  "code": "PF228",
+  "name": "Karamile Branch Post Office",
+  "name_am": "ካራሚሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.374042,
+  "longitude": 41.36514
+ },
+ {
+  "code": "PF229",
+  "name": "Jarso Branch Post Office",
+  "name_am": "ጃርሶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.5207,
+  "longitude": 35.44486
+ },
+ {
+  "code": "PF230",
+  "name": "Qersa Branch Post Office",
+  "name_am": "ቀርሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.372031,
+  "longitude": 41.80044
+ },
+ {
+  "code": "PF231",
+  "name": "Fedis Branch Post Office",
+  "name_am": "ፈዲስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.828705,
+  "longitude": 42.01266
+ },
+ {
+  "code": "PF232",
+  "name": "Bedeno Branch Post Office",
+  "name_am": "በደኖ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.107996,
+  "longitude": 41.63079
+ },
+ {
+  "code": "PF233",
+  "name": "Harar Zone Branch Post Office",
+  "name_am": "ሐረር ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.311064,
+  "longitude": 42.12623
+ },
+ {
+  "code": "PF234",
+  "name": "Mieso Branch Post Office",
+  "name_am": "ሚኤሶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.233279,
+  "longitude": 40.75485
+ },
+ {
+  "code": "PF235",
+  "name": "Sabiyan Branch Post Office",
+  "name_am": "ሳቢያን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.608666,
+  "longitude": 41.83957
+ },
+ {
+  "code": "PF236",
+  "name": "Melkajebedu Branch Post Office",
+  "name_am": "መልካጀብዱ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.620014,
+  "longitude": 41.78086
+ },
+ {
+  "code": "PF237",
+  "name": "Dabo Hana Branch Post Office",
+  "name_am": "ዳቦ ሃና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.75,
+  "longitude": 36.28333
+ },
+ {
+  "code": "PF238",
+  "name": "Gore Branch Post Office",
+  "name_am": "ጎሬ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.22248,
+  "longitude": 35.52892
+ },
+ {
+  "code": "PF239",
+  "name": "Gechie Branch Post Office",
+  "name_am": "ገቺ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.33145,
+  "longitude": 36.42316
+ },
+ {
+  "code": "PF240",
+  "name": "Mekane Selam Branch Post Office",
+  "name_am": "መካነ ሰላም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.74809,
+  "longitude": 38.75903
+ },
+ {
+  "code": "PF241",
+  "name": "Sirbo Branch Post Office",
+  "name_am": "ሲርቦ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.536215,
+  "longitude": 39.37249
+ },
+ {
+  "code": "PF242",
+  "name": "Haru Branch Post Office",
+  "name_am": "ሀሩ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.134517,
+  "longitude": 38.14292
+ },
+ {
+  "code": "PF243",
+  "name": "Arbaya Branch Post Office",
+  "name_am": "አርባያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.48001,
+  "longitude": 37.82692
+ },
+ {
+  "code": "PF244",
+  "name": "Jigjiga University Branch Post Office",
+  "name_am": "ጅግጅጋ ዩንቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.741653,
+  "longitude": 44.26211
+ },
+ {
+  "code": "PF245",
+  "name": "Sheybrench Branch Post Office",
+  "name_am": "ሼይቤንች ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.9606,
+  "longitude": 35.77102
+ },
+ {
+  "code": "PF246",
+  "name": "Warder Branch Post Office",
+  "name_am": "ዋርዴር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.971735,
+  "longitude": 45.3247
+ },
+ {
+  "code": "PF247",
+  "name": "Ameya Branch Post Office",
+  "name_am": "አመያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.105385,
+  "longitude": 36.65874
+ },
+ {
+  "code": "PF248",
+  "name": "Arsi University Branch Post Office",
+  "name_am": "አርሲ ዩንቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.9354,
+  "longitude": 39.1179
+ },
+ {
+  "code": "PF249",
+  "name": "Bachuma Branch Post Office",
+  "name_am": "ባቹማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.26719,
+  "longitude": 36.24681
+ },
+ {
+  "code": "PF250",
+  "name": "Boje chekorsa Branch Post Office",
+  "name_am": "ቦጂጮቆርሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.500981,
+  "longitude": 36.08576
+ },
+ {
+  "code": "PF251",
+  "name": "Qulibi Branch Post Office",
+  "name_am": "ቁልቢ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.50245,
+  "longitude": 38.2352
+ },
+ {
+  "code": "PF252",
+  "name": "Awash Melikasa Branch Post Office",
+  "name_am": "አዋሽ መልካሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.392207,
+  "longitude": 39.32915
+ },
+ {
+  "code": "PF253",
+  "name": "Gera Branch Post Office",
+  "name_am": "ጌራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.53256,
+  "longitude": 36.39664
+ },
+ {
+  "code": "PF254",
+  "name": "Gecha Branch Post Office",
+  "name_am": "ጌጫ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.56124,
+  "longitude": 35.40351
+ },
+ {
+  "code": "PF255",
+  "name": "Shirka Branch Post Office",
+  "name_am": "ሽርካ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.617671,
+  "longitude": 39.49227
+ },
+ {
+  "code": "PF256",
+  "name": "Nada Branch Post Office",
+  "name_am": "ናዳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.63208,
+  "longitude": 37.25292
+ },
+ {
+  "code": "PF257",
+  "name": "Hirmata Branch Post Office",
+  "name_am": "ሔርማታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.67467,
+  "longitude": 36.83557
+ },
+ {
+  "code": "PF258",
+  "name": "Bele Branch Post Office",
+  "name_am": "በሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.731395,
+  "longitude": 39.99746
+ },
+ {
+  "code": "PF259",
+  "name": "Ogolcho Branch Post Office",
+  "name_am": "ኦጎልቾ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.042734,
+  "longitude": 39.01017
+ },
+ {
+  "code": "PF260",
+  "name": "Yebu Branch Post Office",
+  "name_am": "የቡ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.756309,
+  "longitude": 36.77656
+ },
+ {
+  "code": "PF261",
+  "name": "Ameya Branch Post Office",
+  "name_am": "አመያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.10719,
+  "longitude": 36.67462
+ },
+ {
+  "code": "PF262",
+  "name": "Fofa Branch Post Office",
+  "name_am": "ፎፋ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.85277,
+  "longitude": 37.52136
+ },
+ {
+  "code": "PF263",
+  "name": "Yejube Branch Post Office",
+  "name_am": "የጁቤ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.15543,
+  "longitude": 37.74794
+ },
+ {
+  "code": "PF264",
+  "name": "Abobo Branch Post Office",
+  "name_am": "አቦቦ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.89114,
+  "longitude": 34.52599
+ },
+ {
+  "code": "PF265",
+  "name": "Seka Branch Post Office",
+  "name_am": "ሰቃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.78444,
+  "longitude": 36.72652
+ },
+ {
+  "code": "PF266",
+  "name": "Sekoru Branch Post Office",
+  "name_am": "ሰኮሩ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.92519,
+  "longitude": 37.42265
+ },
+ {
+  "code": "PF267",
+  "name": "Dimtu Branch Post Office",
+  "name_am": "ዲምቱ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.84943,
+  "longitude": 37.23436
+ },
+ {
+  "code": "PF268",
+  "name": "Sagure Branch Post Office",
+  "name_am": "ሳጉሬ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.756822,
+  "longitude": 39.15968
+ },
+ {
+  "code": "PF269",
+  "name": "Asasa Branch Post Office",
+  "name_am": "አሳሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.10283,
+  "longitude": 39.19569
+ },
+ {
+  "code": "PF270",
+  "name": "Wachu Branch Post Office",
+  "name_am": "ዋጩ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.962334,
+  "longitude": 40.68543
+ },
+ {
+  "code": "PF271",
+  "name": "Saja Branch Post Office",
+  "name_am": "ሳጃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.96878,
+  "longitude": 37.44059
+ },
+ {
+  "code": "PF272",
+  "name": "Mojo Branch Post Office",
+  "name_am": "ሞጆ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.59948,
+  "longitude": 39.12393
+ },
+ {
+  "code": "PF273",
+  "name": "Dekises Branch Post Office",
+  "name_am": "ዲክሲስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.052392,
+  "longitude": 39.56029
+ },
+ {
+  "code": "PF274",
+  "name": "Jimma Univarsity Technology Institute Branch Post Office",
+  "name_am": "ጅማ ዩኒቨርስቲ ቴክኖሎጂ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.093371,
+  "longitude": 36.94605
+ },
+ {
+  "code": "PF275",
+  "name": "Dukem Branch Post Office",
+  "name_am": "ዱከም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.79511,
+  "longitude": 38.89911
+ },
+ {
+  "code": "PF276",
+  "name": "Gorie Branch Post Office",
+  "name_am": "ጎሪ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.62068,
+  "longitude": 35.32108
+ },
+ {
+  "code": "PF277",
+  "name": "Gewane Branch Post Office",
+  "name_am": "ገዋኔ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.152668,
+  "longitude": 39.35175
+ },
+ {
+  "code": "PF278",
+  "name": "Wolkite university Branch Post Office",
+  "name_am": "ወልቂጤ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.214994,
+  "longitude": 37.80034
+ },
+ {
+  "code": "PF279",
+  "name": "Hurumu Branch Post Office",
+  "name_am": "ሁሩሙ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.3469,
+  "longitude": 35.85471
+ },
+ {
+  "code": "PF280",
+  "name": "Itang Branch Post Office",
+  "name_am": "ኢታንግ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.19701,
+  "longitude": 34.26669
+ },
+ {
+  "code": "PF281",
+  "name": "Gambela Zone Branch Post Office",
+  "name_am": "ጋምቤላ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.2424,
+  "longitude": 34.60264
+ },
+ {
+  "code": "PF282",
+  "name": "Adele Branch Post Office",
+  "name_am": "አደሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.79009,
+  "longitude": 39.9039
+ },
+ {
+  "code": "PF283",
+  "name": "Mettu Branch Post Office",
+  "name_am": "መቱ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.29653,
+  "longitude": 35.58326
+ },
+ {
+  "code": "PF284",
+  "name": "Mettu University Branch Post Office",
+  "name_am": "መቱ ዮንቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.317781,
+  "longitude": 35.55823
+ },
+ {
+  "code": "PF285",
+  "name": "Lare Branch Post Office",
+  "name_am": "ላሬ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.33361,
+  "longitude": 33.94898
+ },
+ {
+  "code": "PF286",
+  "name": "Dera Branch Post Office",
+  "name_am": "ዴራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.331474,
+  "longitude": 39.32199
+ },
+ {
+  "code": "PF287",
+  "name": "Yayo Branch Post Office",
+  "name_am": "ያዮ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.34306,
+  "longitude": 35.81523
+ },
+ {
+  "code": "PF288",
+  "name": "Sire Branch Post Office",
+  "name_am": "ስሬ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.27991,
+  "longitude": 39.48968
+ },
+ {
+  "code": "PF289",
+  "name": "Chewaqa Branch Post Office",
+  "name_am": "ጨዋቃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.53331,
+  "longitude": 34.80169
+ },
+ {
+  "code": "PF290",
+  "name": "Wayu Branch Post Office",
+  "name_am": "ዋዩ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.538323,
+  "longitude": 37.97316
+ },
+ {
+  "code": "PF291",
+  "name": "Zekuala Branch Post Office",
+  "name_am": "ዝቃላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.77894,
+  "longitude": 38.79556
+ },
+ {
+  "code": "PF292",
+  "name": "Adama Branch Post Office",
+  "name_am": "አዳማ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.540691,
+  "longitude": 39.26817
+ },
+ {
+  "code": "PF293",
+  "name": "Adama University Branch Post Office",
+  "name_am": "አዳማ ዩንቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.563873,
+  "longitude": 39.29071
+ },
+ {
+  "code": "PF294",
+  "name": "Lalokile Branch Post Office",
+  "name_am": "ላሎቅሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.83027,
+  "longitude": 35.38451
+ },
+ {
+  "code": "PF295",
+  "name": "DARIMU Branch Post Office",
+  "name_am": "ዳርሙ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.33462,
+  "longitude": 35.69308
+ },
+ {
+  "code": "PF296",
+  "name": "Welenchiti Branch Post Office",
+  "name_am": "ወለንጭቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.65811,
+  "longitude": 39.42851
+ },
+ {
+  "code": "PF297",
+  "name": "Nolekaba Branch Post Office",
+  "name_am": "ኖሌካባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.664907,
+  "longitude": 36.75712
+ },
+ {
+  "code": "PF298",
+  "name": "Chora Branch Post Office",
+  "name_am": "ጮራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.74674,
+  "longitude": 35.4755
+ },
+ {
+  "code": "PF299",
+  "name": "Algie Branch Post Office",
+  "name_am": "አልጌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.71225,
+  "longitude": 35.6204
+ },
+ {
+  "code": "PF300",
+  "name": "Chefe Donsa Branch Post Office",
+  "name_am": "ጨፌ ዶንሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.971367,
+  "longitude": 39.12563
+ },
+ {
+  "code": "PF301",
+  "name": "Midega Branch Post Office",
+  "name_am": "ሚደጋ ቶላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.873992,
+  "longitude": 42.12094
+ },
+ {
+  "code": "PF302",
+  "name": "Arjo Branch Post Office",
+  "name_am": "አርጆ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.74914,
+  "longitude": 36.50665
+ },
+ {
+  "code": "PF303",
+  "name": "Arer Branch Post Office",
+  "name_am": "ኤረር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.817447,
+  "longitude": 40.52034
+ },
+ {
+  "code": "PF304",
+  "name": "Africa Union Branch Post Office",
+  "name_am": "አፍሪካ ሕብረት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.00042,
+  "longitude": 38.74437
+ },
+ {
+  "code": "PF305",
+  "name": "Youbdo Branch Post Office",
+  "name_am": "ዩብዶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.38994,
+  "longitude": 35.67137
+ },
+ {
+  "code": "PF306",
+  "name": "Sekela Branch Post Office",
+  "name_am": "ሰቀላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.852848,
+  "longitude": 35.60955
+ },
+ {
+  "code": "PF307",
+  "name": "Chanka Branch Post Office",
+  "name_am": "ጨንቃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.869376,
+  "longitude": 36.13281
+ },
+ {
+  "code": "PF308",
+  "name": "Merti Branch Post Office",
+  "name_am": "መርቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.843777,
+  "longitude": 39.92354
+ },
+ {
+  "code": "PF309",
+  "name": "Qilinto Addis Ababa University Branch Post Office",
+  "name_am": "ቂሊንጦ አዲስ አበባ ዩኒቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.885088,
+  "longitude": 38.80909
+ },
+ {
+  "code": "PF310",
+  "name": "Genji Branch Post Office",
+  "name_am": "ገንጂ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.897767,
+  "longitude": 36.48647
+ },
+ {
+  "code": "PF311",
+  "name": "Merti Jedu Branch Post Office",
+  "name_am": "መርቲ ጀጁ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.899488,
+  "longitude": 39.91704
+ },
+ {
+  "code": "PF312",
+  "name": "Akaki Branch Post Office",
+  "name_am": "አቃቂ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.867849,
+  "longitude": 38.78866
+ },
+ {
+  "code": "PF313",
+  "name": "Ayesha Branch Post Office",
+  "name_am": "አይሻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.904039,
+  "longitude": 40.78173
+ },
+ {
+  "code": "PF314",
+  "name": "Bedessa Branch Post Office",
+  "name_am": "በዴሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.819293,
+  "longitude": 38.08778
+ },
+ {
+  "code": "PF315",
+  "name": "Dembi Dollo Branch Post Office",
+  "name_am": "ደምቢ ዶሎ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.53635,
+  "longitude": 34.801
+ },
+ {
+  "code": "PF316",
+  "name": "Dale sedi Branch Post Office",
+  "name_am": "ዳሌ ሰዲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.916662,
+  "longitude": 35.19286
+ },
+ {
+  "code": "PF317",
+  "name": "Lafto Branch Post Office",
+  "name_am": "ላፍቶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.955417,
+  "longitude": 38.74572
+ },
+ {
+  "code": "PF318",
+  "name": "Meti Branch Post Office",
+  "name_am": "ሜጢ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.44288,
+  "longitude": 36.64658
+ },
+ {
+  "code": "PF319",
+  "name": "Bole Nura Hera Branch Post Office",
+  "name_am": "ቦሌ ኑራሄራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.651306,
+  "longitude": 39.75117
+ },
+ {
+  "code": "PF320",
+  "name": "Gofa Branch Post Office",
+  "name_am": "ጎፋ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.965611,
+  "longitude": 38.74603
+ },
+ {
+  "code": "PF321",
+  "name": "Agemsa Branch Post Office",
+  "name_am": "አገምሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.98225,
+  "longitude": 37.84479
+ },
+ {
+  "code": "PF322",
+  "name": "Awash 40 Branch Post Office",
+  "name_am": "አዋሽ አርባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.126466,
+  "longitude": 40.16976
+ },
+ {
+  "code": "PF323",
+  "name": "Bui Branch Post Office",
+  "name_am": "ቡኢ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.996986,
+  "longitude": 37.32661
+ },
+ {
+  "code": "PF324",
+  "name": "Civil Service Branch Post Office",
+  "name_am": "ሲቪል ሰርቪስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.032972,
+  "longitude": 38.82255
+ },
+ {
+  "code": "PF325",
+  "name": "Megenagna Branch Post Office",
+  "name_am": "መገናኛ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.028297,
+  "longitude": 38.7999
+ },
+ {
+  "code": "PF326",
+  "name": "Africa Adarash (ECA) Branch Post Office",
+  "name_am": "አፍሪካ አዳራሽ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.138649,
+  "longitude": 38.5944
+ },
+ {
+  "code": "PF327",
+  "name": "Kaliti Branch Post Office",
+  "name_am": "ቃሊቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.908556,
+  "longitude": 38.76225
+ },
+ {
+  "code": "PF328",
+  "name": "Aman Branch Post Office",
+  "name_am": "አማን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.88468,
+  "longitude": 38.82014
+ },
+ {
+  "code": "PF329",
+  "name": "Serbo Branch Post Office",
+  "name_am": "ሰርቦ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.71142,
+  "longitude": 36.98157
+ },
+ {
+  "code": "PF330",
+  "name": "Gedo Branch Post Office",
+  "name_am": "ጌዶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.007413,
+  "longitude": 37.45055
+ },
+ {
+  "code": "PF331",
+  "name": "Ginchi Branch Post Office",
+  "name_am": "ጊንጪ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.033571,
+  "longitude": 38.14244
+ },
+ {
+  "code": "PF332",
+  "name": "Burayou Branch Post Office",
+  "name_am": "ቡራዩ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.069482,
+  "longitude": 38.6642
+ },
+ {
+  "code": "PF333",
+  "name": "Addisu Gebeya Branch Post Office",
+  "name_am": "አዲሱ ገበያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.059084,
+  "longitude": 38.73731
+ },
+ {
+  "code": "PF334",
+  "name": "Gulele Branch Post Office",
+  "name_am": "ጉለሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.049532,
+  "longitude": 38.7256
+ },
+ {
+  "code": "PF335",
+  "name": "Yeka Abado Branch Post Office",
+  "name_am": "የካ አባዶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.063444,
+  "longitude": 38.87275
+ },
+ {
+  "code": "PF336",
+  "name": "Shambu Branch Post Office",
+  "name_am": "ሻምቡ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.56736,
+  "longitude": 37.10471
+ },
+ {
+  "code": "PF337",
+  "name": "Chiro Branch Post Office",
+  "name_am": "ጭሮ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.082739,
+  "longitude": 40.86577
+ },
+ {
+  "code": "PF338",
+  "name": "Uke Branch Post Office",
+  "name_am": "ሁኬ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.080965,
+  "longitude": 36.58265
+ },
+ {
+  "code": "PF339",
+  "name": "Sibusire Branch Post Office",
+  "name_am": "ሲቡሲሬ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.085622,
+  "longitude": 36.82503
+ },
+ {
+  "code": "PF340",
+  "name": "Nedjo Branch Post Office",
+  "name_am": "ነጆ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.52771,
+  "longitude": 35.55047
+ },
+ {
+  "code": "PF341",
+  "name": "Bako Branch Post Office",
+  "name_am": "ባኮ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.118953,
+  "longitude": 37.06139
+ },
+ {
+  "code": "PF342",
+  "name": "Siltana Branch Post Office",
+  "name_am": "ስልጣና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.393794,
+  "longitude": 39.39427
+ },
+ {
+  "code": "PF343",
+  "name": "Arat kilo no 2 Branch Post Office",
+  "name_am": "አራት ኪሎ ቁጥር 2 ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.03279,
+  "longitude": 38.76175
+ },
+ {
+  "code": "PF344",
+  "name": "Genetie Branch Post Office",
+  "name_am": "ገነቴ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.79084,
+  "longitude": 39.04953
+ },
+ {
+  "code": "PF345",
+  "name": "Leguam Branch Post Office",
+  "name_am": "ልጓም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.65767,
+  "longitude": 39.3999
+ },
+ {
+  "code": "PF346",
+  "name": "Wugdi Branch Post Office",
+  "name_am": "ወገግዴ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.145,
+  "longitude": 40.48967
+ },
+ {
+  "code": "PF347",
+  "name": "Sehala Seyameite Branch Post Office",
+  "name_am": "ሰሀላ ሰየምት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.91483,
+  "longitude": 38.50466
+ },
+ {
+  "code": "PF348",
+  "name": "Pawi Branch Post Office",
+  "name_am": "ፓዊ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.26108,
+  "longitude": 36.40715
+ },
+ {
+  "code": "PF349",
+  "name": "Ambesame Branch Post Office",
+  "name_am": "አምበሳሜ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.71296,
+  "longitude": 37.6228
+ },
+ {
+  "code": "PF350",
+  "name": "Endabet Branch Post Office",
+  "name_am": "እንዳቤት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.77456,
+  "longitude": 38.1457
+ },
+ {
+  "code": "PF351",
+  "name": "Quara Branch Post Office",
+  "name_am": "ቋራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.21173,
+  "longitude": 35.89592
+ },
+ {
+  "code": "PF352",
+  "name": "Tikil dingay Branch Post Office",
+  "name_am": "ትክልድንጋይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.74407,
+  "longitude": 37.41229
+ },
+ {
+  "code": "PF353",
+  "name": "Bure campus Branch Post Office",
+  "name_am": "ቡሬ ካምባስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.71415,
+  "longitude": 37.08064
+ },
+ {
+  "code": "PF354",
+  "name": "Giga Branch Post Office",
+  "name_am": "ጅጋ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.67902,
+  "longitude": 37.37278
+ },
+ {
+  "code": "PF355",
+  "name": "Kuch Branch Post Office",
+  "name_am": "ቁጭ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.48407,
+  "longitude": 37.02425
+ },
+ {
+  "code": "PF356",
+  "name": "Merto LeMariyam Branch Post Office",
+  "name_am": "መርጦ ለማርያም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.8686,
+  "longitude": 38.2729
+ },
+ {
+  "code": "PF357",
+  "name": "Cheda Branch Post Office",
+  "name_am": "ጪዳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.145,
+  "longitude": 40.48967
+ },
+ {
+  "code": "PF358",
+  "name": "Sheshenda Branch Post Office",
+  "name_am": "ሸሸንዳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.25381,
+  "longitude": 35.87598
+ },
+ {
+  "code": "PF359",
+  "name": "Anger guten Branch Post Office",
+  "name_am": "አንገር ጉቲን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.56968,
+  "longitude": 36.62013
+ },
+ {
+  "code": "PF360",
+  "name": "Ayira Branch Post Office",
+  "name_am": "አይራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.0812,
+  "longitude": 35.39717
+ },
+ {
+  "code": "PF361",
+  "name": "Bakejema Branch Post Office",
+  "name_am": "በኬጀማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.09485,
+  "longitude": 36.51307
+ },
+ {
+  "code": "PF362",
+  "name": "Billa Branch Post Office",
+  "name_am": "ቢላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.28214,
+  "longitude": 37.0269
+ },
+ {
+  "code": "PF363",
+  "name": "Biloboshe Branch Post Office",
+  "name_am": "ብሎቦሼ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.145,
+  "longitude": 40.48967
+ },
+ {
+  "code": "PF364",
+  "name": "Enango Branch Post Office",
+  "name_am": "ኢናንጎ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.1682,
+  "longitude": 35.67789
+ },
+ {
+  "code": "PF365",
+  "name": "Hinde Branch Post Office",
+  "name_am": "ሕንዴ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.145,
+  "longitude": 40.48967
+ },
+ {
+  "code": "PF366",
+  "name": "Komto Branch Post Office",
+  "name_am": "ኮምቶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.08989,
+  "longitude": 36.55387
+ },
+ {
+  "code": "PF367",
+  "name": "kondala Branch Post Office",
+  "name_am": "ቆንዳላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.39509,
+  "longitude": 34.62431
+ },
+ {
+  "code": "PF368",
+  "name": "Mugie Branch Post Office",
+  "name_am": "ሙጊ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.55744,
+  "longitude": 34.58941
+ },
+ {
+  "code": "PF369",
+  "name": "NOPHA Branch Post Office",
+  "name_am": "ኖጳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.145,
+  "longitude": 40.48967
+ },
+ {
+  "code": "PF370",
+  "name": "Adishehu Branch Post Office",
+  "name_am": "አዲሸሁ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.93581,
+  "longitude": 39.52611
+ },
+ {
+  "code": "PF371",
+  "name": "Fatsi Branch Post Office",
+  "name_am": "ፋትሲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.18559,
+  "longitude": 39.29074
+ },
+ {
+  "code": "PF372",
+  "name": "Nunu Kumba Branch Post Office",
+  "name_am": "ኑኑቁምባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.66547,
+  "longitude": 36.75728
+ },
+ {
+  "code": "PF373",
+  "name": "Metehara Branch Post Office",
+  "name_am": "መተሃራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.9038,
+  "longitude": 39.92077
+ },
+ {
+  "code": "PF374",
+  "name": "Metehbila Branch Post Office",
+  "name_am": "መተህብላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.197709,
+  "longitude": 39.70688
+ },
+ {
+  "code": "PF375",
+  "name": "Gudeya billa Branch Post Office",
+  "name_am": "ጉደያ ቢላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.37285,
+  "longitude": 36.9642
+ },
+ {
+  "code": "PF376",
+  "name": "Gidami Branch Post Office",
+  "name_am": "ጊዳሚ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.98861,
+  "longitude": 34.61657
+ },
+ {
+  "code": "PF377",
+  "name": "Aweday Branch Post Office",
+  "name_am": "አወዳይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.358947,
+  "longitude": 42.04863
+ },
+ {
+  "code": "PF378",
+  "name": "Doba Branch Post Office",
+  "name_am": "ዶባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.284761,
+  "longitude": 41.09194
+ },
+ {
+  "code": "PF379",
+  "name": "Guduru kombolcha Branch Post Office",
+  "name_am": "ጉዱሩ ኮምቦልቻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.307693,
+  "longitude": 38.02082
+ },
+ {
+  "code": "PF380",
+  "name": "Chancho Branch Post Office",
+  "name_am": "ጫንጮ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.306175,
+  "longitude": 38.75323
+ },
+ {
+  "code": "PF381",
+  "name": "Harar Qobo Branch Post Office",
+  "name_am": "ሐረር ቆቦ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.37816,
+  "longitude": 41.47292
+ },
+ {
+  "code": "PF382",
+  "name": "Chelenqo Branch Post Office",
+  "name_am": "ጨለንቆ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.394263,
+  "longitude": 41.55957
+ },
+ {
+  "code": "PF383",
+  "name": "Balojegenfoyi Branch Post Office",
+  "name_am": "በሎጀገንፎይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.340735,
+  "longitude": 34.53622
+ },
+ {
+  "code": "PF384",
+  "name": "Begi Branch Post Office",
+  "name_am": "ቤጊ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.35041,
+  "longitude": 34.52804
+ },
+ {
+  "code": "PF385",
+  "name": "Gode Branch Post Office",
+  "name_am": "ጎዴ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.95106,
+  "longitude": 43.55233
+ },
+ {
+  "code": "PF386",
+  "name": "Gutie Branch Post Office",
+  "name_am": "ጉቴ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.03798,
+  "longitude": 36.60586
+ },
+ {
+  "code": "PF387",
+  "name": "Hareto Branch Post Office",
+  "name_am": "ሐረቶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.36757,
+  "longitude": 37.11012
+ },
+ {
+  "code": "PF388",
+  "name": "Qersa Branch Post Office",
+  "name_am": "ቀርሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.453839,
+  "longitude": 41.86611
+ },
+ {
+  "code": "PF389",
+  "name": "Harar Jarso Branch Post Office",
+  "name_am": "ሐረር ጃርሶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.490723,
+  "longitude": 42.22816
+ },
+ {
+  "code": "PF390",
+  "name": "Babo Gembil Branch Post Office",
+  "name_am": "ባቦገምቤል ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.46707,
+  "longitude": 35.20558
+ },
+ {
+  "code": "PF391",
+  "name": "Dimma Branch Post Office",
+  "name_am": "ዲማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.55489,
+  "longitude": 38.22168
+ },
+ {
+  "code": "PF392",
+  "name": "Gindewoyen Branch Post Office",
+  "name_am": "ግንደወይን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.92731,
+  "longitude": 38.08999
+ },
+ {
+  "code": "PF393",
+  "name": "Homa Branch Post Office",
+  "name_am": "ሆማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.520471,
+  "longitude": 35.44433
+ },
+ {
+  "code": "PF394",
+  "name": "Haremaya Univrsity Branch Post Office",
+  "name_am": "ሐረማያ ዩንቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.423506,
+  "longitude": 42.03581
+ },
+ {
+  "code": "PF395",
+  "name": "Seyonole Branch Post Office",
+  "name_am": "ሰዮኖሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.564637,
+  "longitude": 37.09905
+ },
+ {
+  "code": "PF396",
+  "name": "Jeldu Branch Post Office",
+  "name_am": "ጀልዱ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.597645,
+  "longitude": 37.84327
+ },
+ {
+  "code": "PF397",
+  "name": "Debeso Branch Post Office",
+  "name_am": "ደበሶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.57263,
+  "longitude": 35.52398
+ },
+ {
+  "code": "PF398",
+  "name": "Dire dawa University Branch Post Office",
+  "name_am": "ድሬደዋ ዩንቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.621856,
+  "longitude": 41.84025
+ },
+ {
+  "code": "PF399",
+  "name": "ARERTI Branch Post Office",
+  "name_am": "አረርቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.928035,
+  "longitude": 39.42516
+ },
+ {
+  "code": "PF400",
+  "name": "Dire Dawa Branch Post Office",
+  "name_am": "ድሬደዋ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.594304,
+  "longitude": 41.8616
+ },
+ {
+  "code": "PF401",
+  "name": "Mehal meda Branch Post Office",
+  "name_am": "መሃል ሚዳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.31089,
+  "longitude": 39.65969
+ },
+ {
+  "code": "PF402",
+  "name": "Chacha Branch Post Office",
+  "name_am": "ጫጫ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.53574,
+  "longitude": 39.43558
+ },
+ {
+  "code": "PF403",
+  "name": "Kake Branch Post Office",
+  "name_am": "ቃቄ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.694973,
+  "longitude": 35.25829
+ },
+ {
+  "code": "PF404",
+  "name": "Abdongoro Branch Post Office",
+  "name_am": "አቤዶንጎሮ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.50755,
+  "longitude": 36.84979
+ },
+ {
+  "code": "PF405",
+  "name": "Mendi Branch Post Office",
+  "name_am": "መንዲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.79194,
+  "longitude": 35.10507
+ },
+ {
+  "code": "PF406",
+  "name": "Fiche Branch Post Office",
+  "name_am": "ፍቼ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.793026,
+  "longitude": 38.73658
+ },
+ {
+  "code": "PF407",
+  "name": "Guddetu Arjo Branch Post Office",
+  "name_am": "ጉደቱ አርጆ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.84806,
+  "longitude": 36.48242
+ },
+ {
+  "code": "PF408",
+  "name": "Getema Branch Post Office",
+  "name_am": "ገተማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.90401,
+  "longitude": 36.48104
+ },
+ {
+  "code": "PF409",
+  "name": "Alibo Branch Post Office",
+  "name_am": "አሊቦ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.88973,
+  "longitude": 37.06872
+ },
+ {
+  "code": "PF410",
+  "name": "Deneba Branch Post Office",
+  "name_am": "ደነባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.759116,
+  "longitude": 39.17918
+ },
+ {
+  "code": "PF411",
+  "name": "Rabel Post Branch OfficeBranch Post Office",
+  "name_am": "ራቤል ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.955264,
+  "longitude": 39.63045
+ },
+ {
+  "code": "PF412",
+  "name": "Amuru Branch Post Office",
+  "name_am": "አሙሩ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.988932,
+  "longitude": 37.02661
+ },
+ {
+  "code": "PF413",
+  "name": "Gebreguracha Branch Post Office",
+  "name_am": "ገብረጉራቻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.806705,
+  "longitude": 38.41808
+ },
+ {
+  "code": "PF414",
+  "name": "Kirakir Branch Post Office",
+  "name_am": "ቅራቅር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.25069,
+  "longitude": 37.32423
+ },
+ {
+  "code": "PF415",
+  "name": "Molale Branch Post Office",
+  "name_am": "ሞላሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.12069,
+  "longitude": 39.66164
+ },
+ {
+  "code": "PF416",
+  "name": "Tilili Branch Post Office",
+  "name_am": "ቲሊሊ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.85514,
+  "longitude": 37.0194
+ },
+ {
+  "code": "PF417",
+  "name": "Eteya Branch Post Office",
+  "name_am": "ኢተያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.134212,
+  "longitude": 39.23508
+ },
+ {
+  "code": "PF418",
+  "name": "Quy Branch Post Office",
+  "name_am": "ቁይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.50284,
+  "longitude": 37.99232
+ },
+ {
+  "code": "PF419",
+  "name": "Bure Damot Branch Post Office",
+  "name_am": "ቡሬ ዳሞት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.70238,
+  "longitude": 37.06018
+ },
+ {
+  "code": "PF420",
+  "name": "Sekela Branch Post Office",
+  "name_am": "ሰከላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.98064,
+  "longitude": 37.2278
+ },
+ {
+  "code": "PF421",
+  "name": "Wenbera Branch Post Office",
+  "name_am": "ወንበራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.54167,
+  "longitude": 34.97992
+ },
+ {
+  "code": "PF422",
+  "name": "Quarit Branch Post Office",
+  "name_am": "ቋሪት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.99809,
+  "longitude": 37.4248
+ },
+ {
+  "code": "PF423",
+  "name": "Kamashe Branch Post Office",
+  "name_am": "ከማሺ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.55345,
+  "longitude": 34.28244
+ },
+ {
+  "code": "PF424",
+  "name": "Dejen Branch Post Office",
+  "name_am": "ደጀን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.16827,
+  "longitude": 38.14943
+ },
+ {
+  "code": "PF425",
+  "name": "Sherkole Branch Post Office",
+  "name_am": "ሽርቆሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.60831,
+  "longitude": 34.81826
+ },
+ {
+  "code": "PF426",
+  "name": "Shendi Branch Post Office",
+  "name_am": "ሽንዲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.6434,
+  "longitude": 36.94515
+ },
+ {
+  "code": "PF427",
+  "name": "Dibate Branch Post Office",
+  "name_am": "ዲባጤ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.65011,
+  "longitude": 36.21543
+ },
+ {
+  "code": "PF428",
+  "name": "Tisabay Branch Post Office",
+  "name_am": "ጢስ አባይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.65029,
+  "longitude": 35.3905
+ },
+ {
+  "code": "PF429",
+  "name": "Debre Markos Zone Branch Post Office",
+  "name_am": "ደብረ ማርቆስ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.33282,
+  "longitude": 37.72896
+ },
+ {
+  "code": "PF430",
+  "name": "Jama Branch Post Office",
+  "name_am": "ጃማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.42233,
+  "longitude": 39.25181
+ },
+ {
+  "code": "PF431",
+  "name": "Feres bet Branch Post Office",
+  "name_am": "ፈረስቤት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.85141,
+  "longitude": 37.59937
+ },
+ {
+  "code": "PF432",
+  "name": "Mankussa Branch Post Office",
+  "name_am": "ማንኩሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.69823,
+  "longitude": 37.16822
+ },
+ {
+  "code": "PF433",
+  "name": "Zenzelima Cumpas Branch Post Office",
+  "name_am": "ዘንዘልማ ካምፓስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.62311,
+  "longitude": 37.46108
+ },
+ {
+  "code": "PF434",
+  "name": "Zigem Branch Post Office",
+  "name_am": "ዚገም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.71135,
+  "longitude": 36.49323
+ },
+ {
+  "code": "PF435",
+  "name": "Kelala Branch Post Office",
+  "name_am": "ከለላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.58575,
+  "longitude": 38.99586
+ },
+ {
+  "code": "PF436",
+  "name": "Masha Branch Post Office",
+  "name_am": "ማሻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.2308,
+  "longitude": 39.06615
+ },
+ {
+  "code": "PF437",
+  "name": "Dessie Zone Branch Post Office",
+  "name_am": "ደሴ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.12611,
+  "longitude": 39.63451
+ },
+ {
+  "code": "PF438",
+  "name": "Akesta Branch Post Office",
+  "name_am": "አከስታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.87174,
+  "longitude": 39.18001
+ },
+ {
+  "code": "PF439",
+  "name": "Tule Aweliya Branch Post Office",
+  "name_am": "ቱል አወሊያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.98399,
+  "longitude": 39.26175
+ },
+ {
+  "code": "PF440",
+  "name": "Amanuel Branch Post Office",
+  "name_am": "አማኑኤል ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.43813,
+  "longitude": 37.56647
+ },
+ {
+  "code": "PF441",
+  "name": "Demma Branch Post Office",
+  "name_am": "ዲማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.50806,
+  "longitude": 35.18184
+ },
+ {
+  "code": "PF442",
+  "name": "Woldiya University Branch Post Office",
+  "name_am": "ወልዲያ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.80147,
+  "longitude": 39.59517
+ },
+ {
+  "code": "PF443",
+  "name": "Sasiga Branch Post Office",
+  "name_am": "ሳሲጋ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.16803,
+  "longitude": 36.49794
+ },
+ {
+  "code": "PF444",
+  "name": "Argoba Branch Post Office",
+  "name_am": "አርጎባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.91845,
+  "longitude": 40.02171
+ },
+ {
+  "code": "PF445",
+  "name": "Bulen Branch Post Office",
+  "name_am": "ቡለን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.60368,
+  "longitude": 36.08355
+ },
+ {
+  "code": "PF446",
+  "name": "Guba hidassie Branch Post Office",
+  "name_am": "ጉባ ሕዳሴ ግድብ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.95828,
+  "longitude": 36.92992
+ },
+ {
+  "code": "PF447",
+  "name": "Asketema Branch Post Office",
+  "name_am": "አስከተማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.40962,
+  "longitude": 39.01868
+ },
+ {
+  "code": "PF448",
+  "name": "Dessie Kobo Branch Post Office",
+  "name_am": "ደሴ ቆቦ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.08493,
+  "longitude": 39.72918
+ },
+ {
+  "code": "PF449",
+  "name": "Harar komibolcha Branch Post Office",
+  "name_am": "ሐረር ኮምቦልቻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.434888,
+  "longitude": 42.11826
+ },
+ {
+  "code": "PF450",
+  "name": "Densa Branch Post Office",
+  "name_am": "ዴንሣ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.12704,
+  "longitude": 39.63633
+ },
+ {
+  "code": "PF451",
+  "name": "Wolo University Kombolcha Campus Branch Post Office",
+  "name_am": "ወሎ ዩኒቨርሲቲ ኮምቦልቻ ካምፓስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.46258,
+  "longitude": 39.75746
+ },
+ {
+  "code": "PF452",
+  "name": "Dessie Piyasa Branch Post Office",
+  "name_am": "ደሴ ፒያሣ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.12704,
+  "longitude": 39.63414
+ },
+ {
+  "code": "PF453",
+  "name": "Dessie Teachers College Branch Post Office",
+  "name_am": "ደሴ መምህራን ኮሌጅ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.1481,
+  "longitude": 39.63098
+ },
+ {
+  "code": "PF454",
+  "name": "Motta Branch Post Office",
+  "name_am": "ሞጣ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.07993,
+  "longitude": 37.87849
+ },
+ {
+  "code": "PF455",
+  "name": "Ayna Bugena Branch Post Office",
+  "name_am": "አየና ቡግና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.16709,
+  "longitude": 38.84027
+ },
+ {
+  "code": "PF456",
+  "name": "Gonji Branch Post Office",
+  "name_am": "ጎንጂ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.19133,
+  "longitude": 37.65763
+ },
+ {
+  "code": "PF457",
+  "name": "Chagni Branch Post Office",
+  "name_am": "ቻግኒ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.95052,
+  "longitude": 36.51276
+ },
+ {
+  "code": "PF458",
+  "name": "Adet Branch Post Office",
+  "name_am": "አዴት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.26377,
+  "longitude": 37.48695
+ },
+ {
+  "code": "PF459",
+  "name": "Kon Branch Post Office",
+  "name_am": "ኮን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.6082,
+  "longitude": 38.93001
+ },
+ {
+  "code": "PF460",
+  "name": "Liben Branch Post Office",
+  "name_am": "ሊበን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.69462,
+  "longitude": 36.93917
+ },
+ {
+  "code": "PF461",
+  "name": "Harbu Branch Post Office",
+  "name_am": "ሐርቡ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.93906,
+  "longitude": 39.81988
+ },
+ {
+  "code": "PF462",
+  "name": "Tenta Branch Post Office",
+  "name_am": "ተንታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.32434,
+  "longitude": 39.2488
+ },
+ {
+  "code": "PF463",
+  "name": "Tenta Agbar Branch Post Office",
+  "name_am": "ተንታ አጅባር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.23707,
+  "longitude": 39.24252
+ },
+ {
+  "code": "PF464",
+  "name": "Donaber Branch Post Office",
+  "name_am": "ዶናበር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.35667,
+  "longitude": 36.95679
+ },
+ {
+  "code": "PF465",
+  "name": "Simada Branch Post Office",
+  "name_am": "ስማዳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.39567,
+  "longitude": 38.23621
+ },
+ {
+  "code": "PF466",
+  "name": "Chefarobit Branch Post Office",
+  "name_am": "ጭፋሮቢት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.55423,
+  "longitude": 39.93457
+ },
+ {
+  "code": "PF467",
+  "name": "Woynamba Branch Post Office",
+  "name_am": "ወይናምባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.51077,
+  "longitude": 39.6131
+ },
+ {
+  "code": "PF468",
+  "name": "Wuchale Branch Post Office",
+  "name_am": "ዉጫሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.65766,
+  "longitude": 39.64383
+ },
+ {
+  "code": "PF469",
+  "name": "Assayta Branch Post Office",
+  "name_am": "አሣይታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.56558,
+  "longitude": 41.43736
+ },
+ {
+  "code": "PF470",
+  "name": "Yibab Cumpas Branch Post Office",
+  "name_am": "ይባብ ካምፖስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.57191,
+  "longitude": 37.32666
+ },
+ {
+  "code": "PF471",
+  "name": "Agew gmja bet Branch Post Office",
+  "name_am": "አገው ግምጃ ቤት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.85403,
+  "longitude": 36.89673
+ },
+ {
+  "code": "PF472",
+  "name": "Pawi Mender 7 Branch Post Office",
+  "name_am": "ፓዊ መንደር 7 ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.02206,
+  "longitude": 36.40831
+ },
+ {
+  "code": "PF473",
+  "name": "Hara Branch Post Office",
+  "name_am": "ሓራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.84517,
+  "longitude": 39.73696
+ },
+ {
+  "code": "PF474",
+  "name": "Jawi Branch Post Office",
+  "name_am": "ጃዊ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.56715,
+  "longitude": 36.50094
+ },
+ {
+  "code": "PF475",
+  "name": "Pikolo Abay Branch Post Office",
+  "name_am": "ፒኮሎ አባይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.38644,
+  "longitude": 37.03945
+ },
+ {
+  "code": "PF476",
+  "name": "Tach Gayint Branch Post Office",
+  "name_am": "ታችጋይንት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.60884,
+  "longitude": 38.45874
+ },
+ {
+  "code": "PF477",
+  "name": "Mekoy Branch Post Office",
+  "name_am": "መኮይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.6973,
+  "longitude": 39.78474
+ },
+ {
+  "code": "PF479",
+  "name": "Filakit Branch Post Office",
+  "name_am": "ፍላቂት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.77093,
+  "longitude": 38.73909
+ },
+ {
+  "code": "PF480",
+  "name": "Zege Branch Post Office",
+  "name_am": "ዘጌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.69336,
+  "longitude": 37.30254
+ },
+ {
+  "code": "PF481",
+  "name": "Burqa Branch Post Office",
+  "name_am": "ቡርቃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.72165,
+  "longitude": 40.41088
+ },
+ {
+  "code": "PF482",
+  "name": "Eldihar Branch Post Office",
+  "name_am": "ኤሊዳህር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.72917,
+  "longitude": 40.98944
+ },
+ {
+  "code": "PF483",
+  "name": "Chefra Branch Post Office",
+  "name_am": "ጭፍራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.60376,
+  "longitude": 40.01547
+ },
+ {
+  "code": "PF484",
+  "name": "Mycadra Branch Post Office",
+  "name_am": "ማይካድራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.73808,
+  "longitude": 38.46922
+ },
+ {
+  "code": "PF485",
+  "name": "Mile Branch Post Office",
+  "name_am": "ሚሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.42099,
+  "longitude": 40.76166
+ },
+ {
+  "code": "PF486",
+  "name": "Woldiya Branch Post Office",
+  "name_am": "ወልዲያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.82928,
+  "longitude": 39.59411
+ },
+ {
+  "code": "PF487",
+  "name": "Wogel Tena Branch Post Office",
+  "name_am": "ወገል ጤና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.59152,
+  "longitude": 39.21694
+ },
+ {
+  "code": "PF488",
+  "name": "Debretabor Branch Post Office",
+  "name_am": "ደብረታቦር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.85669,
+  "longitude": 38.01552
+ },
+ {
+  "code": "PF489",
+  "name": "Debretabor University Branch Post Office",
+  "name_am": "ደብረታቦር ዩኒቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.85373,
+  "longitude": 38.04062
+ },
+ {
+  "code": "PF490",
+  "name": "Debarq university Branch Post Office",
+  "name_am": "ደባርቅ ዩኒቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.12399,
+  "longitude": 37.88415
+ },
+ {
+  "code": "PF491",
+  "name": "Twedros Branch Post Office",
+  "name_am": "ቴዎድሮስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.92271,
+  "longitude": 37.69984
+ },
+ {
+  "code": "PF492",
+  "name": "Wereta Branch Post Office",
+  "name_am": "ወረታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.92271,
+  "longitude": 37.69984
+ },
+ {
+  "code": "PF493",
+  "name": "Shahura Branch Post Office",
+  "name_am": "ሻሁራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.93275,
+  "longitude": 36.87061
+ },
+ {
+  "code": "PF494",
+  "name": "Sede muja Branch Post Office",
+  "name_am": "ሰዴ ሙጃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.67446,
+  "longitude": 38.87771
+ },
+ {
+  "code": "PF495",
+  "name": "Mersa Branch Post Office",
+  "name_am": "መርሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.66521,
+  "longitude": 39.65995
+ },
+ {
+  "code": "PF496",
+  "name": "Kutaber Branch Post Office",
+  "name_am": "ከኩታበር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.27125,
+  "longitude": 39.54761
+ },
+ {
+  "code": "PF497",
+  "name": "Lalibela Branch Post Office",
+  "name_am": "ላሊበላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.03637,
+  "longitude": 39.0462
+ },
+ {
+  "code": "PF498",
+  "name": "Delgi Branch Post Office",
+  "name_am": "ደልጊ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.19377,
+  "longitude": 37.04856
+ },
+ {
+  "code": "PF499",
+  "name": "Ebinat Branch Post Office",
+  "name_am": "እብናት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.12418,
+  "longitude": 38.05023
+ },
+ {
+  "code": "PF500",
+  "name": "Abrhajira Branch Post Office",
+  "name_am": "አብርሃጅራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.4716,
+  "longitude": 36.48171
+ },
+ {
+  "code": "PF501",
+  "name": "Adishmndihun Branch Post Office",
+  "name_am": "አዲሽንዲሁም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.41967,
+  "longitude": 39.55368
+ },
+ {
+  "code": "PF502",
+  "name": "Kimirdingay Branch Post Office",
+  "name_am": "ክምር ድንጋይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.80783,
+  "longitude": 38.2191
+ },
+ {
+  "code": "PF503",
+  "name": "Albuko Branch Post Office",
+  "name_am": "አልብኮ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.87553,
+  "longitude": 39.64498
+ },
+ {
+  "code": "PF504",
+  "name": "AmdeWerk Branch Post Office",
+  "name_am": "አምደወርቅ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.64293,
+  "longitude": 38.71794
+ },
+ {
+  "code": "PF505",
+  "name": "Ilala Branch Post Office",
+  "name_am": "ኢላላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.50734,
+  "longitude": 39.52007
+ },
+ {
+  "code": "PF506",
+  "name": "Korem Branch Post Office",
+  "name_am": "ኮረም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.50932,
+  "longitude": 39.51046
+ },
+ {
+  "code": "PF507",
+  "name": "Chercher Branch Post Office",
+  "name_am": "ጨርጨር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.53828,
+  "longitude": 39.74993
+ },
+ {
+  "code": "PF508",
+  "name": "Ayikel Branch Post Office",
+  "name_am": "አይከል ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.55862,
+  "longitude": 37.43078
+ },
+ {
+  "code": "PF509",
+  "name": "Gendewuha Branch Post Office",
+  "name_am": "ገንዳዉሃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.95697,
+  "longitude": 36.15425
+ },
+ {
+  "code": "PF510",
+  "name": "Gohala Branch Post Office",
+  "name_am": "ጎሃላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.60302,
+  "longitude": 37.45213
+ },
+ {
+  "code": "PF511",
+  "name": "Gonder Health science college Branch Post Office",
+  "name_am": "ጎንደር ህክምና ሳይንስ ኮሌጅ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.61561,
+  "longitude": 37.45208
+ },
+ {
+  "code": "PF512",
+  "name": "Kolla Diba Branch Post Office",
+  "name_am": "ቆላድባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.42671,
+  "longitude": 37.33137
+ },
+ {
+  "code": "PF513",
+  "name": "Gonder Collage Of Teacher Education Branch Post Office",
+  "name_am": "ጎንደር መምህራን ትምህርት ኮሌጅ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.60002,
+  "longitude": 37.45258
+ },
+ {
+  "code": "PF514",
+  "name": "Saynet Agebar Branch Post Office",
+  "name_am": "ሳይንት አጅባር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.03416,
+  "longitude": 38.76565
+ },
+ {
+  "code": "PF515",
+  "name": "Sekota Branch Post Office",
+  "name_am": "ሠቆጣ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.62478,
+  "longitude": 39.03453
+ },
+ {
+  "code": "PF516",
+  "name": "Mechara Branch Post Office",
+  "name_am": "መቻራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.76295,
+  "longitude": 39.75495
+ },
+ {
+  "code": "PF517",
+  "name": "Adiremtse Branch Post Office",
+  "name_am": "አዲረመጽ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.74946,
+  "longitude": 37.32124
+ },
+ {
+  "code": "PF518",
+  "name": "Mekane Eyesus(Esite) Branch Post Office",
+  "name_am": "መካነ ኢየሱስ(እስቴ) ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.63706,
+  "longitude": 38.06224
+ },
+ {
+  "code": "PF519",
+  "name": "Kuha Branch Post Office",
+  "name_am": "ቁሃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.78671,
+  "longitude": 39.54334
+ },
+ {
+  "code": "PF520",
+  "name": "Meda agame Branch Post Office",
+  "name_am": "ሜዳ አጋሜ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.7992,
+  "longitude": 39.64407
+ },
+ {
+  "code": "PF521",
+  "name": "Humra tekeze Branch Post Office",
+  "name_am": "ሁመራ ተከዜ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.89768,
+  "longitude": 38.2322
+ },
+ {
+  "code": "PF522",
+  "name": "Maygeba Branch Post Office",
+  "name_am": "ማይገባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.95446,
+  "longitude": 36.15726
+ },
+ {
+  "code": "PF523",
+  "name": "Dansha Branch Post Office",
+  "name_am": "ዳንሻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.56529,
+  "longitude": 36.9652
+ },
+ {
+  "code": "PF524",
+  "name": "Samre Branch Post Office",
+  "name_am": "ሳምሪ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.18836,
+  "longitude": 39.20897
+ },
+ {
+  "code": "PF525",
+  "name": "Abi Adi Branch Post Office",
+  "name_am": "አቢ አዲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.24491,
+  "longitude": 39.52007
+ },
+ {
+  "code": "PF526",
+  "name": "Ketema nigus Branch Post Office",
+  "name_am": "ከተማ ንጉስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.25,
+  "longitude": 37.41667
+ },
+ {
+  "code": "PF527",
+  "name": "Sanja Branch Post Office",
+  "name_am": "ሳንጃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.00689,
+  "longitude": 37.27705
+ },
+ {
+  "code": "PF528",
+  "name": "Addis Zemen Branch Post Office",
+  "name_am": "አዲስ ዘመን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.12538,
+  "longitude": 37.77062
+ },
+ {
+  "code": "PF529",
+  "name": "Adiarkay Branch Post Office",
+  "name_am": "አዲአርቃይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.2647,
+  "longitude": 38.33392
+ },
+ {
+  "code": "PF530",
+  "name": "Alula abanega air port Branch Post Office",
+  "name_am": "አሉላ አባነጋ ኤርፖርት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.4732,
+  "longitude": 39.53047
+ },
+ {
+  "code": "PF531",
+  "name": "Abala Branch Post Office",
+  "name_am": "አባላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.62376,
+  "longitude": 39.00202
+ },
+ {
+  "code": "PF532",
+  "name": "Hadinet Branch Post Office",
+  "name_am": "ሀዲነት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.6503,
+  "longitude": 39.17257
+ },
+ {
+  "code": "PF533",
+  "name": "Abderafi Branch Post Office",
+  "name_am": "አብደራፊ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.6976,
+  "longitude": 36.4702
+ },
+ {
+  "code": "PF534",
+  "name": "Fireweyni Branch Post Office",
+  "name_am": "ፍሬወይኒ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.74144,
+  "longitude": 39.20637
+ },
+ {
+  "code": "PF535",
+  "name": "Wuqiro Branch Post Office",
+  "name_am": "ውቅሮ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.78438,
+  "longitude": 39.60535
+ },
+ {
+  "code": "PF536",
+  "name": "Atsebi Branch Post Office",
+  "name_am": "አፅቢ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.87368,
+  "longitude": 39.7382
+ },
+ {
+  "code": "PF537",
+  "name": "Hagere Selam Branch Post Office",
+  "name_am": "ሀገረ ሰላም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.64897,
+  "longitude": 39.16988
+ },
+ {
+  "code": "PF538",
+  "name": "Hawzen Branch Post Office",
+  "name_am": "ሀውዜን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 13.98071,
+  "longitude": 39.42113
+ },
+ {
+  "code": "PF539",
+  "name": "Dewhan Branch Post Office",
+  "name_am": "ደውሃን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.17989,
+  "longitude": 39.56143
+ },
+ {
+  "code": "PF540",
+  "name": "Adigrat university Branch Post Office",
+  "name_am": "አዲግራት ዩንቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.25609,
+  "longitude": 39.4657
+ },
+ {
+  "code": "PF541",
+  "name": "Adi Gudom Branch Post Office",
+  "name_am": "አዲ ጉደም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.2783,
+  "longitude": 39.46056
+ },
+ {
+  "code": "PF542",
+  "name": "Humra Branch Post Office",
+  "name_am": "ሁመራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.2689,
+  "longitude": 36.61105
+ },
+ {
+  "code": "PF543",
+  "name": "Yechela Branch Post Office",
+  "name_am": "የቸላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.52668,
+  "longitude": 39.3846
+ },
+ {
+  "code": "PF544",
+  "name": "Zalanbesa Branch Post Office",
+  "name_am": "ዘላንበሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 14.52668,
+  "longitude": 39.3846
+ },
+ {
+  "code": "PF545",
+  "name": "Shebel Bernta Branch Post Office",
+  "name_am": "ሸበል በረንታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.44672,
+  "longitude": 38.34548
+ },
+ {
+  "code": "PF546",
+  "name": "Muja Branch Post Office",
+  "name_am": "ሙጃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.01147,
+  "longitude": 39.29155
+ },
+ {
+  "code": "PF547",
+  "name": "Bure Branch Post Office",
+  "name_am": "ቡሬ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.24435,
+  "longitude": 35.32918
+ },
+ {
+  "code": "PF548",
+  "name": "Haroje Branch Post Office",
+  "name_am": "ሀሮጂ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.704516,
+  "longitude": 40.57739
+ },
+ {
+  "code": "PF549",
+  "name": "Nifas mewucha Branch Post Office",
+  "name_am": "ንፋስመዉጫ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.73744,
+  "longitude": 38.46532
+ },
+ {
+  "code": "PF550",
+  "name": "Head Office",
+  "name_am": null,
+  "latitude": 9.031829,
+  "longitude": 38.76021
+ },
+ {
+  "code": "PF551",
+  "name": "Belay Zeleke Branch Post Office",
+  "name_am": "በላይ ዘለቀ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.05134,
+  "longitude": 38.74417
+ },
+ {
+  "code": "PF552",
+  "name": "Kotebe University Branch Post Office",
+  "name_am": "ኮተቤ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.03775,
+  "longitude": 38.83672
+ },
+ {
+  "code": "PF553",
+  "name": "Wolayta zone Branch Post Office",
+  "name_am": "ወላይታ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.864243,
+  "longitude": 37.7591
+ },
+ {
+  "code": "PF554",
+  "name": "Dilla University Branch Post Office",
+  "name_am": "ዲላ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.422309,
+  "longitude": 38.27936
+ },
+ {
+  "code": "PF555",
+  "name": "Chelelka Branch Post Office",
+  "name_am": "ጨለለቃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.69363,
+  "longitude": 40.23671
+ },
+ {
+  "code": "PF556",
+  "name": "Gonder University Branch Post Office",
+  "name_am": "ጎንደር ዮንቨርስቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.58637,
+  "longitude": 37.44194
+ },
+ {
+  "code": "PF557",
+  "name": "Addis Ababa Zone Branch Post Office",
+  "name_am": "አዲስ አበባ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.031829,
+  "longitude": 38.76021
+ },
+ {
+  "code": "PF558",
+  "name": "HaileMariam Mamo Hospital Branch Post Office",
+  "name_am": "ሐይለማርያም ማሞ ሆስፒታል ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.54939,
+  "longitude": 39.27641
+ },
+ {
+  "code": "PF559",
+  "name": "Zeway Branch Post Office",
+  "name_am": "ዝዋይ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.936259,
+  "longitude": 38.71666
+ },
+ {
+  "code": "PF560",
+  "name": "Alage Branch Post Office",
+  "name_am": "አለጌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.602978,
+  "longitude": 38.39615
+ },
+ {
+  "code": "PF561",
+  "name": "Shashemene Menahariya Branch Post Office",
+  "name_am": "ሻሸመኔ መነኃሪያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.203834,
+  "longitude": 38.61147
+ },
+ {
+  "code": "PF562",
+  "name": "Kore Branch Post Office",
+  "name_am": "ቆሬ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.22109,
+  "longitude": 38.92953
+ },
+ {
+  "code": "PF563",
+  "name": "Aji Branch Post Office",
+  "name_am": "አጂ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.295312,
+  "longitude": 38.3548
+ },
+ {
+  "code": "PF564",
+  "name": "Wendo Eintaya Branch Post Office",
+  "name_am": "ወንዶ ኢንታያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.046527,
+  "longitude": 38.59661
+ },
+ {
+  "code": "PF565",
+  "name": "Goljeta Branch Post Office",
+  "name_am": "ጎልጀታ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.424139,
+  "longitude": 38.81682
+ },
+ {
+  "code": "PF566",
+  "name": "Ropi Branch Post Office",
+  "name_am": "ሮጲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.140769,
+  "longitude": 38.10706
+ },
+ {
+  "code": "PF567",
+  "name": "Shashemene Zone Branch Post Office",
+  "name_am": "ሻሸመኔ ዞን ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.198093,
+  "longitude": 38.59929
+ },
+ {
+  "code": "PF568",
+  "name": "Loke Branch Post Office",
+  "name_am": "ሎቄ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.269939,
+  "longitude": 38.25731
+ },
+ {
+  "code": "PF569",
+  "name": "Areka Branch Post Office",
+  "name_am": "አረካ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.065336,
+  "longitude": 37.70431
+ },
+ {
+  "code": "PF570",
+  "name": "Selam Ber Branch Post Office",
+  "name_am": "ሰላምበር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.469334,
+  "longitude": 37.44608
+ },
+ {
+  "code": "PF571",
+  "name": "Belie Branch Post Office",
+  "name_am": "ቤሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.918028,
+  "longitude": 37.52914
+ },
+ {
+  "code": "PF572",
+  "name": "YelaSawela Branch Post Office",
+  "name_am": "የላሳዉላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.303357,
+  "longitude": 36.87568
+ },
+ {
+  "code": "PF573",
+  "name": "Waka Branch Post Office",
+  "name_am": "ዋካ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.063335,
+  "longitude": 37.17086
+ },
+ {
+  "code": "PF574",
+  "name": "Wolayta Sodo University Tercha campus Branch Post Office",
+  "name_am": "ወላይታ ሶዶ ዩኒቨርሲቲ ተርጫ ካምፓስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.151866,
+  "longitude": 37.1701
+ },
+ {
+  "code": "PF575",
+  "name": "Shanto Branch Post Office",
+  "name_am": "ሻንቶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.027103,
+  "longitude": 37.84855
+ },
+ {
+  "code": "PF576",
+  "name": "Beto Branch Post Office",
+  "name_am": "ቤቶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.056688,
+  "longitude": 36.88403
+ },
+ {
+  "code": "PF577",
+  "name": "Angacha Branch Post Office",
+  "name_am": "አንጋጫ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.432697,
+  "longitude": 36.06157
+ },
+ {
+  "code": "PF578",
+  "name": "Adelo Branch Post Office",
+  "name_am": "አዲሎ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.210069,
+  "longitude": 37.98052
+ },
+ {
+  "code": "PF579",
+  "name": "Damboya Branch Post Office",
+  "name_am": "ደምቦያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.343631,
+  "longitude": 37.9499
+ },
+ {
+  "code": "PF580",
+  "name": "Mudulla Branch Post Office",
+  "name_am": "ሙዱላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.281416,
+  "longitude": 37.53555
+ },
+ {
+  "code": "PF581",
+  "name": "Meto Branch Post Office",
+  "name_am": "ሚቶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.678842,
+  "longitude": 38.35921
+ },
+ {
+  "code": "PF582",
+  "name": "Mursito Branch Post Office",
+  "name_am": "ሙርሲጦ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.689383,
+  "longitude": 37.71583
+ },
+ {
+  "code": "PF583",
+  "name": "Fonko Branch Post Office",
+  "name_am": "ፎንቆ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.647836,
+  "longitude": 37.96637
+ },
+ {
+  "code": "PF584",
+  "name": "Sankura Branch Post Office",
+  "name_am": "ሳንኩራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.568228,
+  "longitude": 38.17818
+ },
+ {
+  "code": "PF585",
+  "name": "Tora Branch Post Office",
+  "name_am": "ጦራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.85762,
+  "longitude": 38.42241
+ },
+ {
+  "code": "PF586",
+  "name": "Eseno Branch Post Office",
+  "name_am": "እንሴኖ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.063163,
+  "longitude": 38.47345
+ },
+ {
+  "code": "PF587",
+  "name": "Aleta Wendo Branch Post Office",
+  "name_am": "አለታ ወንዶ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.604458,
+  "longitude": 38.42282
+ },
+ {
+  "code": "PF588",
+  "name": "Bore Branch Post Office",
+  "name_am": "ቦሬ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.364302,
+  "longitude": 38.62064
+ },
+ {
+  "code": "PF589",
+  "name": "Hawassa University Branch Post Office",
+  "name_am": "ሀዋሳ ዩኒቨርሲቲ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.333619,
+  "longitude": 39.57575
+ },
+ {
+  "code": "PF590",
+  "name": "Leku Branch Post Office",
+  "name_am": "ለኩ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.873809,
+  "longitude": 38.44091
+ },
+ {
+  "code": "PF591",
+  "name": "Yerbamuda Branch Post Office",
+  "name_am": "ይርባሙዳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.211024,
+  "longitude": 38.70422
+ },
+ {
+  "code": "PF592",
+  "name": "Bona Branch Post Office",
+  "name_am": "ቦና ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.529013,
+  "longitude": 38.7118
+ },
+ {
+  "code": "PF593",
+  "name": "Aroressa Branch Post Office",
+  "name_am": "አሮሬሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.335604,
+  "longitude": 39.0017
+ },
+ {
+  "code": "PF594",
+  "name": "Wonsho Branch Post Office",
+  "name_am": "ወንሾ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.748975,
+  "longitude": 38.51731
+ },
+ {
+  "code": "PF595",
+  "name": "Chiri Branch Post Office",
+  "name_am": "ጭሪ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.123933,
+  "longitude": 36.17157
+ },
+ {
+  "code": "PF596",
+  "name": "Girjja Branch Post Office",
+  "name_am": "ግርጃ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.520475,
+  "longitude": 38.72971
+ },
+ {
+  "code": "PF597",
+  "name": "Robelie Branch Post Office",
+  "name_am": "ሮበሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.313651,
+  "longitude": 38.44616
+ },
+ {
+  "code": "PF598",
+  "name": "Wujigra Branch Post Office",
+  "name_am": "ውጅግራ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.879516,
+  "longitude": 38.36177
+ },
+ {
+  "code": "PF599",
+  "name": "Gorchie Branch Post Office",
+  "name_am": "ጎርቼ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.870964,
+  "longitude": 38.55343
+ },
+ {
+  "code": "PF600",
+  "name": "Loka Abaya Branch Post Office",
+  "name_am": "ሎካ አባያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.418828,
+  "longitude": 38.43715
+ },
+ {
+  "code": "PF601",
+  "name": "Adisu Menaherya Branch Post Office",
+  "name_am": "አዲሱ መነሃሪያ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.017914,
+  "longitude": 38.49684
+ },
+ {
+  "code": "PF602",
+  "name": "Bishan Guracha Branch Post Office",
+  "name_am": "ቢሻን ጉራቻ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.100422,
+  "longitude": 38.48477
+ },
+ {
+  "code": "PF603",
+  "name": "Genalie Branch Post Office",
+  "name_am": "ገናሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.236194,
+  "longitude": 40.31134
+ },
+ {
+  "code": "PF604",
+  "name": "Kamba Branch Post Office",
+  "name_am": "ካምባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.058005,
+  "longitude": 37.15812
+ },
+ {
+  "code": "PF605",
+  "name": "Birbir Branch Post Office",
+  "name_am": "ብርብር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.289816,
+  "longitude": 37.76894
+ },
+ {
+  "code": "PF606",
+  "name": "Arba Minch University Nech Sar Campus Branch Post Office",
+  "name_am": "አርባምንጭ ዩኒቨርሲቲ ነጭ ሳር ካምፓስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.025657,
+  "longitude": 37.55306
+ },
+ {
+  "code": "PF607",
+  "name": "Arba Minch University Chamo Campus Branch Post Office",
+  "name_am": "አርባምንጭ ዩኒቨርሲቲ ጫሞ ካምፓስ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.002847,
+  "longitude": 37.53021
+ },
+ {
+  "code": "PF608",
+  "name": "Hagere Mariam (Bulie Horra) Branch Post Office",
+  "name_am": "ሀገረ ማርያም ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.636957,
+  "longitude": 38.23765
+ },
+ {
+  "code": "PF609",
+  "name": "Mega Branch Post Office",
+  "name_am": "ሜጋ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 4.057019,
+  "longitude": 38.32082
+ },
+ {
+  "code": "PF610",
+  "name": "Soyama Branch Post Office",
+  "name_am": "ሶያማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.821574,
+  "longitude": 38.37626
+ },
+ {
+  "code": "PF611",
+  "name": "Amaro Kelie Branch Post Office",
+  "name_am": "አማሮኬሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.835175,
+  "longitude": 37.90065
+ },
+ {
+  "code": "PF612",
+  "name": "Bulie Branch Post Office",
+  "name_am": "ቡሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.310232,
+  "longitude": 38.39405
+ },
+ {
+  "code": "PF613",
+  "name": "Torie Branch Post Office",
+  "name_am": "ቶሬ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 9.739493,
+  "longitude": 43.08047
+ },
+ {
+  "code": "PF614",
+  "name": "Kercha Branch Post Office",
+  "name_am": "ቀርጫ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.420432,
+  "longitude": 38.23962
+ },
+ {
+  "code": "PF615",
+  "name": "Haro haru Branch Post Office",
+  "name_am": "ሀሮ ሃሩ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.191161,
+  "longitude": 38.5104
+ },
+ {
+  "code": "PF616",
+  "name": "Gerba Branch Post Office",
+  "name_am": "ገርባ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 11.16351,
+  "longitude": 39.89978
+ },
+ {
+  "code": "PF617",
+  "name": "Metagefersa Branch Post Office",
+  "name_am": "መታገፈርሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 4.744905,
+  "longitude": 38.81156
+ },
+ {
+  "code": "PF618",
+  "name": "Guangua Branch Post Office",
+  "name_am": "ጓንጓ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.99692,
+  "longitude": 36.32528
+ },
+ {
+  "code": "PF619",
+  "name": "Melka Soda Branch Post Office",
+  "name_am": "መሌካ ሶዳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 5.489269,
+  "longitude": 38.6107
+ },
+ {
+  "code": "PF620",
+  "name": "Fiseha Genet Branch Post Office",
+  "name_am": "ፍስሃ ገነት ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.07966,
+  "longitude": 38.18841
+ },
+ {
+  "code": "PF621",
+  "name": "Hedilola Branch Post Office",
+  "name_am": "ሂዲሎላ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 3.74874,
+  "longitude": 38.57195
+ },
+ {
+  "code": "PF622",
+  "name": "Solamo Branch Post Office",
+  "name_am": "ሶላሞ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.095128,
+  "longitude": 38.58885
+ },
+ {
+  "code": "PF623",
+  "name": "Dama Branch Post Office",
+  "name_am": "ዳማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.410745,
+  "longitude": 38.46156
+ },
+ {
+  "code": "PF624",
+  "name": "Alem Ketema Branch Post Office",
+  "name_am": "አለም ከተማ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 10.05453,
+  "longitude": 38.9952
+ },
+ {
+  "code": "PF625",
+  "name": "Wolayta Sodo Agricultural College Branch Post Office",
+  "name_am": "ወላይታ ሶዶ ግብርና ኮሌጅ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 6.842116,
+  "longitude": 37.75808
+ },
+ {
+  "code": "PF627",
+  "name": "Alidar Branch Post Office",
+  "name_am": "አሊዳር ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 12.05163,
+  "longitude": 41.92524
+ },
+ {
+  "code": "PF628",
+  "name": "Kito Furdisa Branch Post Office",
+  "name_am": "ኪቶ ፉርዲሳ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.68258,
+  "longitude": 36.8515
+ },
+ {
+  "code": "PF629",
+  "name": "Sigmo Branch Post Office",
+  "name_am": "ሲግሞ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 7.8517,
+  "longitude": 36.04579
+ },
+ {
+  "code": "PF630",
+  "name": "Bedelle Branch Post Office",
+  "name_am": "በዴሌ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.45532,
+  "longitude": 36.35594
+ },
+ {
+  "code": "PF631",
+  "name": "Nopa Branch Post Office",
+  "name_am": "ኖፓ ቅርንጫፍ ፖስታ ቤት",
+  "latitude": 8.41337,
+  "longitude": 35.61777
+ }
+]

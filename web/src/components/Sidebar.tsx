@@ -1,7 +1,8 @@
 "use client";
 import clsx from "clsx";
 import {
-  BarChart3, Building2, FolderKanban, HandCoins, HeartHandshake, LayoutDashboard, Lock, LogOut, MapPin,
+  ArrowRightLeft,
+  BarChart3, Building2, FolderKanban, HandCoins, HeartHandshake, Landmark, LayoutDashboard, Lock, LogOut, MapPin,
   Palette, ScrollText, Send, Settings, Users, type LucideIcon,
 } from "lucide-react";
 import Link from "next/link";
@@ -23,6 +24,8 @@ const ICONS: Record<string, LucideIcon> = {
   "/regions": MapPin,
   "/settings/branding": Palette,
   "/settings": Settings,
+   "/allocations": ArrowRightLeft,
+   "/branches": Landmark,
 };
 
 const initials = (name: string) =>

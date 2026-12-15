@@ -31,6 +31,8 @@ CanSeeAudit = Annotated[User, Depends(require_permission("audit_logs", "view"))]
 SPEC = SearchSpec(
     pk=Disbursement.id,
     fields={
+        "name": Beneficiary.full_name,   # alias so the shared useAll(sort=name) works
+        "external_ref": Beneficiary.external_ref, "full_name": Beneficiary.full_name,
         "amount": Disbursement.amount, "currency": Disbursement.currency, "method": Disbursement.method,
         "approval_status": Disbursement.approval_status, "scheduled_for": Disbursement.scheduled_for,
         "disbursed_at": Disbursement.disbursed_at, "approved_by": Disbursement.approved_by,
