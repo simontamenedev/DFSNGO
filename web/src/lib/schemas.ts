@@ -142,19 +142,7 @@ export const regionMetricSchema = z.object({
 });
 export type RegionMetric = z.infer<typeof regionMetricSchema>;
 
-export const summarySchema = z.object({
-  contributions_total: z.number(),
-  allocated_total: z.number(),
-  disbursed_total: z.number(),
-  funds_count: z.number(),
-  programs_count: z.number(),
-  tenants_count: z.number().nullable(),
-  beneficiaries: genderBreakdown,
-  gender_available: z.boolean(),
-  by_month: z.array(z.object({ month: z.string(), contributions: z.number(), disbursements: z.number() })),
-  regions: z.array(regionMetricSchema),
-});
-export type Summary = z.infer<typeof summarySchema>;
+
 
 // ---- donors ----
 export const DONOR_TYPES = ["individual", "organization", "government"] as const; // match the backend enum
@@ -459,3 +447,35 @@ export const allocationCreateSchema = z.object({
   program_id: z.string({ message: "Choose a program" }).uuid("Choose a program"),
   amount: z.number({ message: "Enter an amount" }).positive("Must be greater than 0"),
 });
+
+// lib/schemas.ts: add
+
+const slice = z.object({ label: z.string(), beneficiaries: z.number(), disbursements: z.number(), amount: z.number() });
+const branchPoint = z.object({
+  id: z.string(), name: z.string(), code: z.string(), region: z.string(),
+  latitude: z.number(), longitude: z.number(), is_active: z.boolean(),
+  beneficiaries: z.number(), disbursements: z.number(), amount: z.number(),
+});
+export type BranchPoint = z.infer<typeof branchPoint>;
+export const summarySchema = z.object({
+  contributions_total: z.number(), allocated_total: z.number(), disbursed_total: z.number(), pending_total: z.number(),
+  funds_count: z.number(), programs_count: z.number(), tenants_count: z.number().nullable(),
+  beneficiaries_registered: z.number(), beneficiaries_reached: z.number(),
+  disbursements_count: z.number(), pending_count: z.number(),
+  by_status: z.array(slice), by_region: z.array(slice), by_branch: z.array(slice), by_sex: z.array(slice),
+  by_age: z.array(z.object({ label: z.string(), male: z.number(), female: z.number(), unknown: z.number(), amount: z.number() })),
+  by_month: z.array(z.object({ month: z.string(), disbursements: z.number(), amount: z.number() })),
+  by_program: z.array(z.object({
+    id: z.string(), name: z.string(), code: z.string(), region: z.string().nullable(),
+    beneficiaries: z.number(), disbursements: z.number(), allocated: z.number(), disbursed: z.number(),
+  })),
+  branch_points: z.array(branchPoint),
+});
+export type Summary = z.infer<typeof summarySchema>;
+
+
+
+// In the Beneficiary response schema add:
+//   sex: z.enum(["male", "female"]).nullable(), date_of_birth: z.string().nullable(), age: z.number().nullable()
+// In beneficiaryCreateSchema add:
+//   sex: z.enum(["male", "female"]).nullable(), date_of_birth: z.string().nullable()

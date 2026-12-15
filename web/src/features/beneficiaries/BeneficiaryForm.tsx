@@ -28,6 +28,8 @@ export default function BeneficiaryForm({ beneficiary, onClose }: { beneficiary?
     household_size: beneficiary?.household_size ?? null,
     bank_account: null,
     mobile_money_number: null,
+    sex: beneficiary?.sex ?? null,
+date_of_birth: beneficiary?.date_of_birth?.slice(0, 10) ?? null,
   });
 
   const submit = handleSubmit((v) => {
@@ -61,6 +63,16 @@ export default function BeneficiaryForm({ beneficiary, onClose }: { beneficiary?
         </div>
       )}
       <Field label="Full name" error={errors.full_name?.message}><input className={inputCls} {...register("full_name")} /></Field>
+      <Field label="Sex" error={errors.sex?.message}>
+  <select className={inputCls} {...register("sex", { setValueAs: empty })}>
+    <option value="">Not specified</option>
+    <option value="male">Male</option>
+    <option value="female">Female</option>
+  </select>
+</Field>
+<Field label="Date of birth" error={errors.date_of_birth?.message}>
+  <input type="date" max={new Date().toISOString().slice(0, 10)} className={inputCls} {...register("date_of_birth", { setValueAs: empty })} />
+</Field>
       <Field label="External reference" error={errors.external_ref?.message} hint="Unique within your organization.">
         <input className={inputCls} placeholder="e.g. BEN-0001" {...register("external_ref")} />
       </Field>

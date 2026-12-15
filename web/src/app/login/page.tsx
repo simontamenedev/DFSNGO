@@ -14,7 +14,7 @@ export default function LoginPage() {
     <main style={{ "--brand": DEFAULT_BRAND.primary } as React.CSSProperties} className="grid min-h-screen place-items-center p-6">
       <form onSubmit={handleSubmit((v) => login.mutate(v))} className="w-full max-w-sm space-y-5 rounded-lg border border-black/10 bg-white p-8">
         <div>
-          <h1 className="text-2xl font-semibold">Sign in to Fundra</h1>
+          <h1 className="text-2xl font-semibold">Sign in to DFS NGO</h1>
           <p className="mt-1 text-sm text-black/60">Use the email your organization registered for you.</p>
         </div>
         <Field label="Email" error={errors.email?.message}>
