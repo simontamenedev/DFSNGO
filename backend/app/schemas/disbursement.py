@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 
 from app.models.enums import ApprovalStatus, PaymentMethod
 from app.schemas.common import ORM, Currency, LedgerItem, Money
-
+from typing import Literal
 
 class DisbursementBase(BaseModel):
     program_id: uuid.UUID
@@ -16,6 +16,7 @@ class DisbursementBase(BaseModel):
     method: PaymentMethod
     scheduled_for: date | None = None
     payment_reference: str | None = Field(None, max_length=100)
+    branch_id: uuid.UUID | None = None 
 
 
 class DisbursementCreate(DisbursementBase):
@@ -46,6 +47,9 @@ class DisbursementOut(ORM):
     payment_reference: str | None = None
     failure_reason: str | None = None
     created_at: datetime
+    branch_id: uuid.UUID | None = None      # <-- add
+    branch_name: str | None = None          # <-- add
+    branch_code: str | None = None 
 
 
 class DisbursementDetail(DisbursementOut):
@@ -54,3 +58,12 @@ class DisbursementDetail(DisbursementOut):
     approved_by_name: str | None = None
     beneficiary_phone: str | None = None
     ledger_entries: list[LedgerItem] = []
+
+class DisbursementAction(BaseModel):
+    action: Literal["approve", "reject", "disburse", "fail"]
+    reason: str | None = Field(None, max_length=500)             # required for reject / fail
+    payment_reference: str | None = Field(None, max_length=120)  # optional for disburse
+
+
+class AllocationAction(BaseModel):
+    action: Literal["approve", "reject"]   

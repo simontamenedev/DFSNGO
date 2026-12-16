@@ -1,12 +1,14 @@
+"""app/api/routes/allocations.py: CRUD plus the approve / reject transition."""
 import uuid
+from datetime import datetime, timezone
 from typing import Annotated
 
-from fastapi import APIRouter, Depends, HTTPException, status
+from fastapi import APIRouter, Body, Depends, HTTPException, status
 from sqlalchemy import select
 
 from app.api.audit_ctx import bind_audit_context
 from app.api.common import (
-    apply_update, count_rows, ensure_program_region, ensure_ref, get_scoped, history_for,
+    apply_update, count_rows, ensure_program_region, ensure_ref, history_for,
     ledger_items, resolve_tenant, soft_delete, to_out,
 )
 from app.api.deps import DB
@@ -14,7 +16,7 @@ from app.api.perm import require_permission
 from app.models import Allocation, Fund, LedgerEntry, Program, Tenant, User
 from app.models.enums import ApprovalStatus
 from app.schemas.allocation import (
-    AllocationCreate, AllocationDetail, AllocationOut, AllocationUpdate,
+    AllocationAction, AllocationCreate, AllocationDetail, AllocationOut, AllocationUpdate,
 )
 from app.schemas.common import HistoryItem
 from app.services.scoping import scope
@@ -26,7 +28,12 @@ CanView = Annotated[User, Depends(require_permission("allocations", "view"))]
 CanCreate = Annotated[User, Depends(require_permission("allocations", "create"))]
 CanUpdate = Annotated[User, Depends(require_permission("allocations", "update"))]
 CanDelete = Annotated[User, Depends(require_permission("allocations", "delete"))]
+CanApprove = Annotated[User, Depends(require_permission("allocations", "approve"))]
 CanSeeAudit = Annotated[User, Depends(require_permission("audit_logs", "view"))]
+
+# Set to False while testing with a single account. In production keep True: the person who
+# created an allocation should not be the one who approves it.
+REQUIRE_SEPARATE_APPROVER = True
 
 SPEC = SearchSpec(
     pk=Allocation.id,
@@ -107,6 +114,29 @@ def create_allocation(body: AllocationCreate, db: DB, user: CanCreate):
     ensure_program_region(db, body.program_id, user)
     a = Allocation(**body.model_dump(exclude={"tenant_id"}), tenant_id=tenant_id, created_by=user.id)
     db.add(a)  # approval_status defaults to DRAFT
+    db.commit()
+    return _row(_fetch(db, a.id, user))
+
+
+@router.post("/{allocation_id}/transition", response_model=AllocationOut)
+def transition_allocation(
+    allocation_id: uuid.UUID,
+    body: Annotated[AllocationAction, Body()],   # Body() makes FastAPI read the JSON body, never a query param
+    db: DB,
+    user: CanApprove,
+):
+    a = _fetch(db, allocation_id, user)[0]
+    if a.approval_status != ApprovalStatus.DRAFT:
+        raise HTTPException(status.HTTP_409_CONFLICT, f"Only draft allocations can be {body.action}d")
+    if body.action == "approve" and REQUIRE_SEPARATE_APPROVER and a.created_by == user.id:
+        raise HTTPException(status.HTTP_403_FORBIDDEN, "An allocation must be approved by someone other than its creator")
+
+    if body.action == "approve":
+        changes = {"approval_status": ApprovalStatus.APPROVED, "approved_by": user.id,
+                   "approved_at": datetime.now(timezone.utc)}
+    else:
+        changes = {"approval_status": ApprovalStatus.REJECTED}
+    apply_update(a, changes, user)
     db.commit()
     return _row(_fetch(db, a.id, user))
 

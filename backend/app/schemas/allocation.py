@@ -1,7 +1,7 @@
 import uuid
 from datetime import datetime
 from decimal import Decimal
-
+from typing import Literal
 from pydantic import BaseModel
 
 from app.models.enums import ApprovalStatus
@@ -42,3 +42,6 @@ class AllocationDetail(AllocationOut):
     updated_at: datetime | None = None
     approved_by_name: str | None = None
     ledger_entries: list[LedgerItem] = []
+
+class AllocationAction(BaseModel):
+    action: Literal["approve", "reject"]

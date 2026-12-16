@@ -1,5 +1,5 @@
 "use client";
-import { beneficiariesApi, tenantsApi } from "@/hooks/resources";
+import { beneficiariesApi, regionsApi, tenantsApi } from "@/hooks/resources";
 import { useMe } from "@/hooks/useAuth";
 import { useZodForm } from "@/hooks/useZodForm";
 import { beneficiaryCreateSchema, type Beneficiary } from "@/lib/schemas";
@@ -13,6 +13,7 @@ export default function BeneficiaryForm({ beneficiary, onClose }: { beneficiary?
   const { data: me } = useMe();
   const isPlatform = me?.role === "platform_admin";
   const tenants = tenantsApi.useAll(isPlatform && !beneficiary);
+  const regions = regionsApi.useAll(true);
   const create = beneficiariesApi.useCreate();
   const update = beneficiariesApi.useUpdate();
   const mutation = beneficiary ? update : create;
@@ -29,8 +30,15 @@ export default function BeneficiaryForm({ beneficiary, onClose }: { beneficiary?
     bank_account: null,
     mobile_money_number: null,
     sex: beneficiary?.sex ?? null,
-date_of_birth: beneficiary?.date_of_birth?.slice(0, 10) ?? null,
+    date_of_birth: beneficiary?.date_of_birth?.slice(0, 10) ?? null,
   });
+
+  // The beneficiary's region is stored as the region's name. Region-limited users only see their own region.
+  // The current value always stays in the list (first, so its <option> is stable) even if it is not a known region.
+  const regionNames = (regions.data ?? [])
+    .filter((r) => me?.region_id == null || r.id === me.region_id)
+    .map((r) => r.name);
+  const regionOptions = [...new Set([...(beneficiary?.region ? [beneficiary.region] : []), ...regionNames])];
 
   const submit = handleSubmit((v) => {
     if (beneficiary) {
@@ -64,21 +72,26 @@ date_of_birth: beneficiary?.date_of_birth?.slice(0, 10) ?? null,
       )}
       <Field label="Full name" error={errors.full_name?.message}><input className={inputCls} {...register("full_name")} /></Field>
       <Field label="Sex" error={errors.sex?.message}>
-  <select className={inputCls} {...register("sex", { setValueAs: empty })}>
-    <option value="">Not specified</option>
-    <option value="male">Male</option>
-    <option value="female">Female</option>
-  </select>
-</Field>
-<Field label="Date of birth" error={errors.date_of_birth?.message}>
-  <input type="date" max={new Date().toISOString().slice(0, 10)} className={inputCls} {...register("date_of_birth", { setValueAs: empty })} />
-</Field>
+        <select className={inputCls} {...register("sex", { setValueAs: empty })}>
+          <option value="">Not specified</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+        </select>
+      </Field>
+      <Field label="Date of birth" error={errors.date_of_birth?.message}>
+        <input type="date" max={new Date().toISOString().slice(0, 10)} className={inputCls} {...register("date_of_birth", { setValueAs: empty })} />
+      </Field>
       <Field label="External reference" error={errors.external_ref?.message} hint="Unique within your organization.">
         <input className={inputCls} placeholder="e.g. BEN-0001" {...register("external_ref")} />
       </Field>
       <Field label="National ID" error={errors.national_id?.message}><input className={inputCls} {...register("national_id", { setValueAs: empty })} /></Field>
       <Field label="Phone" error={errors.phone?.message}><input className={inputCls} {...register("phone", { setValueAs: empty })} /></Field>
-      <Field label="Region" error={errors.region?.message}><input className={inputCls} {...register("region", { setValueAs: empty })} /></Field>
+      <Field label="Region" error={errors.region?.message}>
+        <select className={inputCls} {...register("region", { setValueAs: empty })}>
+          <option value="">Not specified</option>
+          {regionOptions.map((name) => <option key={name} value={name}>{name}</option>)}
+        </select>
+      </Field>
       <Field label="Household size" error={errors.household_size?.message}>
         <input type="number" min={1} className={inputCls} {...register("household_size", { setValueAs: num })} />
       </Field>

@@ -1,8 +1,10 @@
 "use client";
+// features/disbursements/DisbursementDetail.tsx
 import { useState } from "react";
 import { disbursementsApi } from "@/hooks/resources";
 import { useMe } from "@/hooks/useAuth";
 import { can } from "@/lib/permissions";
+import ApprovalActions from "@/components/ui/ApprovalActions";
 import { Button } from "@/components/ui/Button";
 import { DetailGrid, fmtDate, fmtDateTime, fmtMoney, MiniList, Note, StatTile, Tabs } from "@/components/ui/Detail";
 import { Modal, ModalBody, ModalFooter } from "@/components/ui/Modal";
@@ -18,6 +20,7 @@ export default function DisbursementDetail({ id, onClose, onEdit }: { id: string
   const [tab, setTab] = useState<Tab>("ledger");
   const { data: d, isLoading, error } = disbursementsApi.useOne(id);
   const history = disbursementsApi.useHistory(id, tab === "history" && canSeeAudit);
+  const transition = disbursementsApi.useTransition();
   const entries = d?.ledger_entries ?? [];
   const isPending = d?.approval_status === "pending";
 
@@ -39,6 +42,7 @@ export default function DisbursementDetail({ id, onClose, onEdit }: { id: string
               { label: "Beneficiary ref", value: d.beneficiary_ref },
               { label: "Beneficiary phone", value: d.beneficiary_phone },
               { label: "Program", value: `${d.program_name} (${d.program_code})` },
+              { label: "Branch", value: d.branch_name ? `${d.branch_name} (${d.branch_code})` : null },
               { label: "Method", value: label(d.method) },
               { label: "Status", value: label(d.approval_status) },
               { label: "Scheduled for", value: d.scheduled_for ? fmtDate(d.scheduled_for) : null },
@@ -46,10 +50,14 @@ export default function DisbursementDetail({ id, onClose, onEdit }: { id: string
               { label: "Payment reference", value: d.payment_reference },
               { label: "Approved by", value: d.approved_by_name },
               { label: "Approved at", value: dateTime(d.approved_at) },
-              { label: "Failure reason", value: d.failure_reason, wide: true, hidden: !d.failure_reason },
+              { label: "Reason", value: d.failure_reason, wide: true, hidden: !d.failure_reason },
               { label: "Created", value: dateTime(d.created_at) },
               { label: "Last updated", value: dateTime(d.updated_at) },
             ]} />
+            <ApprovalActions
+              flow="disbursement" module="disbursements" id={d.id}
+              status={d.approval_status} transition={transition}
+            />
             <div className="space-y-4">
               <Tabs<Tab> active={tab} onChange={setTab} tabs={[
                 { id: "ledger", label: "Ledger entries", count: entries.length },

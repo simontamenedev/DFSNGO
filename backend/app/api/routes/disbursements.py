@@ -1,9 +1,10 @@
+"""app/api/routes/disbursements.py, now with an optional branch on every disbursement."""
 import uuid
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy import select
-
+from datetime import datetime, timezone
 from app.api.audit_ctx import bind_audit_context
 from app.api.common import (
     apply_update, count_rows, ensure_program_region, ensure_ref, history_for, ledger_items,
@@ -11,11 +12,11 @@ from app.api.common import (
 )
 from app.api.deps import DB
 from app.api.perm import require_permission
-from app.models import Beneficiary, Disbursement, LedgerEntry, Program, Tenant, User
+from app.models import Beneficiary, Branch, Disbursement, LedgerEntry, Program, Tenant, User
 from app.models.enums import ApprovalStatus
 from app.schemas.common import HistoryItem
 from app.schemas.disbursement import (
-    DisbursementCreate, DisbursementDetail, DisbursementOut, DisbursementUpdate,
+    DisbursementCreate, DisbursementDetail, DisbursementOut, DisbursementUpdate,DisbursementAction
 )
 from app.services.scoping import scope
 from app.services.search import Page, SearchQuery, SearchSpec, make_page, run_search
@@ -28,11 +29,24 @@ CanUpdate = Annotated[User, Depends(require_permission("disbursements", "update"
 CanDelete = Annotated[User, Depends(require_permission("disbursements", "delete"))]
 CanSeeAudit = Annotated[User, Depends(require_permission("audit_logs", "view"))]
 
+CanApprove = Annotated[User, Depends(require_permission("disbursements", "approve"))]
+
+# Set to False while testing with a single account. In production keep True: the person who
+# created a payment should not be the one who approves it.
+REQUIRE_SEPARATE_APPROVER = True
+
+# action -> (status it must be in, status it moves to)
+_TRANSITIONS = {
+    "approve": (ApprovalStatus.PENDING, ApprovalStatus.APPROVED),
+    "reject": (ApprovalStatus.PENDING, ApprovalStatus.REJECTED),
+    "disburse": (ApprovalStatus.APPROVED, ApprovalStatus.DISBURSED),
+    "fail": (ApprovalStatus.APPROVED, ApprovalStatus.FAILED),
+}
+# Note: the `"name": Beneficiary.full_name` alias belongs in beneficiaries.py (that list is what
+# useAll() sorts by "name"), so it is not repeated here.
 SPEC = SearchSpec(
     pk=Disbursement.id,
     fields={
-        "name": Beneficiary.full_name,   # alias so the shared useAll(sort=name) works
-        "external_ref": Beneficiary.external_ref, "full_name": Beneficiary.full_name,
         "amount": Disbursement.amount, "currency": Disbursement.currency, "method": Disbursement.method,
         "approval_status": Disbursement.approval_status, "scheduled_for": Disbursement.scheduled_for,
         "disbursed_at": Disbursement.disbursed_at, "approved_by": Disbursement.approved_by,
@@ -41,11 +55,12 @@ SPEC = SearchSpec(
         "program_id": Disbursement.program_id, "program_name": Program.name, "program_code": Program.code,
         "beneficiary_id": Disbursement.beneficiary_id, "beneficiary_name": Beneficiary.full_name,
         "beneficiary_ref": Beneficiary.external_ref, "beneficiary_region": Beneficiary.region,
+        "branch_id": Disbursement.branch_id, "branch_name": Branch.name, "branch_code": Branch.code,
         "tenant_name": Tenant.name,
         "created_at": Disbursement.created_at, "updated_at": Disbursement.updated_at,
     },
     text=[Disbursement.payment_reference, Program.name, Program.code,
-          Beneficiary.full_name, Beneficiary.external_ref, Tenant.name],
+          Beneficiary.full_name, Beneficiary.external_ref, Branch.name, Branch.code, Tenant.name],
 )
 
 
@@ -53,11 +68,13 @@ def _base():
     return (
         select(Disbursement, Tenant.name.label("tenant_name"), Program.name.label("program_name"),
                Program.code.label("program_code"), Beneficiary.full_name.label("beneficiary_name"),
-               Beneficiary.external_ref.label("beneficiary_ref"))
+               Beneficiary.external_ref.label("beneficiary_ref"),
+               Branch.name.label("branch_name"), Branch.code.label("branch_code"))
         .select_from(Disbursement)
         .join(Tenant, Tenant.id == Disbursement.tenant_id)
         .join(Program, Program.id == Disbursement.program_id)
         .join(Beneficiary, Beneficiary.id == Disbursement.beneficiary_id)
+        .outerjoin(Branch, Branch.id == Disbursement.branch_id)   # branch is optional
         .where(Disbursement.deleted_at.is_(None))
     )
 
@@ -67,9 +84,9 @@ def _restrict_region(stmt, user: User):
 
 
 def _row(row, cls=DisbursementOut, **extra):
-    d, t, pn, pc, bn, br = row
+    d, t, pn, pc, bn, br, brn, brc = row
     return to_out(cls, d, tenant_name=t, program_name=pn, program_code=pc,
-                  beneficiary_name=bn, beneficiary_ref=br, **extra)
+                  beneficiary_name=bn, beneficiary_ref=br, branch_name=brn, branch_code=brc, **extra)
 
 
 def _fetch(db, disbursement_id: uuid.UUID, user: User):
@@ -80,6 +97,17 @@ def _fetch(db, disbursement_id: uuid.UUID, user: User):
     if row is None:
         raise HTTPException(status.HTTP_404_NOT_FOUND, "Disbursement not found")
     return row
+
+
+def _ensure_branch(db, branch_id: uuid.UUID | None, tenant_id: uuid.UUID, user: User) -> None:
+    """The branch must belong to the same organization, and region-limited users can only use their region's."""
+    if branch_id is None:
+        return
+    ensure_ref(db, Branch, branch_id, tenant_id, "branch")
+    if user.region_id is not None:
+        branch = db.get(Branch, branch_id)
+        if branch is None or branch.region_id != user.region_id:
+            raise HTTPException(status.HTTP_403_FORBIDDEN, "That branch is outside your region")
 
 
 def _editable(db, d: Disbursement) -> None:
@@ -115,8 +143,38 @@ def create_disbursement(body: DisbursementCreate, db: DB, user: CanCreate):
     ensure_ref(db, Program, body.program_id, tenant_id, "program")
     ensure_ref(db, Beneficiary, body.beneficiary_id, tenant_id, "beneficiary")
     ensure_program_region(db, body.program_id, user)
+    _ensure_branch(db, body.branch_id, tenant_id, user)
     d = Disbursement(**body.model_dump(exclude={"tenant_id"}), tenant_id=tenant_id, created_by=user.id)
     db.add(d)  # approval_status defaults to PENDING
+    db.commit()
+    return _row(_fetch(db, d.id, user))
+
+@router.post("/{disbursement_id}/transition", response_model=DisbursementOut)
+def transition_disbursement(disbursement_id: uuid.UUID, body: DisbursementAction, db: DB, user: CanApprove):
+    d = _fetch(db, disbursement_id, user)[0]
+    required, target = _TRANSITIONS[body.action]
+    if d.approval_status != required:
+        raise HTTPException(
+            status.HTTP_409_CONFLICT,
+            f"This needs a {required.value} disbursement; this one is {d.approval_status.value}",
+        )
+    reason = (body.reason or "").strip()
+    if body.action in ("reject", "fail") and not reason:
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, "A reason is required")
+    if body.action == "approve" and REQUIRE_SEPARATE_APPROVER and d.created_by == user.id:
+        raise HTTPException(status.HTTP_403_FORBIDDEN, "A disbursement must be approved by someone other than its creator")
+
+    changes: dict = {"approval_status": target}
+    now = datetime.now(timezone.utc)
+    if body.action == "approve":
+        changes.update(approved_by=user.id, approved_at=now)
+    elif body.action == "disburse":
+        changes["disbursed_at"] = now
+        if body.payment_reference:
+            changes["payment_reference"] = body.payment_reference
+    else:  # reject / fail: the reason is kept in failure_reason
+        changes["failure_reason"] = reason
+    apply_update(d, changes, user)   # sets the fields and the audit/updated-by info like a normal edit
     db.commit()
     return _row(_fetch(db, d.id, user))
 
@@ -128,6 +186,7 @@ def update_disbursement(disbursement_id: uuid.UUID, body: DisbursementUpdate, db
     ensure_ref(db, Program, body.program_id, d.tenant_id, "program")
     ensure_ref(db, Beneficiary, body.beneficiary_id, d.tenant_id, "beneficiary")
     ensure_program_region(db, body.program_id, user)
+    _ensure_branch(db, body.branch_id, d.tenant_id, user)
     apply_update(d, body.model_dump(), user)
     db.commit()
     return _row(_fetch(db, d.id, user))

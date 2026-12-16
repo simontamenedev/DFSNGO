@@ -181,6 +181,8 @@ export const beneficiarySchema = z.object({
   region: z.string().nullable(),
   household_size: z.number().nullable(),
   disbursement_count: z.number(),
+  sex: z.string().nullable(),
+date_of_birth: z.string().nullable(),
 });
 export type Beneficiary = z.infer<typeof beneficiarySchema>;
 
@@ -194,6 +196,8 @@ export const beneficiaryCreateSchema = z.object({
   household_size: z.number({ message: "Enter a number" }).int("Whole number").min(1, "At least 1").nullish(),
   bank_account: z.string().max(60).nullish(),
   mobile_money_number: z.string().max(40).nullish(),
+  sex: z.string().nullish(),
+date_of_birth: z.string().nullish(),
 });
 
 // ---- contributions ----

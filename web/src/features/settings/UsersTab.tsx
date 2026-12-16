@@ -25,7 +25,8 @@ const linkBtn = "rounded-lg px-2 py-1 text-xs font-medium text-black/70 hover:bg
 
 export default function UsersTab({ onManagePermissions }: { onManagePermissions: (id: string) => void }) {
   const { data: me } = useMe();
-  const isPlatform = me?.role === "platform_admin";
+  // Users without a tenant see every organization's users, so they get the organization filter and column.
+  const noTenant = !!me && me.tenant_id == null;
   const canCreate = can(me, "users", "create");
   const canUpdate = can(me, "users", "update");
   const canDelete = can(me, "users", "delete");
@@ -36,19 +37,19 @@ export default function UsersTab({ onManagePermissions }: { onManagePermissions:
   const [filters, setFilters] = useState<FilterState>({});
   const [modal, setModal] = useState<ModalState>(null);
   const search = useDebounced(q);
-  const tenants = tenantsApi.useAll(isPlatform);
+  const tenants = tenantsApi.useAll(noTenant);
 
   const groups = useMemo<FilterGroup[]>(() => [
     { kind: "options" as const, key: "role", label: "Role", options: Object.entries(ROLE_LABEL).map(([value, label]) => ({ value, label })) },
-    ...(isPlatform ? [{ kind: "options" as const, key: "tenant_name", label: "Organization", options: (tenants.data ?? []).map((t) => ({ value: t.name, label: t.name })) }] : []),
-  ], [isPlatform, tenants.data]);
+    ...(noTenant ? [{ kind: "options" as const, key: "tenant_name", label: "Organization", options: (tenants.data ?? []).map((t) => ({ value: t.name, label: t.name })) }] : []),
+  ], [noTenant, tenants.data]);
 
   const users = usersApi.useList({ q: search, sort: sort || undefined, page, page_size: PAGE_SIZE, filters: filtersToParams(groups, filters) });
   const remove = usersApi.useRemove();
 
   const columns: Column<ManagedUser>[] = [
     { header: "User", sortKey: "full_name", cell: (u) => <div><p className="font-medium">{u.full_name}</p><p className="text-xs text-black/50">{u.email}</p></div> },
-    { header: "Organization", sortKey: "tenant_name", cell: (u) => u.tenant_name ?? "Platform", hidden: !isPlatform },
+    { header: "Organization", sortKey: "tenant_name", cell: (u) => u.tenant_name ?? "—", hidden: !noTenant },
     { header: "Role", sortKey: "role", cell: (u) => ROLE_LABEL[u.role] },
     { header: "Region", sortKey: "region_name", cell: (u) => u.region_name ?? "—" },
     { header: "Status", sortKey: "status", cell: (u) => <span className={u.status === "active" ? "text-green-700" : "text-black/50"}>{u.status}</span> },

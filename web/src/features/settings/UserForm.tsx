@@ -12,15 +12,16 @@ const empty = (v: unknown) => (v === "" ? null : v);
 
 export default function UserForm({ user, onClose }: { user?: ManagedUser; onClose: () => void }) {
   const { data: me } = useMe();
-  const isPlatform = me?.role === "platform_admin";
+  // The current user is not under a tenant: they may pick an organization for the new user, but it is optional.
+  const noTenant = !!me && me.tenant_id == null;
   const roles = useRoles();
   const regions = regionsApi.useAll();
-  const tenants = tenantsApi.useAll(isPlatform && !user);
+  const tenants = tenantsApi.useAll(noTenant && !user);
   const create = usersApi.useCreate();
   const update = usersApi.useUpdate();
   const mutation = user ? update : create;
 
-  const { register, handleSubmit, setError, watch, formState: { errors } } = useZodForm(userCreateSchema, {
+  const { register, handleSubmit, setError, formState: { errors } } = useZodForm(userCreateSchema, {
     tenant_id: user?.tenant_id ?? null,
     email: user?.email ?? "",
     full_name: user?.full_name ?? "",
@@ -29,7 +30,6 @@ export default function UserForm({ user, onClose }: { user?: ManagedUser; onClos
     password: null,
     status: user?.status ?? "active",
   });
-  const role = watch("role");
   const roleOptions = (roles.data ?? []).filter((r) => r.assignable || r.role === user?.role);
   const locked = user?.role === "platform_admin"; // role of a platform admin cannot change
 
@@ -42,9 +42,9 @@ export default function UserForm({ user, onClose }: { user?: ManagedUser; onClos
       return;
     }
     if (!v.password) return setError("password", { message: "Set an initial password (8+ characters)" });
-    if (isPlatform && v.role !== "platform_admin" && !v.tenant_id) return setError("tenant_id", { message: "Choose an organization" });
     const { status: _s, ...body } = v;
-    create.mutate({ ...body, tenant_id: v.role === "platform_admin" ? null : isPlatform ? v.tenant_id : null }, { onSuccess: onClose });
+    // Optional organization. Users under a tenant send none: the API uses their own tenant.
+    create.mutate({ ...body, tenant_id: noTenant ? v.tenant_id ?? null : null }, { onSuccess: onClose });
   });
 
   return (
@@ -64,10 +64,10 @@ export default function UserForm({ user, onClose }: { user?: ManagedUser; onClos
         </select>
       </Field>
 
-      {isPlatform && !user && role !== "platform_admin" && (
-        <Field label="Organization" error={errors.tenant_id?.message}>
+      {noTenant && !user && (
+        <Field label="Organization (optional)" error={errors.tenant_id?.message}>
           <select className={inputCls} {...register("tenant_id", { setValueAs: empty })}>
-            <option value="">Choose an organization…</option>
+            <option value="">No organization</option>
             {tenants.data?.map((t) => <option key={t.id} value={t.id}>{t.name}</option>)}
           </select>
         </Field>

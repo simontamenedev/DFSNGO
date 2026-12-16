@@ -1,3 +1,4 @@
+"""app/api/routes/users.py"""
 import secrets
 import uuid
 from typing import Annotated
@@ -70,6 +71,12 @@ def _check_region(db, region_id: uuid.UUID | None) -> None:
         raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, "Unknown region")
 
 
+def _check_tenant(db, tenant_id: uuid.UUID | None) -> None:
+    """An organization is optional, but if one is given it must exist."""
+    if tenant_id and not db.scalar(select(Tenant.id).where(Tenant.id == tenant_id, Tenant.deleted_at.is_(None))):
+        raise HTTPException(status.HTTP_422_UNPROCESSABLE_ENTITY, "Unknown organization")
+
+
 @router.get("", response_model=Page[UserAdminOut])
 def list_users(db: DB, actor: CanView, sq: Annotated[SearchQuery, Depends()], tenant_id: uuid.UUID | None = None):
     stmt = scope(_base(), User, actor, tenant_id)
@@ -89,8 +96,12 @@ def create_user(body: UserCreate, db: DB, actor: CanCreate):
         if actor.role != UserRole.PLATFORM_ADMIN:
             raise HTTPException(status.HTTP_403_FORBIDDEN, "Only platform admins can create platform admins")
         tenant_id = None  # ck_users_role_tenant: platform admins have no tenant
+    elif actor.tenant_id is None:
+        # The creator is not under a tenant: choosing an organization for the new user is optional.
+        tenant_id = body.tenant_id
+        _check_tenant(db, tenant_id)
     else:
-        tenant_id = resolve_tenant(db, actor, body.tenant_id)
+        tenant_id = resolve_tenant(db, actor, body.tenant_id)  # tenant creators always use their own tenant
     if db.scalar(select(User.id).where(func.lower(User.email) == body.email.lower(), User.deleted_at.is_(None))):
         raise HTTPException(status.HTTP_409_CONFLICT, "This email is already in use")
     _check_region(db, body.region_id)

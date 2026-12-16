@@ -52,10 +52,8 @@ export function createResource<S extends z.ZodTypeAny, C extends z.ZodTypeAny, D
     },
 
     /** Everything (up to 200) as a plain array, for dropdowns and filter options.
-     *  Pass { tenant_id } to look rows up by organization; it is part of the query key, so changing it refetches. */
-        /** Everything (up to 200) as a plain array, for dropdowns and filter options.
-     *  Pass { tenant_id } to look rows up by organization. If the params object has a tenant_id key
-     *  but it is empty, the request is not sent at all. */
+     *  Pass { tenant_id } to look rows up by organization; it is part of the query key, so changing it refetches.
+     *  If the params object has a tenant_id key but it is empty, the request is not sent at all. */
     useAll(enabled = true, params?: AllParams) {
       const scoped = !!params && "tenant_id" in params;   // caller wants a tenant-scoped lookup
       const tenantId = params?.tenant_id ?? null;
@@ -105,6 +103,16 @@ export function createResource<S extends z.ZodTypeAny, C extends z.ZodTypeAny, D
         mutationFn: ({ id, body }: { id: string; body: Record<string, unknown> }) =>
           api<Item>(`${opts.path}/${id}`, { method: opts.updateMethod ?? "PUT", body }),
         onSuccess: () => invalidateAll(qc),
+      });
+    },
+
+    /** POST /{id}/transition: approve / reject / disburse / fail (the body's `action` says which). */
+    useTransition() {
+      const qc = useQueryClient();
+      return useMutation({
+        mutationFn: ({ id, body }: { id: string; body: Record<string, unknown> }) =>
+          api<Item>(`${opts.path}/${id}/transition`, { method: "POST", body }),
+        onSuccess: () => invalidateAll(qc), // refreshes the list and the open detail
       });
     },
 

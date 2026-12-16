@@ -4,6 +4,7 @@ import { useState } from "react";
 import { allocationsApi } from "@/hooks/resources";
 import { useMe } from "@/hooks/useAuth";
 import { can } from "@/lib/permissions";
+import ApprovalActions from "@/components/ui/ApprovalActions";
 import { Button } from "@/components/ui/Button";
 import { DetailGrid, fmtDate, fmtDateTime, fmtMoney, MiniList, Note, StatTile, Tabs } from "@/components/ui/Detail";
 import { Modal, ModalBody, ModalFooter } from "@/components/ui/Modal";
@@ -20,6 +21,7 @@ export default function AllocationDetail({ id, onClose, onEdit }: { id: string; 
   const [tab, setTab] = useState<Tab>("ledger");
   const { data: a, isLoading, error } = allocationsApi.useOne(id);
   const history = allocationsApi.useHistory(id, tab === "history" && canSeeAudit);
+  const transition = allocationsApi.useTransition();
   const entries = a?.ledger_entries ?? [];
   const isDraft = a?.approval_status === "draft";
 
@@ -45,6 +47,10 @@ export default function AllocationDetail({ id, onClose, onEdit }: { id: string; 
               { label: "Created", value: dateTime(a.created_at) },
               { label: "Last updated", value: dateTime(a.updated_at) },
             ]} />
+            <ApprovalActions
+              flow="allocation" module="allocations" id={a.id}
+              status={a.approval_status} transition={transition}
+            />
             <div className="space-y-4">
               <Tabs<Tab> active={tab} onChange={setTab} tabs={[
                 { id: "ledger", label: "Ledger entries", count: entries.length },
