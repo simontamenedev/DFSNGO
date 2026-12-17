@@ -9,7 +9,7 @@ from sqlalchemy.exc import SQLAlchemyError
 from app.api.routes.router import api_router
 from app.core.config import UPLOAD_DIR
 from app.database import engine
-
+import app.services.audit_listener  # noqa: F401
 app = FastAPI(title="Fundra API", version="0.2.0")
 
 origins = [

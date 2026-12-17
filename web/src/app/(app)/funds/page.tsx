@@ -32,6 +32,7 @@ export default function FundsPage() {
   const [q, setQ] = useState("");
   const [sort, setSort] = useState("");
   const [page, setPage] = useState(1);
+  const [pageSize, setPageSize] = useState(PAGE_SIZE);
   const [filters, setFilters] = useState<FilterState>({});
   const [modal, setModal] = useState<ModalState>(null);
   const search = useDebounced(q);
@@ -45,7 +46,7 @@ export default function FundsPage() {
   ], [isPlatform, tenants.data]);
 
   const funds = fundsApi.useList({
-    q: search, sort: sort || undefined, page, page_size: PAGE_SIZE, filters: filtersToParams(groups, filters),
+    q: search, sort: sort || undefined, page, page_size: pageSize, filters: filtersToParams(groups, filters),
   });
   const remove = fundsApi.useRemove();
 
@@ -77,7 +78,7 @@ export default function FundsPage() {
 
       <DataTable
         rows={funds.data?.items} total={funds.data?.total ?? 0} page={funds.data?.page ?? page}
-        pageSize={PAGE_SIZE} onPageChange={setPage} sort={sort} onSortChange={reset(setSort)}
+        pageSize={pageSize} onPageChange={setPage} onPageSizeChange={(n) => { setPageSize(n); setPage(1); }} sort={sort} onSortChange={reset(setSort)}
         columns={columns} loading={funds.isLoading} fetching={funds.isFetching && !funds.isLoading}
         error={funds.error?.message} empty="No funds match."
         onRowClick={(f) => setModal({ type: "view", id: f.id })}

@@ -41,6 +41,7 @@ export default function BranchesPage() {
   const [q, setQ] = useState("");
   const [sort, setSort] = useState("");
   const [page, setPage] = useState(1);
+  const [pageSize, setPageSize] = useState(PAGE_SIZE);
   const [filters, setFilters] = useState<FilterState>({});
   const [modal, setModal] = useState<ModalState>(null);
   const search = useDebounced(q);
@@ -56,7 +57,7 @@ export default function BranchesPage() {
   ], [isPlatform, tenants.data, regions.data]);
 
   const list = branchesApi.useList({
-    q: search, sort: sort || undefined, page, page_size: PAGE_SIZE, filters: filtersToParams(groups, filters),
+    q: search, sort: sort || undefined, page, page_size: pageSize, filters: filtersToParams(groups, filters),
   });
   const remove = branchesApi.useRemove();
 
@@ -92,7 +93,8 @@ export default function BranchesPage() {
 
       <DataTable
         rows={list.data?.items} total={list.data?.total ?? 0} page={list.data?.page ?? page}
-        pageSize={PAGE_SIZE} onPageChange={setPage} sort={sort} onSortChange={reset(setSort)}
+        pageSize={pageSize} onPageChange={setPage} sort={sort} onSortChange={reset(setSort)}
+        onPageSizeChange={(n) => { setPageSize(n); setPage(1); }}
         columns={columns} loading={list.isLoading} fetching={list.isFetching && !list.isLoading}
         error={list.error?.message} empty="No branches match."
         onRowClick={(b) => setModal({ type: "view", id: b.id })}

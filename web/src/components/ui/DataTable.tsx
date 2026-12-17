@@ -2,6 +2,7 @@
 import clsx from "clsx";
 import { ChevronDown, ChevronUp, ChevronsUpDown, Eye, Pencil, Trash2 } from "lucide-react";
 import { Button } from "./Button";
+import { Pagination } from "./Pagination";
 
 export type Column<T> = {
   header: string;
@@ -25,6 +26,8 @@ type Props<T> = {
   pageSize: number;
   total: number;
   onPageChange: (page: number) => void;
+  /** Provide to get the full pager (page jump and rows per page). */
+  onPageSizeChange?: (size: number) => void;
   sort?: string;     // "name" | "-name" | ""
   onSortChange?: (sort: string) => void;
   onRowClick?: (row: T) => void;
@@ -35,10 +38,10 @@ type Props<T> = {
 /** Server-driven table: it only renders what the API returned and reports page/sort changes. */
 export function DataTable<T extends { id: string }>({
   rows, columns, loading, fetching, error, empty = "Nothing here yet.",
-  page, pageSize, total, onPageChange, sort = "", onSortChange, onRowClick, actions,
+  page, pageSize, total, onPageChange, onPageSizeChange, sort = "", onSortChange, onRowClick, actions,
 }: Props<T>) {
   const cols = columns.filter((c) => !c.hidden);
-  const span = cols.length + (actions ? 1 : 0);
+  const span = cols.length + (actions ? 1 : 0) + 1; // +1 for the # column
   const pages = Math.max(1, Math.ceil(total / pageSize));
 
   const nextSort = (key: string) => (sort === key ? `-${key}` : sort === `-${key}` ? "" : key);
@@ -50,6 +53,7 @@ export function DataTable<T extends { id: string }>({
         <table className="w-full text-left text-sm">
           <thead className="border-b border-black/10 bg-black/[0.02] text-xs uppercase tracking-wide text-black/55">
             <tr>
+              <th scope="col" className="px-4 py-3 font-medium">#</th>
               {cols.map((c, i) => (
                 <th key={`${c.header}-${i}`} scope="col" aria-sort={c.sortKey ? dir(c.sortKey) : undefined} className={clsx("px-4 py-3 font-medium", c.className)}>
                   {c.sortKey && onSortChange ? (
@@ -73,12 +77,13 @@ export function DataTable<T extends { id: string }>({
             ))}
             {!loading && error && <tr><td colSpan={span} className="px-4 py-8 text-center text-red-700" role="alert">{error}</td></tr>}
             {!loading && !error && rows?.length === 0 && <tr><td colSpan={span} className="px-4 py-10 text-center text-black/50">{empty}</td></tr>}
-            {!loading && rows?.map((r) => (
+            {!loading && rows?.map((r, rowIndex) => (
               <tr
                 key={r.id}
                 onClick={onRowClick ? () => onRowClick(r) : undefined}
                 className={clsx("border-t border-black/5", onRowClick && "cursor-pointer hover:bg-black/[0.025]")}
               >
+                <td className="px-4 py-3.5 align-middle tabular-nums text-black/50">{(page - 1) * pageSize + rowIndex + 1}</td>
                 {cols.map((c, i) => <td key={`${c.header}-${i}`} className={clsx("px-4 py-3.5 align-middle", c.className)}>{c.cell(r)}</td>)}
                 {actions && <td className="px-4 py-2 text-right" onClick={(e) => e.stopPropagation()}>{actions(r)}</td>}
               </tr>
@@ -86,7 +91,11 @@ export function DataTable<T extends { id: string }>({
           </tbody>
         </table>
       </div>
-      {total > 0 && (
+      {total > 0 && (onPageSizeChange ? (
+        <div className="border-t border-black/10 px-4 pb-3">
+          <Pagination page={page} pageSize={pageSize} total={total} onPageChange={onPageChange} onPageSizeChange={onPageSizeChange} />
+        </div>
+      ) : (
         <div className="flex items-center justify-between border-t border-black/10 px-4 py-2.5 text-sm text-black/60">
           <span aria-live="polite">{(page - 1) * pageSize + 1}–{Math.min(total, page * pageSize)} of {total}</span>
           {pages > 1 && (
@@ -97,7 +106,7 @@ export function DataTable<T extends { id: string }>({
             </div>
           )}
         </div>
-      )}
+      ))}
     </div>
   );
 }

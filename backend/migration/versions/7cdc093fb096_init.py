@@ -1,8 +1,8 @@
-"""initial schema
+"""init
 
-Revision ID: 500bc0aa33fc
+Revision ID: 7cdc093fb096
 Revises: 
-Create Date: 2026-12-05 11:41:09.140183
+Create Date: 2026-12-16 15:03:30.415647
 
 """
 from typing import Sequence, Union
@@ -12,7 +12,7 @@ import sqlalchemy as sa
 from sqlalchemy.dialects import postgresql
 
 # revision identifiers, used by Alembic.
-revision: str = '500bc0aa33fc'
+revision: str = '7cdc093fb096'
 down_revision: Union[str, Sequence[str], None] = None
 branch_labels: Union[str, Sequence[str], None] = None
 depends_on: Union[str, Sequence[str], None] = None
@@ -28,6 +28,7 @@ def upgrade() -> None:
     sa.Column('full_name', sa.String(length=200), nullable=False),
     sa.Column('password_hash', sa.String(length=255), nullable=False),
     sa.Column('role', sa.Enum('platform_admin', 'tenant_admin', 'fund_manager', 'field_officer', 'auditor', name='userrole', native_enum=False, length=20), nullable=False),
+    sa.Column('branch_scope', sa.Enum('all', 'region', 'selected', name='branchscope', native_enum=False, length=20), server_default='all', nullable=False),
     sa.Column('permissions', sa.JSON().with_variant(postgresql.JSONB(astext_type=sa.Text()), 'postgresql'), nullable=False),
     sa.Column('last_login_at', sa.DateTime(timezone=True), nullable=True),
     sa.Column('id', sa.Uuid(), nullable=False),
@@ -39,6 +40,7 @@ def upgrade() -> None:
     sa.Column('updated_by', sa.Uuid(), nullable=True),
     sa.Column('deleted_by', sa.Uuid(), nullable=True),
     sa.CheckConstraint("(role = 'platform_admin') = (tenant_id IS NULL)", name=op.f('ck_users_ck_users_role_tenant')),
+    sa.CheckConstraint("branch_scope <> 'region' OR region_id IS NOT NULL", name=op.f('ck_users_ck_users_region_scope')),
     sa.ForeignKeyConstraint(['created_by'], ['users.id'], name=op.f('fk_users_created_by_users')),
     sa.ForeignKeyConstraint(['deleted_by'], ['users.id'], name=op.f('fk_users_deleted_by_users')),
     sa.ForeignKeyConstraint(['region_id'], ['regions.id'], name='fk_users_region_id', use_alter=True),
@@ -129,6 +131,8 @@ def upgrade() -> None:
     op.create_table('beneficiaries',
     sa.Column('external_ref', sa.String(length=60), nullable=False),
     sa.Column('full_name', sa.String(length=200), nullable=False),
+    sa.Column('sex', sa.String(length=10), nullable=True),
+    sa.Column('date_of_birth', sa.Date(), nullable=True),
     sa.Column('national_id', sa.String(length=60), nullable=True),
     sa.Column('phone', sa.String(length=30), nullable=True),
     sa.Column('region', sa.String(length=120), nullable=True),
@@ -144,6 +148,7 @@ def upgrade() -> None:
     sa.Column('created_by', sa.Uuid(), nullable=True),
     sa.Column('updated_by', sa.Uuid(), nullable=True),
     sa.Column('deleted_by', sa.Uuid(), nullable=True),
+    sa.CheckConstraint("sex IN ('male', 'female')", name=op.f('ck_beneficiaries_ck_beneficiaries_sex')),
     sa.ForeignKeyConstraint(['created_by'], ['users.id'], name=op.f('fk_beneficiaries_created_by_users')),
     sa.ForeignKeyConstraint(['deleted_by'], ['users.id'], name=op.f('fk_beneficiaries_deleted_by_users')),
     sa.ForeignKeyConstraint(['tenant_id'], ['tenants.id'], name=op.f('fk_beneficiaries_tenant_id_tenants')),
@@ -153,6 +158,46 @@ def upgrade() -> None:
     op.create_index(op.f('ix_beneficiaries_tenant_id'), 'beneficiaries', ['tenant_id'], unique=False)
     op.create_index('ix_beneficiaries_tenant_name', 'beneficiaries', ['tenant_id', 'full_name'], unique=False)
     op.create_index('uq_beneficiaries_tenant_ref', 'beneficiaries', ['tenant_id', 'external_ref'], unique=True, postgresql_where=sa.text('deleted_at IS NULL'), sqlite_where=sa.text('deleted_at IS NULL'))
+    op.create_table('branches',
+    sa.Column('region_id', sa.Uuid(), nullable=False),
+    sa.Column('code', sa.String(length=30), nullable=False),
+    sa.Column('name', sa.String(length=200), nullable=False),
+    sa.Column('name_am', sa.String(length=200), nullable=True),
+    sa.Column('address', sa.String(length=255), nullable=True),
+    sa.Column('phone', sa.String(length=40), nullable=True),
+    sa.Column('latitude', sa.Float(), nullable=True),
+    sa.Column('longitude', sa.Float(), nullable=True),
+    sa.Column('south_lat', sa.Float(), nullable=True),
+    sa.Column('north_lat', sa.Float(), nullable=True),
+    sa.Column('west_lon', sa.Float(), nullable=True),
+    sa.Column('east_lon', sa.Float(), nullable=True),
+    sa.Column('default_zoom', sa.SmallInteger(), server_default='14', nullable=False),
+    sa.Column('boundary', sa.JSON(), nullable=True),
+    sa.Column('area_km2', sa.Float(), nullable=True),
+    sa.Column('is_active', sa.Boolean(), server_default='true', nullable=False),
+    sa.Column('description', sa.Text(), nullable=True),
+    sa.Column('id', sa.Uuid(), nullable=False),
+    sa.Column('status', sa.Enum('active', 'inactive', name='status', native_enum=False, length=20), server_default='active', nullable=False),
+    sa.Column('created_at', sa.DateTime(timezone=True), server_default=sa.text('now()'), nullable=False),
+    sa.Column('updated_at', sa.DateTime(timezone=True), server_default=sa.text('now()'), nullable=False),
+    sa.Column('deleted_at', sa.DateTime(timezone=True), nullable=True),
+    sa.Column('created_by', sa.Uuid(), nullable=True),
+    sa.Column('updated_by', sa.Uuid(), nullable=True),
+    sa.Column('deleted_by', sa.Uuid(), nullable=True),
+    sa.CheckConstraint('(latitude IS NULL) = (longitude IS NULL)', name=op.f('ck_branches_ck_branches_point_pair')),
+    sa.CheckConstraint('default_zoom BETWEEN 1 AND 20', name=op.f('ck_branches_ck_branches_zoom')),
+    sa.CheckConstraint('latitude BETWEEN -90 AND 90', name=op.f('ck_branches_ck_branches_lat_range')),
+    sa.CheckConstraint('longitude BETWEEN -180 AND 180', name=op.f('ck_branches_ck_branches_lon_range')),
+    sa.CheckConstraint('south_lat <= north_lat', name=op.f('ck_branches_ck_branches_bbox_lat')),
+    sa.CheckConstraint('west_lon <= east_lon', name=op.f('ck_branches_ck_branches_bbox_lon')),
+    sa.ForeignKeyConstraint(['created_by'], ['users.id'], name=op.f('fk_branches_created_by_users')),
+    sa.ForeignKeyConstraint(['deleted_by'], ['users.id'], name=op.f('fk_branches_deleted_by_users')),
+    sa.ForeignKeyConstraint(['region_id'], ['regions.id'], name=op.f('fk_branches_region_id_regions')),
+    sa.ForeignKeyConstraint(['updated_by'], ['users.id'], name=op.f('fk_branches_updated_by_users')),
+    sa.PrimaryKeyConstraint('id', name=op.f('pk_branches'))
+    )
+    op.create_index(op.f('ix_branches_region_id'), 'branches', ['region_id'], unique=False)
+    op.create_index('uq_branches_code_active', 'branches', ['code'], unique=True, postgresql_where=sa.text('deleted_at IS NULL'), sqlite_where=sa.text('deleted_at IS NULL'))
     op.create_table('donors',
     sa.Column('name', sa.String(length=200), nullable=False),
     sa.Column('donor_type', sa.String(length=20), nullable=True),
@@ -286,6 +331,7 @@ def upgrade() -> None:
     op.create_table('disbursements',
     sa.Column('program_id', sa.Uuid(), nullable=False),
     sa.Column('beneficiary_id', sa.Uuid(), nullable=False),
+    sa.Column('branch_id', sa.Uuid(), nullable=True),
     sa.Column('amount', sa.Numeric(precision=14, scale=2), nullable=False),
     sa.Column('currency', sa.String(length=3), nullable=False),
     sa.Column('method', sa.Enum('bank_transfer', 'mobile_money', 'cash', 'voucher', name='paymentmethod', native_enum=False, length=20), nullable=False),
@@ -308,6 +354,7 @@ def upgrade() -> None:
     sa.CheckConstraint('amount > 0', name=op.f('ck_disbursements_ck_disbursements_amount_pos')),
     sa.ForeignKeyConstraint(['approved_by'], ['users.id'], name=op.f('fk_disbursements_approved_by_users')),
     sa.ForeignKeyConstraint(['beneficiary_id'], ['beneficiaries.id'], name=op.f('fk_disbursements_beneficiary_id_beneficiaries')),
+    sa.ForeignKeyConstraint(['branch_id'], ['branches.id'], name=op.f('fk_disbursements_branch_id_branches')),
     sa.ForeignKeyConstraint(['created_by'], ['users.id'], name=op.f('fk_disbursements_created_by_users')),
     sa.ForeignKeyConstraint(['deleted_by'], ['users.id'], name=op.f('fk_disbursements_deleted_by_users')),
     sa.ForeignKeyConstraint(['program_id'], ['programs.id'], name=op.f('fk_disbursements_program_id_programs')),
@@ -316,9 +363,56 @@ def upgrade() -> None:
     sa.PrimaryKeyConstraint('id', name=op.f('pk_disbursements'))
     )
     op.create_index(op.f('ix_disbursements_beneficiary_id'), 'disbursements', ['beneficiary_id'], unique=False)
+    op.create_index(op.f('ix_disbursements_branch_id'), 'disbursements', ['branch_id'], unique=False)
     op.create_index(op.f('ix_disbursements_program_id'), 'disbursements', ['program_id'], unique=False)
     op.create_index(op.f('ix_disbursements_tenant_id'), 'disbursements', ['tenant_id'], unique=False)
     op.create_index('ix_disbursements_tenant_status', 'disbursements', ['tenant_id', 'approval_status'], unique=False)
+    op.create_table('tasks',
+    sa.Column('branch_id', sa.Uuid(), nullable=True),
+    sa.Column('title', sa.String(length=200), nullable=False),
+    sa.Column('description', sa.Text(), nullable=True),
+    sa.Column('tenant_id', sa.Uuid(), nullable=False),
+    sa.Column('id', sa.Uuid(), nullable=False),
+    sa.Column('status', sa.Enum('active', 'inactive', name='status', native_enum=False, length=20), server_default='active', nullable=False),
+    sa.Column('created_at', sa.DateTime(timezone=True), server_default=sa.text('now()'), nullable=False),
+    sa.Column('updated_at', sa.DateTime(timezone=True), server_default=sa.text('now()'), nullable=False),
+    sa.Column('deleted_at', sa.DateTime(timezone=True), nullable=True),
+    sa.Column('created_by', sa.Uuid(), nullable=True),
+    sa.Column('updated_by', sa.Uuid(), nullable=True),
+    sa.Column('deleted_by', sa.Uuid(), nullable=True),
+    sa.ForeignKeyConstraint(['branch_id'], ['branches.id'], name=op.f('fk_tasks_branch_id_branches')),
+    sa.ForeignKeyConstraint(['created_by'], ['users.id'], name=op.f('fk_tasks_created_by_users')),
+    sa.ForeignKeyConstraint(['deleted_by'], ['users.id'], name=op.f('fk_tasks_deleted_by_users')),
+    sa.ForeignKeyConstraint(['tenant_id'], ['tenants.id'], name=op.f('fk_tasks_tenant_id_tenants')),
+    sa.ForeignKeyConstraint(['updated_by'], ['users.id'], name=op.f('fk_tasks_updated_by_users')),
+    sa.PrimaryKeyConstraint('id', name=op.f('pk_tasks'))
+    )
+    op.create_index(op.f('ix_tasks_branch_id'), 'tasks', ['branch_id'], unique=False)
+    op.create_index(op.f('ix_tasks_tenant_id'), 'tasks', ['tenant_id'], unique=False)
+    op.create_table('user_branches',
+    sa.Column('user_id', sa.Uuid(), nullable=False),
+    sa.Column('branch_id', sa.Uuid(), nullable=False),
+    sa.Column('tenant_id', sa.Uuid(), nullable=False),
+    sa.Column('id', sa.Uuid(), nullable=False),
+    sa.Column('status', sa.Enum('active', 'inactive', name='status', native_enum=False, length=20), server_default='active', nullable=False),
+    sa.Column('created_at', sa.DateTime(timezone=True), server_default=sa.text('now()'), nullable=False),
+    sa.Column('updated_at', sa.DateTime(timezone=True), server_default=sa.text('now()'), nullable=False),
+    sa.Column('deleted_at', sa.DateTime(timezone=True), nullable=True),
+    sa.Column('created_by', sa.Uuid(), nullable=True),
+    sa.Column('updated_by', sa.Uuid(), nullable=True),
+    sa.Column('deleted_by', sa.Uuid(), nullable=True),
+    sa.ForeignKeyConstraint(['branch_id'], ['branches.id'], name=op.f('fk_user_branches_branch_id_branches')),
+    sa.ForeignKeyConstraint(['created_by'], ['users.id'], name=op.f('fk_user_branches_created_by_users')),
+    sa.ForeignKeyConstraint(['deleted_by'], ['users.id'], name=op.f('fk_user_branches_deleted_by_users')),
+    sa.ForeignKeyConstraint(['tenant_id'], ['tenants.id'], name=op.f('fk_user_branches_tenant_id_tenants')),
+    sa.ForeignKeyConstraint(['updated_by'], ['users.id'], name=op.f('fk_user_branches_updated_by_users')),
+    sa.ForeignKeyConstraint(['user_id'], ['users.id'], name=op.f('fk_user_branches_user_id_users')),
+    sa.PrimaryKeyConstraint('id', name=op.f('pk_user_branches'))
+    )
+    op.create_index(op.f('ix_user_branches_branch_id'), 'user_branches', ['branch_id'], unique=False)
+    op.create_index(op.f('ix_user_branches_tenant_id'), 'user_branches', ['tenant_id'], unique=False)
+    op.create_index(op.f('ix_user_branches_user_id'), 'user_branches', ['user_id'], unique=False)
+    op.create_index('uq_user_branches_active', 'user_branches', ['user_id', 'branch_id'], unique=True, postgresql_where=sa.text('deleted_at IS NULL'), sqlite_where=sa.text('deleted_at IS NULL'))
     op.create_table('ledger_entries',
     sa.Column('entry_type', sa.Enum('contribution', 'allocation', 'disbursement', 'reversal', name='ledgerentrytype', native_enum=False, length=20), nullable=False),
     sa.Column('amount', sa.Numeric(precision=14, scale=2), nullable=False),
@@ -365,9 +459,18 @@ def downgrade() -> None:
     op.drop_index(op.f('ix_ledger_entries_program_id'), table_name='ledger_entries')
     op.drop_index(op.f('ix_ledger_entries_fund_id'), table_name='ledger_entries')
     op.drop_table('ledger_entries')
+    op.drop_index('uq_user_branches_active', table_name='user_branches', postgresql_where=sa.text('deleted_at IS NULL'), sqlite_where=sa.text('deleted_at IS NULL'))
+    op.drop_index(op.f('ix_user_branches_user_id'), table_name='user_branches')
+    op.drop_index(op.f('ix_user_branches_tenant_id'), table_name='user_branches')
+    op.drop_index(op.f('ix_user_branches_branch_id'), table_name='user_branches')
+    op.drop_table('user_branches')
+    op.drop_index(op.f('ix_tasks_tenant_id'), table_name='tasks')
+    op.drop_index(op.f('ix_tasks_branch_id'), table_name='tasks')
+    op.drop_table('tasks')
     op.drop_index('ix_disbursements_tenant_status', table_name='disbursements')
     op.drop_index(op.f('ix_disbursements_tenant_id'), table_name='disbursements')
     op.drop_index(op.f('ix_disbursements_program_id'), table_name='disbursements')
+    op.drop_index(op.f('ix_disbursements_branch_id'), table_name='disbursements')
     op.drop_index(op.f('ix_disbursements_beneficiary_id'), table_name='disbursements')
     op.drop_table('disbursements')
     op.drop_index(op.f('ix_contributions_tenant_id'), table_name='contributions')
@@ -388,6 +491,9 @@ def downgrade() -> None:
     op.drop_index('uq_donors_tenant_name', table_name='donors', postgresql_where=sa.text('deleted_at IS NULL'), sqlite_where=sa.text('deleted_at IS NULL'))
     op.drop_index(op.f('ix_donors_tenant_id'), table_name='donors')
     op.drop_table('donors')
+    op.drop_index('uq_branches_code_active', table_name='branches', postgresql_where=sa.text('deleted_at IS NULL'), sqlite_where=sa.text('deleted_at IS NULL'))
+    op.drop_index(op.f('ix_branches_region_id'), table_name='branches')
+    op.drop_table('branches')
     op.drop_index('uq_beneficiaries_tenant_ref', table_name='beneficiaries', postgresql_where=sa.text('deleted_at IS NULL'), sqlite_where=sa.text('deleted_at IS NULL'))
     op.drop_index('ix_beneficiaries_tenant_name', table_name='beneficiaries')
     op.drop_index(op.f('ix_beneficiaries_tenant_id'), table_name='beneficiaries')

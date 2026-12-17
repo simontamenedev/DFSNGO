@@ -1,10 +1,11 @@
 """app/api/routes/disbursements.py, now with an optional branch on every disbursement."""
 import uuid
+from datetime import datetime, timezone
 from typing import Annotated
 
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy import select
-from datetime import datetime, timezone
+
 from app.api.audit_ctx import bind_audit_context
 from app.api.common import (
     apply_update, count_rows, ensure_program_region, ensure_ref, history_for, ledger_items,
@@ -13,11 +14,12 @@ from app.api.common import (
 from app.api.deps import DB
 from app.api.perm import require_permission
 from app.models import Beneficiary, Branch, Disbursement, LedgerEntry, Program, Tenant, User
-from app.models.enums import ApprovalStatus
+from app.models.enums import ApprovalStatus, LedgerEntryType
 from app.schemas.common import HistoryItem
 from app.schemas.disbursement import (
-    DisbursementCreate, DisbursementDetail, DisbursementOut, DisbursementUpdate,DisbursementAction
+    DisbursementAction, DisbursementCreate, DisbursementDetail, DisbursementOut, DisbursementUpdate,
 )
+from app.services.ledger import post_entry
 from app.services.scoping import scope
 from app.services.search import Page, SearchQuery, SearchSpec, make_page, run_search
 
@@ -149,8 +151,11 @@ def create_disbursement(body: DisbursementCreate, db: DB, user: CanCreate):
     db.commit()
     return _row(_fetch(db, d.id, user))
 
+
 @router.post("/{disbursement_id}/transition", response_model=DisbursementOut)
 def transition_disbursement(disbursement_id: uuid.UUID, body: DisbursementAction, db: DB, user: CanApprove):
+    # lock the row until commit, so it can't be paid (and posted) twice
+    db.execute(select(Disbursement.id).where(Disbursement.id == disbursement_id).with_for_update())
     d = _fetch(db, disbursement_id, user)[0]
     required, target = _TRANSITIONS[body.action]
     if d.approval_status != required:
@@ -175,6 +180,9 @@ def transition_disbursement(disbursement_id: uuid.UUID, body: DisbursementAction
     else:  # reject / fail: the reason is kept in failure_reason
         changes["failure_reason"] = reason
     apply_update(d, changes, user)   # sets the fields and the audit/updated-by info like a normal edit
+    if body.action == "disburse":
+        post_entry(db, d, LedgerEntryType.DISBURSEMENT, d.currency, user,
+                   program_id=d.program_id, disbursement_id=d.id)
     db.commit()
     return _row(_fetch(db, d.id, user))
 

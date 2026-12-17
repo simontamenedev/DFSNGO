@@ -14,11 +14,12 @@ from app.api.common import (
 from app.api.deps import DB
 from app.api.perm import require_permission
 from app.models import Allocation, Fund, LedgerEntry, Program, Tenant, User
-from app.models.enums import ApprovalStatus
+from app.models.enums import ApprovalStatus, LedgerEntryType
 from app.schemas.allocation import (
     AllocationAction, AllocationCreate, AllocationDetail, AllocationOut, AllocationUpdate,
 )
 from app.schemas.common import HistoryItem
+from app.services.ledger import post_entry
 from app.services.scoping import scope
 from app.services.search import Page, SearchQuery, SearchSpec, make_page, run_search
 
@@ -125,6 +126,8 @@ def transition_allocation(
     db: DB,
     user: CanApprove,
 ):
+    # lock the row until commit, so it can't be approved (and posted) twice
+    db.execute(select(Allocation.id).where(Allocation.id == allocation_id).with_for_update())
     a = _fetch(db, allocation_id, user)[0]
     if a.approval_status != ApprovalStatus.DRAFT:
         raise HTTPException(status.HTTP_409_CONFLICT, f"Only draft allocations can be {body.action}d")
@@ -137,6 +140,9 @@ def transition_allocation(
     else:
         changes = {"approval_status": ApprovalStatus.REJECTED}
     apply_update(a, changes, user)
+    if body.action == "approve":
+        post_entry(db, a, LedgerEntryType.ALLOCATION, db.get(Fund, a.fund_id).currency, user,
+                   fund_id=a.fund_id, program_id=a.program_id, allocation_id=a.id)
     db.commit()
     return _row(_fetch(db, a.id, user))
 

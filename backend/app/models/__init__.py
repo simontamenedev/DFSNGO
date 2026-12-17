@@ -12,9 +12,11 @@ from app.models.fund import Fund
 from app.models.ledger import LedgerEntry
 from app.models.program import Program
 from app.models.region import Region
+from app.models.task import Task
 from app.models.tenant import Tenant
 from app.models.tenant_base import TenantEntity
 from app.models.user import User
+from app.models.user_branch import UserBranch
 
 __all__ = [
     "Allocation",
@@ -28,7 +30,9 @@ __all__ = [
     "LedgerEntry",
     "Program",
     "Region",
+    "Task",
     "Tenant",
     "TenantEntity",
     "User",
+    "UserBranch",
 ]

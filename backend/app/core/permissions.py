@@ -1,8 +1,9 @@
 """Per-user permissions: {"users": ["view","create"], "regions": ["view"], ...}.
 
-The stored JSON is the source of truth for non-admins. Platform admins are
-always allowed everything (checked in code), and also get the full matrix stored
-so the UI and audits show it explicitly.
+The stored JSON is the source of truth for non-admins, except that shared modules
+(GLOBAL_MODULES) are always view-only for them. Platform admins are always
+allowed everything (checked in code), and also get the full matrix stored so the
+UI and audits show it explicitly.
 """
 from app.models.enums import UserRole
 
@@ -19,19 +20,25 @@ MODULES: dict[str, tuple[str, ...]] = {
     "contributions": ACTIONS,
     "allocations": ACTIONS,
     "disbursements": ACTIONS,
+    "funds": ACTIONS,
+    "branches": ACTIONS,
+    "tasks": ACTIONS,
     "ledger": ("view",),      # append-only, written by services only
     "audit_logs": ("view",),  # append-only
 }
 
 # Modules added after users already existed; scripts/backfill_permissions.py grants these.
-NEW_MODULES = ("donors", "beneficiaries", "contributions", "allocations", "disbursements", "ledger")
+NEW_MODULES = (
+    "donors", "beneficiaries", "contributions", "allocations", "disbursements", "ledger",
+    "branches", "tasks",
+)
 
-# Shared reference data: tenant admins may read but never change it.
-GLOBAL_MODULES = {"tenants", "regions"}
+# Shared reference data: only platform admins may change it.
+GLOBAL_MODULES = {"tenants", "regions", "branches"}
 
 Permissions = dict[str, list[str]]
 
-_WORK = ("programs", "donors", "beneficiaries", "contributions", "allocations", "disbursements")
+_WORK = ("programs", "donors", "beneficiaries", "contributions", "allocations", "disbursements", "tasks")
 
 
 def full_permissions() -> Permissions:
@@ -45,12 +52,13 @@ def default_permissions(role: UserRole) -> Permissions:
         return {m: (["view"] if m in GLOBAL_MODULES else list(a)) for m, a in MODULES.items()}
     if role == UserRole.FUND_MANAGER:
         perms = {m: ["view", "create", "update"] for m in _WORK}  # no delete
-        perms.update({"regions": ["view"], "ledger": ["view"]})
+        perms.update({"regions": ["view"], "branches": ["view"], "ledger": ["view"]})
         return perms
     if role == UserRole.AUDITOR:
-        return {m: ["view"] for m in (*_WORK, "regions", "users", "ledger", "audit_logs")}
-    # field officer: registers beneficiaries, can see programs and payouts
-    return {"programs": ["view"], "regions": ["view"], "disbursements": ["view"],
+        return {m: ["view"] for m in (*_WORK, "regions", "branches", "users", "ledger", "audit_logs")}
+    # field officer: registers beneficiaries, works on tasks, can see programs and payouts
+    return {"programs": ["view"], "regions": ["view"], "branches": ["view"],
+            "disbursements": ["view"], "tasks": ["view", "update"],
             "beneficiaries": ["view", "create", "update"]}
 
 
@@ -71,4 +79,7 @@ def validate_permissions(value: Permissions) -> Permissions:
 def has_permission(user, module: str, action: str) -> bool:
     if user.role == UserRole.PLATFORM_ADMIN:
         return True
+    # overrides whatever is stored for the user
+    if module in GLOBAL_MODULES and action != "view":
+        return False
     return action in (user.permissions or {}).get(module, [])

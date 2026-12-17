@@ -69,7 +69,9 @@ export default function DashboardPage() {
   const scopeTenant = isPlatform && tenantId ? tenantId : undefined;
   const selectedTenant = tenants.data?.find((t) => t.id === scopeTenant);
   const currency = (isPlatform ? selectedTenant?.default_currency : me?.tenant?.default_currency) ?? "ETB";
-  const programs = programsApi.useAll(true, { tenant_id: scopeTenant });
+  // platform admins use the dropdown; everyone else uses their own organization
+const programTenant = isPlatform ? scopeTenant : me?.tenant?.id;
+const programs = programsApi.useAll(!!me, { tenant_id: programTenant });
   const regions = regionsApi.useAll(true);
 
   const { data, isPending, error } = useQuery({

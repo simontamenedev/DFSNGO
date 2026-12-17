@@ -45,7 +45,7 @@ class BranchBase(BaseModel):
 
 
 class BranchCreate(BranchBase):
-    tenant_id: uuid.UUID | None = None
+    pass
 
 
 class BranchUpdate(BranchBase):
@@ -55,7 +55,6 @@ class BranchUpdate(BranchBase):
 class BranchOut(ORM):
     """List shape (also used for dropdowns and map pins). The heavy boundary is only in the detail."""
     id: uuid.UUID
-    tenant_id: uuid.UUID
     tenant_name: str = ""
     region_id: uuid.UUID
     region_name: str = ""

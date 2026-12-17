@@ -29,6 +29,7 @@ export default function ProgramsPage() {
   const [q, setQ] = useState("");
   const [sort, setSort] = useState("");
   const [page, setPage] = useState(1);
+  const [pageSize, setPageSize] = useState(PAGE_SIZE);
   const [filters, setFilters] = useState<FilterState>({});
   const [modal, setModal] = useState<ModalState>(null);
   const search = useDebounced(q);
@@ -43,7 +44,7 @@ export default function ProgramsPage() {
   ], [me?.region_id, isPlatform, regions.data, tenants.data]);
 
   const programs = programsApi.useList({
-    q: search, sort: sort || undefined, page, page_size: PAGE_SIZE, filters: filtersToParams(groups, filters),
+    q: search, sort: sort || undefined, page, page_size: pageSize, filters: filtersToParams(groups, filters),
   });
   const remove = programsApi.useRemove();
 
@@ -78,8 +79,9 @@ export default function ProgramsPage() {
         rows={programs.data?.items}
         total={programs.data?.total ?? 0}
         page={programs.data?.page ?? page}
-        pageSize={PAGE_SIZE}
+        pageSize={pageSize}
         onPageChange={setPage}
+        onPageSizeChange={(n) => { setPageSize(n); setPage(1); }}
         sort={sort}
         onSortChange={reset(setSort)}
         columns={columns}

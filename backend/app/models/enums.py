@@ -50,3 +50,8 @@ class AuditAction(str, enum.Enum):
     REJECT = "reject"
     LOGIN = "login"
     LOGOUT = "logout"
+
+class BranchScope(str, enum.Enum):
+    ALL = "all"            # every branch in the tenant, including future ones (default)
+    REGION = "region"      # every branch in user.region_id, including future ones
+    SELECTED = "selected"  # only the branches listed in user_branches

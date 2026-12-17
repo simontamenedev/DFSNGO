@@ -5,21 +5,19 @@ from typing import TYPE_CHECKING
 from sqlalchemy import JSON, Boolean, CheckConstraint, Float, ForeignKey, SmallInteger, String, Text
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
-from app.models.base_model import active_unique_index
-from app.models.tenant_base import TenantEntity
+from app.models.base_model import BaseEntity, active_unique_index
 
 if TYPE_CHECKING:
     from app.models.region import Region
 
 
-class Branch(TenantEntity):
+class Branch(BaseEntity):
     """An organization's office / outlet inside a region (a region has many branches).
 
     Location fields follow the Region model so the map can plot both:
     a centre point for the pin, a bounding box to frame the branch area, and an optional
     GeoJSON Polygon / MultiPolygon for the exact outline.
     Tenant-owned: each NGO manages its own branches. If branches should be shared across
-    organizations, change the base class to BaseEntity and drop tenant_id.
     """
 
     __tablename__ = "branches"
@@ -52,7 +50,7 @@ class Branch(TenantEntity):
     region: Mapped["Region"] = relationship()
 
     __table_args__ = (
-        active_unique_index("uq_branches_tenant_code", "tenant_id", "code"),
+        active_unique_index("uq_branches_code_active", "code"),
         CheckConstraint("latitude BETWEEN -90 AND 90", name="ck_branches_lat_range"),
         CheckConstraint("longitude BETWEEN -180 AND 180", name="ck_branches_lon_range"),
         CheckConstraint("(latitude IS NULL) = (longitude IS NULL)", name="ck_branches_point_pair"),

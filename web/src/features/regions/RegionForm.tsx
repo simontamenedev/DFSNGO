@@ -2,7 +2,7 @@
 import { regionsApi } from "@/hooks/resources";
 import { useZodForm } from "@/hooks/useZodForm";
 import { regionCreateSchema, type Region } from "@/lib/schemas";
-import { FormDialog } from "@/components/ui/Dialog";
+import { FormModal } from "@/components/ui/Modal";
 import { Field, inputCls } from "@/components/ui/Field";
 import { emptyToNull, numOrNull } from "@/app/lib/formHelpers";
 
@@ -34,7 +34,7 @@ export default function RegionForm({ region, onClose }: { region?: Region; onClo
   });
 
   return (
-    <FormDialog
+    <FormModal
       onClose={onClose} onSubmit={submit} title={region ? "Edit region" : "Add region"}
       description="Coordinates are used to frame the map; approximate is fine"
       submitLabel={region ? "Save changes" : "Create region"} submitting={mutation.isPending} error={mutation.error?.message}
@@ -49,6 +49,6 @@ export default function RegionForm({ region, onClose }: { region?: Region; onClo
         </Field>
       ))}
       <Field label="Default map zoom"><input type="number" min={1} max={20} className={inputCls} {...register("default_zoom", { setValueAs: numOrNull })} /></Field>
-    </FormDialog>
+    </FormModal>
   );
 }
